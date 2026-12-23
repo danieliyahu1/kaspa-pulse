@@ -1,0 +1,89 @@
+# Deterministic PR quality gate — no agent.
+#
+# On a PR to main: run crapper (CRAP / cyclomatic complexity, with Gradle +
+# JaCoCo coverage) and dryer (structural duplication) on the code the PR
+# changes, comment the results on the PR, and fail the check when a changed
+# function reaches CRAP 10 or a changed duplicate reaches similarity 0.8.
+#
+# If the tools cannot run at all, the check stays green and the reason is
+# posted as a PR comment instead: a tool that never ran is not a threshold
+# violation, and blocking the PR on it only hides the cause.
+#
+# The workflow runs on `pull_request`, so fork code executes with a read-only
+# token and no secrets.
+name: quality-gate
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+# One gate run per PR: a newer commit supersedes an in-flight run.
+concurrency:
+  group: quality-gate-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Full history so the three-dot diff against main is computable.
+          fetch-depth: 0
+
+      - name: Fetch base branch
+        run: git fetch --no-tags origin "$GITHUB_BASE_REF"
+
+      # crapper needs a JDK to read the sources with its Java grammar; the gate
+      # script itself runs the project's Gradle wrapper for tests + JaCoCo.
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Install crapper and dryer
+        run: |
+          python3 -m venv "$RUNNER_TEMP/quality-gate-venv"
+          "$RUNNER_TEMP/quality-gate-venv/bin/pip" install --quiet \
+            'git+https://github.com/unclebob/crapper@fdd0c01387e4211c74b23c2cdd11c06d90883838' \
+            'git+https://github.com/unclebob/dryer@ad371d460854b937039410d2c3889a4da94a753a' \
+            'tree-sitter-language-pack<2'
+
+      # Exit 1 means a threshold was broken: the job fails, the results comment
+      # is still posted. Exit 3 means the tools could not run: stay green and
+      # comment the reason instead.
+      - name: Run quality gate
+        id: gate
+        run: |
+          chmod +x gradlew
+          set +e
+          "$RUNNER_TEMP/quality-gate-venv/bin/python" scripts/quality_gate.py \
+            --base "origin/${GITHUB_BASE_REF:-main}" \
+            --report-file "$RUNNER_TEMP/gate-report.md" \
+            --note-file "$RUNNER_TEMP/gate-note.md"
+          code=$?
+          if [ "$code" -eq 3 ]; then
+            echo "could_not_run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          exit "$code"
+
+      - name: Comment the results
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f "$RUNNER_TEMP/gate-report.md" ]; then
+            gh pr comment "${{ github.event.pull_request.number }}" \
+              --body-file "$RUNNER_TEMP/gate-report.md"
+          elif [ -f "$RUNNER_TEMP/gate-note.md" ]; then
+            gh pr comment "${{ github.event.pull_request.number }}" \
+              --body-file "$RUNNER_TEMP/gate-note.md"
+          fi

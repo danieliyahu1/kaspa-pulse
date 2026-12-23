@@ -82,6 +82,10 @@ the health probes from a running server.
 
 Single container, single replica, no secrets required.
 
+- **Quality gate (PRs)** — `.github/workflows/quality-gate.yaml` runs crapper (CRAP, with
+  Gradle + JaCoCo coverage) and dryer (duplication) on the lines a PR changes, comments the
+  results on the PR, and fails on CRAP ≥ 10 or similarity ≥ 0.8. No agent is involved; if
+  the tools cannot run the check stays green and the reason is commented.
 - **Image** — `Dockerfile` builds the boot jar and runs it on `eclipse-temurin:21-jre` as
   uid/gid 1000 with a writable `/tmp` only. Ports: `8080` (public app), `9090` (internal
   health + Prometheus).
