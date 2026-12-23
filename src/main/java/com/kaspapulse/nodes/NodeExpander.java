@@ -21,7 +21,7 @@ public final class NodeExpander {
                 double angle = i * GOLDEN_ANGLE;
                 double radius = RADIUS_STEP * Math.sqrt(i);
                 nodes.add(new Node(
-                        place.cc() + "-" + place.city() + "-" + i,
+                        place.cc() + "-" + place.city() + "-" + nodes.size(),
                         place.city(),
                         place.cc(),
                         round4(place.lat() + radius * Math.sin(angle)),

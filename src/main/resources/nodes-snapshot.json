@@ -1,0 +1,1557 @@
+{
+  "source" : "kasnodes.com",
+  "sourceUrl" : "https://kasnodes.com/network/geography",
+  "updatedAt" : "2026-12-23T18:00:54.005748800Z",
+  "places" : 157,
+  "countries" : 43,
+  "count" : 258,
+  "nodes" : [ {
+    "id" : "DE-Falkenstein-0",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.5,
+    "lng" : 12.4
+  }, {
+    "id" : "DE-Falkenstein-1",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.5372,
+    "lng" : 12.3351
+  }, {
+    "id" : "DE-Falkenstein-2",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.4225,
+    "lng" : 12.4109
+  }, {
+    "id" : "DE-Falkenstein-3",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.5756,
+    "lng" : 12.4927
+  }, {
+    "id" : "DE-Falkenstein-4",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.4808,
+    "lng" : 12.2267
+  }, {
+    "id" : "DE-Falkenstein-5",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.434,
+    "lng" : 12.566
+  }, {
+    "id" : "DE-Falkenstein-6",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.6301,
+    "lng" : 12.344
+  }, {
+    "id" : "DE-Falkenstein-7",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.3709,
+    "lng" : 12.2927
+  }, {
+    "id" : "DE-Falkenstein-8",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.5534,
+    "lng" : 12.6338
+  }, {
+    "id" : "DE-Falkenstein-9",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.563,
+    "lng" : 12.156
+  }, {
+    "id" : "DE-Falkenstein-10",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.3425,
+    "lng" : 12.5179
+  }, {
+    "id" : "DE-Falkenstein-11",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.6741,
+    "lng" : 12.4873
+  }, {
+    "id" : "DE-Falkenstein-12",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.4045,
+    "lng" : 12.1362
+  }, {
+    "id" : "DE-Falkenstein-13",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.4574,
+    "lng" : 12.7099
+  }, {
+    "id" : "DE-Falkenstein-14",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.6684,
+    "lng" : 12.2106
+  }, {
+    "id" : "DE-Falkenstein-15",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.2888,
+    "lng" : 12.3562
+  }, {
+    "id" : "DE-Falkenstein-16",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.6418,
+    "lng" : 12.6692
+  }, {
+    "id" : "DE-Falkenstein-17",
+    "city" : "Falkenstein",
+    "cc" : "DE",
+    "lat" : 50.5094,
+    "lng" : 12.0375
+  }, {
+    "id" : "DE-Nuremberg-18",
+    "city" : "Nuremberg",
+    "cc" : "DE",
+    "lat" : 49.5,
+    "lng" : 11.1
+  }, {
+    "id" : "DE-Nuremberg-19",
+    "city" : "Nuremberg",
+    "cc" : "DE",
+    "lat" : 49.5372,
+    "lng" : 11.0351
+  }, {
+    "id" : "DE-Nuremberg-20",
+    "city" : "Nuremberg",
+    "cc" : "DE",
+    "lat" : 49.4225,
+    "lng" : 11.1109
+  }, {
+    "id" : "DE-Nuremberg-21",
+    "city" : "Nuremberg",
+    "cc" : "DE",
+    "lat" : 49.5756,
+    "lng" : 11.1927
+  }, {
+    "id" : "DE-Nuremberg-22",
+    "city" : "Nuremberg",
+    "cc" : "DE",
+    "lat" : 49.4808,
+    "lng" : 10.9267
+  }, {
+    "id" : "DE-Nuremberg-23",
+    "city" : "Nuremberg",
+    "cc" : "DE",
+    "lat" : 49.434,
+    "lng" : 11.266
+  }, {
+    "id" : "DE-Nuremberg-24",
+    "city" : "Nuremberg",
+    "cc" : "DE",
+    "lat" : 49.6301,
+    "lng" : 11.044
+  }, {
+    "id" : "DE-Nuremberg-25",
+    "city" : "Nuremberg",
+    "cc" : "DE",
+    "lat" : 49.3709,
+    "lng" : 10.9927
+  }, {
+    "id" : "DE-Nuremberg-26",
+    "city" : "Nuremberg",
+    "cc" : "DE",
+    "lat" : 49.5534,
+    "lng" : 11.3338
+  }, {
+    "id" : "DE-Nuremberg-27",
+    "city" : "Nuremberg",
+    "cc" : "DE",
+    "lat" : 49.563,
+    "lng" : 10.856
+  }, {
+    "id" : "DE-Nuremberg-28",
+    "city" : "Nuremberg",
+    "cc" : "DE",
+    "lat" : 49.3425,
+    "lng" : 11.2179
+  }, {
+    "id" : "DE-Nuremberg-29",
+    "city" : "Nuremberg",
+    "cc" : "DE",
+    "lat" : 49.6741,
+    "lng" : 11.1873
+  }, {
+    "id" : "FI-Helsinki-30",
+    "city" : "Helsinki",
+    "cc" : "FI",
+    "lat" : 60.2,
+    "lng" : 24.9
+  }, {
+    "id" : "FI-Helsinki-31",
+    "city" : "Helsinki",
+    "cc" : "FI",
+    "lat" : 60.2372,
+    "lng" : 24.8351
+  }, {
+    "id" : "FI-Helsinki-32",
+    "city" : "Helsinki",
+    "cc" : "FI",
+    "lat" : 60.1225,
+    "lng" : 24.9109
+  }, {
+    "id" : "FI-Helsinki-33",
+    "city" : "Helsinki",
+    "cc" : "FI",
+    "lat" : 60.2756,
+    "lng" : 24.9927
+  }, {
+    "id" : "FI-Helsinki-34",
+    "city" : "Helsinki",
+    "cc" : "FI",
+    "lat" : 60.1808,
+    "lng" : 24.7267
+  }, {
+    "id" : "FI-Helsinki-35",
+    "city" : "Helsinki",
+    "cc" : "FI",
+    "lat" : 60.134,
+    "lng" : 25.066
+  }, {
+    "id" : "FI-Helsinki-36",
+    "city" : "Helsinki",
+    "cc" : "FI",
+    "lat" : 60.3301,
+    "lng" : 24.844
+  }, {
+    "id" : "FI-Helsinki-37",
+    "city" : "Helsinki",
+    "cc" : "FI",
+    "lat" : 60.0709,
+    "lng" : 24.7927
+  }, {
+    "id" : "FI-Helsinki-38",
+    "city" : "Helsinki",
+    "cc" : "FI",
+    "lat" : 60.2534,
+    "lng" : 25.1338
+  }, {
+    "id" : "FI-Helsinki-39",
+    "city" : "Helsinki",
+    "cc" : "FI",
+    "lat" : 60.263,
+    "lng" : 24.656
+  }, {
+    "id" : "DE-Frankfurt am Main-40",
+    "city" : "Frankfurt am Main",
+    "cc" : "DE",
+    "lat" : 50.1,
+    "lng" : 8.7
+  }, {
+    "id" : "DE-Frankfurt am Main-41",
+    "city" : "Frankfurt am Main",
+    "cc" : "DE",
+    "lat" : 50.1372,
+    "lng" : 8.6351
+  }, {
+    "id" : "DE-Frankfurt am Main-42",
+    "city" : "Frankfurt am Main",
+    "cc" : "DE",
+    "lat" : 50.0225,
+    "lng" : 8.7109
+  }, {
+    "id" : "DE-Frankfurt am Main-43",
+    "city" : "Frankfurt am Main",
+    "cc" : "DE",
+    "lat" : 50.1756,
+    "lng" : 8.7927
+  }, {
+    "id" : "DE-Frankfurt am Main-44",
+    "city" : "Frankfurt am Main",
+    "cc" : "DE",
+    "lat" : 50.0808,
+    "lng" : 8.5267
+  }, {
+    "id" : "DE-Frankfurt am Main-45",
+    "city" : "Frankfurt am Main",
+    "cc" : "DE",
+    "lat" : 50.034,
+    "lng" : 8.866
+  }, {
+    "id" : "DE-Frankfurt am Main-46",
+    "city" : "Frankfurt am Main",
+    "cc" : "DE",
+    "lat" : 50.2301,
+    "lng" : 8.644
+  }, {
+    "id" : "DE-Frankfurt am Main-47",
+    "city" : "Frankfurt am Main",
+    "cc" : "DE",
+    "lat" : 49.9709,
+    "lng" : 8.5927
+  }, {
+    "id" : "DE-Frankfurt am Main-48",
+    "city" : "Frankfurt am Main",
+    "cc" : "DE",
+    "lat" : 50.1534,
+    "lng" : 8.9338
+  }, {
+    "id" : "SG-Singapore-49",
+    "city" : "Singapore",
+    "cc" : "SG",
+    "lat" : 1.3,
+    "lng" : 103.9
+  }, {
+    "id" : "SG-Singapore-50",
+    "city" : "Singapore",
+    "cc" : "SG",
+    "lat" : 1.3372,
+    "lng" : 103.8351
+  }, {
+    "id" : "SG-Singapore-51",
+    "city" : "Singapore",
+    "cc" : "SG",
+    "lat" : 1.2225,
+    "lng" : 103.9109
+  }, {
+    "id" : "SG-Singapore-52",
+    "city" : "Singapore",
+    "cc" : "SG",
+    "lat" : 1.3756,
+    "lng" : 103.9927
+  }, {
+    "id" : "SG-Singapore-53",
+    "city" : "Singapore",
+    "cc" : "SG",
+    "lat" : 1.2808,
+    "lng" : 103.7267
+  }, {
+    "id" : "SG-Singapore-54",
+    "city" : "Singapore",
+    "cc" : "SG",
+    "lat" : 1.234,
+    "lng" : 104.066
+  }, {
+    "id" : "FR-Lauterbourg-55",
+    "city" : "Lauterbourg",
+    "cc" : "FR",
+    "lat" : 49.0,
+    "lng" : 8.2
+  }, {
+    "id" : "FR-Lauterbourg-56",
+    "city" : "Lauterbourg",
+    "cc" : "FR",
+    "lat" : 49.0372,
+    "lng" : 8.1351
+  }, {
+    "id" : "FR-Lauterbourg-57",
+    "city" : "Lauterbourg",
+    "cc" : "FR",
+    "lat" : 48.9225,
+    "lng" : 8.2109
+  }, {
+    "id" : "FR-Lauterbourg-58",
+    "city" : "Lauterbourg",
+    "cc" : "FR",
+    "lat" : 49.0756,
+    "lng" : 8.2927
+  }, {
+    "id" : "FR-Lauterbourg-59",
+    "city" : "Lauterbourg",
+    "cc" : "FR",
+    "lat" : 48.9808,
+    "lng" : 8.0267
+  }, {
+    "id" : "FR-Lauterbourg-60",
+    "city" : "Lauterbourg",
+    "cc" : "FR",
+    "lat" : 48.934,
+    "lng" : 8.366
+  }, {
+    "id" : "RU-Moscow-61",
+    "city" : "Moscow",
+    "cc" : "RU",
+    "lat" : 55.8,
+    "lng" : 37.6
+  }, {
+    "id" : "RU-Moscow-62",
+    "city" : "Moscow",
+    "cc" : "RU",
+    "lat" : 55.8372,
+    "lng" : 37.5351
+  }, {
+    "id" : "RU-Moscow-63",
+    "city" : "Moscow",
+    "cc" : "RU",
+    "lat" : 55.7225,
+    "lng" : 37.6109
+  }, {
+    "id" : "RU-Moscow-64",
+    "city" : "Moscow",
+    "cc" : "RU",
+    "lat" : 55.8756,
+    "lng" : 37.6927
+  }, {
+    "id" : "RU-Moscow-65",
+    "city" : "Moscow",
+    "cc" : "RU",
+    "lat" : 55.7808,
+    "lng" : 37.4267
+  }, {
+    "id" : "PL-Warsaw-66",
+    "city" : "Warsaw",
+    "cc" : "PL",
+    "lat" : 52.2,
+    "lng" : 21.0
+  }, {
+    "id" : "PL-Warsaw-67",
+    "city" : "Warsaw",
+    "cc" : "PL",
+    "lat" : 52.2372,
+    "lng" : 20.9351
+  }, {
+    "id" : "PL-Warsaw-68",
+    "city" : "Warsaw",
+    "cc" : "PL",
+    "lat" : 52.1225,
+    "lng" : 21.0109
+  }, {
+    "id" : "PL-Warsaw-69",
+    "city" : "Warsaw",
+    "cc" : "PL",
+    "lat" : 52.2756,
+    "lng" : 21.0927
+  }, {
+    "id" : "PL-Warsaw-70",
+    "city" : "Warsaw",
+    "cc" : "PL",
+    "lat" : 52.1808,
+    "lng" : 20.8267
+  }, {
+    "id" : "US-Manassas-71",
+    "city" : "Manassas",
+    "cc" : "US",
+    "lat" : 38.8,
+    "lng" : -77.5
+  }, {
+    "id" : "US-Manassas-72",
+    "city" : "Manassas",
+    "cc" : "US",
+    "lat" : 38.8372,
+    "lng" : -77.5649
+  }, {
+    "id" : "US-Manassas-73",
+    "city" : "Manassas",
+    "cc" : "US",
+    "lat" : 38.7225,
+    "lng" : -77.4891
+  }, {
+    "id" : "US-Manassas-74",
+    "city" : "Manassas",
+    "cc" : "US",
+    "lat" : 38.8756,
+    "lng" : -77.4073
+  }, {
+    "id" : "GB-London-75",
+    "city" : "London",
+    "cc" : "GB",
+    "lat" : 51.5,
+    "lng" : -0.1
+  }, {
+    "id" : "GB-London-76",
+    "city" : "London",
+    "cc" : "GB",
+    "lat" : 51.5372,
+    "lng" : -0.1649
+  }, {
+    "id" : "GB-London-77",
+    "city" : "London",
+    "cc" : "GB",
+    "lat" : 51.4225,
+    "lng" : -0.0891
+  }, {
+    "id" : "GB-London-78",
+    "city" : "London",
+    "cc" : "GB",
+    "lat" : 51.5756,
+    "lng" : -0.0073
+  }, {
+    "id" : "FR-Roubaix-79",
+    "city" : "Roubaix",
+    "cc" : "FR",
+    "lat" : 50.7,
+    "lng" : 3.2
+  }, {
+    "id" : "FR-Roubaix-80",
+    "city" : "Roubaix",
+    "cc" : "FR",
+    "lat" : 50.7372,
+    "lng" : 3.1351
+  }, {
+    "id" : "FR-Roubaix-81",
+    "city" : "Roubaix",
+    "cc" : "FR",
+    "lat" : 50.6225,
+    "lng" : 3.2109
+  }, {
+    "id" : "FR-Roubaix-82",
+    "city" : "Roubaix",
+    "cc" : "FR",
+    "lat" : 50.7756,
+    "lng" : 3.2927
+  }, {
+    "id" : "DE-Berlin-83",
+    "city" : "Berlin",
+    "cc" : "DE",
+    "lat" : 52.5,
+    "lng" : 13.4
+  }, {
+    "id" : "DE-Berlin-84",
+    "city" : "Berlin",
+    "cc" : "DE",
+    "lat" : 52.5372,
+    "lng" : 13.3351
+  }, {
+    "id" : "DE-Berlin-85",
+    "city" : "Berlin",
+    "cc" : "DE",
+    "lat" : 52.4225,
+    "lng" : 13.4109
+  }, {
+    "id" : "DE-Berlin-86",
+    "city" : "Berlin",
+    "cc" : "DE",
+    "lat" : 52.5756,
+    "lng" : 13.4927
+  }, {
+    "id" : "AU-Sydney-87",
+    "city" : "Sydney",
+    "cc" : "AU",
+    "lat" : -33.9,
+    "lng" : 151.2
+  }, {
+    "id" : "AU-Sydney-88",
+    "city" : "Sydney",
+    "cc" : "AU",
+    "lat" : -33.8628,
+    "lng" : 151.1351
+  }, {
+    "id" : "AU-Sydney-89",
+    "city" : "Sydney",
+    "cc" : "AU",
+    "lat" : -33.9775,
+    "lng" : 151.2109
+  }, {
+    "id" : "AU-Sydney-90",
+    "city" : "Sydney",
+    "cc" : "AU",
+    "lat" : -33.8244,
+    "lng" : 151.2927
+  }, {
+    "id" : "AT-Vienna-91",
+    "city" : "Vienna",
+    "cc" : "AT",
+    "lat" : 48.2,
+    "lng" : 16.4
+  }, {
+    "id" : "AT-Vienna-92",
+    "city" : "Vienna",
+    "cc" : "AT",
+    "lat" : 48.2372,
+    "lng" : 16.3351
+  }, {
+    "id" : "AT-Vienna-93",
+    "city" : "Vienna",
+    "cc" : "AT",
+    "lat" : 48.1225,
+    "lng" : 16.4109
+  }, {
+    "id" : "AT-Vienna-94",
+    "city" : "Vienna",
+    "cc" : "AT",
+    "lat" : 48.2756,
+    "lng" : 16.4927
+  }, {
+    "id" : "US-Boston-95",
+    "city" : "Boston",
+    "cc" : "US",
+    "lat" : 42.4,
+    "lng" : -71.1
+  }, {
+    "id" : "US-Boston-96",
+    "city" : "Boston",
+    "cc" : "US",
+    "lat" : 42.4372,
+    "lng" : -71.1649
+  }, {
+    "id" : "US-Boston-97",
+    "city" : "Boston",
+    "cc" : "US",
+    "lat" : 42.3225,
+    "lng" : -71.0891
+  }, {
+    "id" : "CA-Montréal-98",
+    "city" : "Montréal",
+    "cc" : "CA",
+    "lat" : 45.5,
+    "lng" : -73.6
+  }, {
+    "id" : "CA-Montréal-99",
+    "city" : "Montréal",
+    "cc" : "CA",
+    "lat" : 45.5372,
+    "lng" : -73.6649
+  }, {
+    "id" : "CA-Montréal-100",
+    "city" : "Montréal",
+    "cc" : "CA",
+    "lat" : 45.4225,
+    "lng" : -73.5891
+  }, {
+    "id" : "KR-Seoul-101",
+    "city" : "Seoul",
+    "cc" : "KR",
+    "lat" : 37.6,
+    "lng" : 127.0
+  }, {
+    "id" : "KR-Seoul-102",
+    "city" : "Seoul",
+    "cc" : "KR",
+    "lat" : 37.6372,
+    "lng" : 126.9351
+  }, {
+    "id" : "KR-Seoul-103",
+    "city" : "Seoul",
+    "cc" : "KR",
+    "lat" : 37.5225,
+    "lng" : 127.0109
+  }, {
+    "id" : "JP-Tokyo-104",
+    "city" : "Tokyo",
+    "cc" : "JP",
+    "lat" : 35.7,
+    "lng" : 139.7
+  }, {
+    "id" : "JP-Tokyo-105",
+    "city" : "Tokyo",
+    "cc" : "JP",
+    "lat" : 35.7372,
+    "lng" : 139.6351
+  }, {
+    "id" : "JP-Tokyo-106",
+    "city" : "Tokyo",
+    "cc" : "JP",
+    "lat" : 35.6225,
+    "lng" : 139.7109
+  }, {
+    "id" : "US-Houston-107",
+    "city" : "Houston",
+    "cc" : "US",
+    "lat" : 29.8,
+    "lng" : -95.4
+  }, {
+    "id" : "US-Houston-108",
+    "city" : "Houston",
+    "cc" : "US",
+    "lat" : 29.8372,
+    "lng" : -95.4649
+  }, {
+    "id" : "BR-São Paulo-109",
+    "city" : "São Paulo",
+    "cc" : "BR",
+    "lat" : -23.5,
+    "lng" : -46.6
+  }, {
+    "id" : "BR-São Paulo-110",
+    "city" : "São Paulo",
+    "cc" : "BR",
+    "lat" : -23.4628,
+    "lng" : -46.6649
+  }, {
+    "id" : "FR-Paris-111",
+    "city" : "Paris",
+    "cc" : "FR",
+    "lat" : 48.9,
+    "lng" : 2.3
+  }, {
+    "id" : "FR-Paris-112",
+    "city" : "Paris",
+    "cc" : "FR",
+    "lat" : 48.9372,
+    "lng" : 2.2351
+  }, {
+    "id" : "CA-Beauharnois-113",
+    "city" : "Beauharnois",
+    "cc" : "CA",
+    "lat" : 45.3,
+    "lng" : -73.9
+  }, {
+    "id" : "CA-Beauharnois-114",
+    "city" : "Beauharnois",
+    "cc" : "CA",
+    "lat" : 45.3372,
+    "lng" : -73.9649
+  }, {
+    "id" : "US-Ashburn-115",
+    "city" : "Ashburn",
+    "cc" : "US",
+    "lat" : 39.0,
+    "lng" : -77.5
+  }, {
+    "id" : "US-Ashburn-116",
+    "city" : "Ashburn",
+    "cc" : "US",
+    "lat" : 39.0372,
+    "lng" : -77.5649
+  }, {
+    "id" : "TR-Istanbul-117",
+    "city" : "Istanbul",
+    "cc" : "TR",
+    "lat" : 41.0,
+    "lng" : 28.9
+  }, {
+    "id" : "TR-Istanbul-118",
+    "city" : "Istanbul",
+    "cc" : "TR",
+    "lat" : 41.0372,
+    "lng" : 28.8351
+  }, {
+    "id" : "ES-Madrid-119",
+    "city" : "Madrid",
+    "cc" : "ES",
+    "lat" : 40.4,
+    "lng" : -3.7
+  }, {
+    "id" : "ES-Madrid-120",
+    "city" : "Madrid",
+    "cc" : "ES",
+    "lat" : 40.4372,
+    "lng" : -3.7649
+  }, {
+    "id" : "ZA-Cape Town-121",
+    "city" : "Cape Town",
+    "cc" : "ZA",
+    "lat" : -33.9,
+    "lng" : 18.4
+  }, {
+    "id" : "ZA-Cape Town-122",
+    "city" : "Cape Town",
+    "cc" : "ZA",
+    "lat" : -33.8628,
+    "lng" : 18.3351
+  }, {
+    "id" : "US-Dallas-123",
+    "city" : "Dallas",
+    "cc" : "US",
+    "lat" : 32.8,
+    "lng" : -96.8
+  }, {
+    "id" : "US-Dallas-124",
+    "city" : "Dallas",
+    "cc" : "US",
+    "lat" : 32.8372,
+    "lng" : -96.8649
+  }, {
+    "id" : "US-Miami-125",
+    "city" : "Miami",
+    "cc" : "US",
+    "lat" : 25.8,
+    "lng" : -80.2
+  }, {
+    "id" : "US-Miami-126",
+    "city" : "Miami",
+    "cc" : "US",
+    "lat" : 25.8372,
+    "lng" : -80.2649
+  }, {
+    "id" : "BG-Sofia-127",
+    "city" : "Sofia",
+    "cc" : "BG",
+    "lat" : 42.7,
+    "lng" : 23.3
+  }, {
+    "id" : "BG-Sofia-128",
+    "city" : "Sofia",
+    "cc" : "BG",
+    "lat" : 42.7372,
+    "lng" : 23.2351
+  }, {
+    "id" : "PL-Warsaw-129",
+    "city" : "Warsaw",
+    "cc" : "PL",
+    "lat" : 52.2,
+    "lng" : 21.1
+  }, {
+    "id" : "PL-Warsaw-130",
+    "city" : "Warsaw",
+    "cc" : "PL",
+    "lat" : 52.2372,
+    "lng" : 21.0351
+  }, {
+    "id" : "RU-Mytishchi-131",
+    "city" : "Mytishchi",
+    "cc" : "RU",
+    "lat" : 55.9,
+    "lng" : 37.7
+  }, {
+    "id" : "RU-Vyksa-132",
+    "city" : "Vyksa",
+    "cc" : "RU",
+    "lat" : 55.4,
+    "lng" : 42.1
+  }, {
+    "id" : "CA-Saskatoon-133",
+    "city" : "Saskatoon",
+    "cc" : "CA",
+    "lat" : 52.1,
+    "lng" : -106.7
+  }, {
+    "id" : "DE-Karlsruhe-134",
+    "city" : "Karlsruhe",
+    "cc" : "DE",
+    "lat" : 49.0,
+    "lng" : 8.4
+  }, {
+    "id" : "SI-Kranj-135",
+    "city" : "Kranj",
+    "cc" : "SI",
+    "lat" : 46.2,
+    "lng" : 14.4
+  }, {
+    "id" : "RU-Saint Petersburg-136",
+    "city" : "Saint Petersburg",
+    "cc" : "RU",
+    "lat" : 59.9,
+    "lng" : 30.3
+  }, {
+    "id" : "MX-León de los Aldama-137",
+    "city" : "León de los Aldama",
+    "cc" : "MX",
+    "lat" : 21.1,
+    "lng" : -101.7
+  }, {
+    "id" : "NL-Oegstgeest-138",
+    "city" : "Oegstgeest",
+    "cc" : "NL",
+    "lat" : 52.2,
+    "lng" : 4.5
+  }, {
+    "id" : "RU-Novosibirsk-139",
+    "city" : "Novosibirsk",
+    "cc" : "RU",
+    "lat" : 55.0,
+    "lng" : 82.9
+  }, {
+    "id" : "NZ-Auckland-140",
+    "city" : "Auckland",
+    "cc" : "NZ",
+    "lat" : -36.8,
+    "lng" : 174.8
+  }, {
+    "id" : "AT-Graz-141",
+    "city" : "Graz",
+    "cc" : "AT",
+    "lat" : 47.1,
+    "lng" : 15.4
+  }, {
+    "id" : "US-San Diego-142",
+    "city" : "San Diego",
+    "cc" : "US",
+    "lat" : 32.7,
+    "lng" : -117.2
+  }, {
+    "id" : "PL-Kraków-143",
+    "city" : "Kraków",
+    "cc" : "PL",
+    "lat" : 50.1,
+    "lng" : 19.9
+  }, {
+    "id" : "US-Reston-144",
+    "city" : "Reston",
+    "cc" : "US",
+    "lat" : 39.0,
+    "lng" : -77.3
+  }, {
+    "id" : "US-Granbury-145",
+    "city" : "Granbury",
+    "cc" : "US",
+    "lat" : 32.4,
+    "lng" : -97.7
+  }, {
+    "id" : "US-Chicago-146",
+    "city" : "Chicago",
+    "cc" : "US",
+    "lat" : 41.9,
+    "lng" : -87.7
+  }, {
+    "id" : "TH-Ko Samui-147",
+    "city" : "Ko Samui",
+    "cc" : "TH",
+    "lat" : 9.5,
+    "lng" : 99.9
+  }, {
+    "id" : "US-Cary-148",
+    "city" : "Cary",
+    "cc" : "US",
+    "lat" : 35.8,
+    "lng" : -78.8
+  }, {
+    "id" : "US-Leonardtown-149",
+    "city" : "Leonardtown",
+    "cc" : "US",
+    "lat" : 38.3,
+    "lng" : -76.6
+  }, {
+    "id" : "US-Ogden-150",
+    "city" : "Ogden",
+    "cc" : "US",
+    "lat" : 41.2,
+    "lng" : -111.9
+  }, {
+    "id" : "AL-Tirana-151",
+    "city" : "Tirana",
+    "cc" : "AL",
+    "lat" : 41.3,
+    "lng" : 19.8
+  }, {
+    "id" : "AU-Brisbane-152",
+    "city" : "Brisbane",
+    "cc" : "AU",
+    "lat" : -27.5,
+    "lng" : 153.0
+  }, {
+    "id" : "DE-Munich-153",
+    "city" : "Munich",
+    "cc" : "DE",
+    "lat" : 48.1,
+    "lng" : 11.6
+  }, {
+    "id" : "IT-Bologna-154",
+    "city" : "Bologna",
+    "cc" : "IT",
+    "lat" : 44.5,
+    "lng" : 11.3
+  }, {
+    "id" : "TH-Songkhla-155",
+    "city" : "Songkhla",
+    "cc" : "TH",
+    "lat" : 7.2,
+    "lng" : 100.6
+  }, {
+    "id" : "TW-Taipei-156",
+    "city" : "Taipei",
+    "cc" : "TW",
+    "lat" : 25.1,
+    "lng" : 121.5
+  }, {
+    "id" : "HK-Hong Kong-157",
+    "city" : "Hong Kong",
+    "cc" : "HK",
+    "lat" : 22.3,
+    "lng" : 114.2
+  }, {
+    "id" : "US-Salt Lake City-158",
+    "city" : "Salt Lake City",
+    "cc" : "US",
+    "lat" : 40.8,
+    "lng" : -111.9
+  }, {
+    "id" : "TW-Banqiao-159",
+    "city" : "Banqiao",
+    "cc" : "TW",
+    "lat" : 25.0,
+    "lng" : 121.5
+  }, {
+    "id" : "CA-Toronto-160",
+    "city" : "Toronto",
+    "cc" : "CA",
+    "lat" : 43.7,
+    "lng" : -79.4
+  }, {
+    "id" : "US-Loveland-161",
+    "city" : "Loveland",
+    "cc" : "US",
+    "lat" : 40.4,
+    "lng" : -105.1
+  }, {
+    "id" : "US-Roosevelt-162",
+    "city" : "Roosevelt",
+    "cc" : "US",
+    "lat" : 40.3,
+    "lng" : -110.0
+  }, {
+    "id" : "US-Santa Ana-163",
+    "city" : "Santa Ana",
+    "cc" : "US",
+    "lat" : 33.7,
+    "lng" : -117.9
+  }, {
+    "id" : "US-Kearney-164",
+    "city" : "Kearney",
+    "cc" : "US",
+    "lat" : 40.7,
+    "lng" : -99.1
+  }, {
+    "id" : "FR-Lyon-165",
+    "city" : "Lyon",
+    "cc" : "FR",
+    "lat" : 45.7,
+    "lng" : 4.8
+  }, {
+    "id" : "US-Irvine-166",
+    "city" : "Irvine",
+    "cc" : "US",
+    "lat" : 33.7,
+    "lng" : -117.8
+  }, {
+    "id" : "US-Tacoma-167",
+    "city" : "Tacoma",
+    "cc" : "US",
+    "lat" : 47.3,
+    "lng" : -122.4
+  }, {
+    "id" : "MX-Santiago de Querétaro-168",
+    "city" : "Santiago de Querétaro",
+    "cc" : "MX",
+    "lat" : 20.6,
+    "lng" : -100.4
+  }, {
+    "id" : "US-Buford-169",
+    "city" : "Buford",
+    "cc" : "US",
+    "lat" : 34.1,
+    "lng" : -84.0
+  }, {
+    "id" : "AR-Chajarí-170",
+    "city" : "Chajarí",
+    "cc" : "AR",
+    "lat" : -30.8,
+    "lng" : -58.0
+  }, {
+    "id" : "US-Gainesville-171",
+    "city" : "Gainesville",
+    "cc" : "US",
+    "lat" : 38.8,
+    "lng" : -77.6
+  }, {
+    "id" : "US-San Jose-172",
+    "city" : "San Jose",
+    "cc" : "US",
+    "lat" : 37.3,
+    "lng" : -121.9
+  }, {
+    "id" : "FO-Selatrað-173",
+    "city" : "Selatrað",
+    "cc" : "FO",
+    "lat" : 62.2,
+    "lng" : -6.9
+  }, {
+    "id" : "RS-Obrenovac-174",
+    "city" : "Obrenovac",
+    "cc" : "RS",
+    "lat" : 44.7,
+    "lng" : 20.2
+  }, {
+    "id" : "US-Greensboro-175",
+    "city" : "Greensboro",
+    "cc" : "US",
+    "lat" : 36.1,
+    "lng" : -79.8
+  }, {
+    "id" : "TR-Gebze-176",
+    "city" : "Gebze",
+    "cc" : "TR",
+    "lat" : 40.8,
+    "lng" : 29.4
+  }, {
+    "id" : "US-Winslow-177",
+    "city" : "Winslow",
+    "cc" : "US",
+    "lat" : 44.5,
+    "lng" : -69.6
+  }, {
+    "id" : "US-Marietta-178",
+    "city" : "Marietta",
+    "cc" : "US",
+    "lat" : 33.9,
+    "lng" : -84.6
+  }, {
+    "id" : "CA-Winnipeg-179",
+    "city" : "Winnipeg",
+    "cc" : "CA",
+    "lat" : 49.9,
+    "lng" : -97.1
+  }, {
+    "id" : "NL-Eindhoven-180",
+    "city" : "Eindhoven",
+    "cc" : "NL",
+    "lat" : 51.4,
+    "lng" : 5.5
+  }, {
+    "id" : "KR-Seosan-181",
+    "city" : "Seosan",
+    "cc" : "KR",
+    "lat" : 36.8,
+    "lng" : 126.5
+  }, {
+    "id" : "PT-Fafe-182",
+    "city" : "Fafe",
+    "cc" : "PT",
+    "lat" : 41.5,
+    "lng" : -8.2
+  }, {
+    "id" : "IT-Jesi-183",
+    "city" : "Jesi",
+    "cc" : "IT",
+    "lat" : 43.5,
+    "lng" : 13.2
+  }, {
+    "id" : "DE-Bargfeld-Stegen-184",
+    "city" : "Bargfeld-Stegen",
+    "cc" : "DE",
+    "lat" : 53.8,
+    "lng" : 10.2
+  }, {
+    "id" : "SE-Stockholm-185",
+    "city" : "Stockholm",
+    "cc" : "SE",
+    "lat" : 59.4,
+    "lng" : 17.9
+  }, {
+    "id" : "FR-Longjumeau-186",
+    "city" : "Longjumeau",
+    "cc" : "FR",
+    "lat" : 48.7,
+    "lng" : 2.3
+  }, {
+    "id" : "AE-Dubai-187",
+    "city" : "Dubai",
+    "cc" : "AE",
+    "lat" : 25.1,
+    "lng" : 55.3
+  }, {
+    "id" : "IT-Palermo-188",
+    "city" : "Palermo",
+    "cc" : "IT",
+    "lat" : 38.1,
+    "lng" : 13.4
+  }, {
+    "id" : "US-Indianapolis-189",
+    "city" : "Indianapolis",
+    "cc" : "US",
+    "lat" : 39.7,
+    "lng" : -86.3
+  }, {
+    "id" : "BR-Campinas-190",
+    "city" : "Campinas",
+    "cc" : "BR",
+    "lat" : -22.9,
+    "lng" : -47.1
+  }, {
+    "id" : "US-Keokuk-191",
+    "city" : "Keokuk",
+    "cc" : "US",
+    "lat" : 40.4,
+    "lng" : -91.4
+  }, {
+    "id" : "US-Albuquerque-192",
+    "city" : "Albuquerque",
+    "cc" : "US",
+    "lat" : 35.1,
+    "lng" : -106.7
+  }, {
+    "id" : "SG-Singapore-193",
+    "city" : "Singapore",
+    "cc" : "SG",
+    "lat" : 1.3,
+    "lng" : 103.7
+  }, {
+    "id" : "RU-Smolensk-194",
+    "city" : "Smolensk",
+    "cc" : "RU",
+    "lat" : 54.8,
+    "lng" : 32.1
+  }, {
+    "id" : "US-Reno-195",
+    "city" : "Reno",
+    "cc" : "US",
+    "lat" : 39.4,
+    "lng" : -119.7
+  }, {
+    "id" : "CA-Calgary-196",
+    "city" : "Calgary",
+    "cc" : "CA",
+    "lat" : 51.1,
+    "lng" : -114.1
+  }, {
+    "id" : "HR-Trnovec Bartolovečki-197",
+    "city" : "Trnovec Bartolovečki",
+    "cc" : "HR",
+    "lat" : 46.3,
+    "lng" : 16.4
+  }, {
+    "id" : "US-Wildwood-198",
+    "city" : "Wildwood",
+    "cc" : "US",
+    "lat" : 28.9,
+    "lng" : -82.0
+  }, {
+    "id" : "GP-Pointe-à-Pitre-199",
+    "city" : "Pointe-à-Pitre",
+    "cc" : "GP",
+    "lat" : 16.2,
+    "lng" : -61.5
+  }, {
+    "id" : "CA-Rigaud-200",
+    "city" : "Rigaud",
+    "cc" : "CA",
+    "lat" : 45.5,
+    "lng" : -74.3
+  }, {
+    "id" : "PL-Świnoujście-201",
+    "city" : "Świnoujście",
+    "cc" : "PL",
+    "lat" : 53.9,
+    "lng" : 14.2
+  }, {
+    "id" : "US-Buffalo-202",
+    "city" : "Buffalo",
+    "cc" : "US",
+    "lat" : 45.2,
+    "lng" : -93.9
+  }, {
+    "id" : "GB-Rochdale-203",
+    "city" : "Rochdale",
+    "cc" : "GB",
+    "lat" : 53.6,
+    "lng" : -2.2
+  }, {
+    "id" : "US-Kansas City-204",
+    "city" : "Kansas City",
+    "cc" : "US",
+    "lat" : 39.1,
+    "lng" : -94.6
+  }, {
+    "id" : "HK-Hoi Fu Court-205",
+    "city" : "Hoi Fu Court",
+    "cc" : "HK",
+    "lat" : 22.3,
+    "lng" : 114.2
+  }, {
+    "id" : "RO-Bucharest-206",
+    "city" : "Bucharest",
+    "cc" : "RO",
+    "lat" : 44.4,
+    "lng" : 26.1
+  }, {
+    "id" : "US-Dandridge-207",
+    "city" : "Dandridge",
+    "cc" : "US",
+    "lat" : 36.0,
+    "lng" : -83.4
+  }, {
+    "id" : "US-Las Vegas-208",
+    "city" : "Las Vegas",
+    "cc" : "US",
+    "lat" : 36.2,
+    "lng" : -115.1
+  }, {
+    "id" : "AU-Melbourne-209",
+    "city" : "Melbourne",
+    "cc" : "AU",
+    "lat" : -37.8,
+    "lng" : 145.0
+  }, {
+    "id" : "PL-Wrocław-210",
+    "city" : "Wrocław",
+    "cc" : "PL",
+    "lat" : 51.1,
+    "lng" : 17.0
+  }, {
+    "id" : "FR-Lille-211",
+    "city" : "Lille",
+    "cc" : "FR",
+    "lat" : 50.6,
+    "lng" : 3.1
+  }, {
+    "id" : "CZ-Prague-212",
+    "city" : "Prague",
+    "cc" : "CZ",
+    "lat" : 50.1,
+    "lng" : 14.4
+  }, {
+    "id" : "US-Davie-213",
+    "city" : "Davie",
+    "cc" : "US",
+    "lat" : 26.1,
+    "lng" : -80.2
+  }, {
+    "id" : "US-Missoula-214",
+    "city" : "Missoula",
+    "cc" : "US",
+    "lat" : 46.9,
+    "lng" : -114.0
+  }, {
+    "id" : "US-Easton-215",
+    "city" : "Easton",
+    "cc" : "US",
+    "lat" : 40.7,
+    "lng" : -75.2
+  }, {
+    "id" : "DE-Köln-216",
+    "city" : "Köln",
+    "cc" : "DE",
+    "lat" : 50.9,
+    "lng" : 7.0
+  }, {
+    "id" : "DE-Pforzheim-217",
+    "city" : "Pforzheim",
+    "cc" : "DE",
+    "lat" : 48.9,
+    "lng" : 8.7
+  }, {
+    "id" : "US-Pittsburgh-218",
+    "city" : "Pittsburgh",
+    "cc" : "US",
+    "lat" : 40.4,
+    "lng" : -80.0
+  }, {
+    "id" : "CN-Shanghai-219",
+    "city" : "Shanghai",
+    "cc" : "CN",
+    "lat" : 31.2,
+    "lng" : 121.5
+  }, {
+    "id" : "RU-Saint Petersburg-220",
+    "city" : "Saint Petersburg",
+    "cc" : "RU",
+    "lat" : 59.9,
+    "lng" : 30.4
+  }, {
+    "id" : "US-Orlando-221",
+    "city" : "Orlando",
+    "cc" : "US",
+    "lat" : 28.5,
+    "lng" : -81.3
+  }, {
+    "id" : "US-Los Angeles-222",
+    "city" : "Los Angeles",
+    "cc" : "US",
+    "lat" : 34.1,
+    "lng" : -118.2
+  }, {
+    "id" : "US-Huntsville-223",
+    "city" : "Huntsville",
+    "cc" : "US",
+    "lat" : 34.7,
+    "lng" : -86.6
+  }, {
+    "id" : "US-Washington-224",
+    "city" : "Washington",
+    "cc" : "US",
+    "lat" : 38.9,
+    "lng" : -77.0
+  }, {
+    "id" : "US-Rittman-225",
+    "city" : "Rittman",
+    "cc" : "US",
+    "lat" : 41.0,
+    "lng" : -81.8
+  }, {
+    "id" : "DE-Düsseldorf-226",
+    "city" : "Düsseldorf",
+    "cc" : "DE",
+    "lat" : 51.2,
+    "lng" : 6.8
+  }, {
+    "id" : "CH-Losone-227",
+    "city" : "Losone",
+    "cc" : "CH",
+    "lat" : 46.2,
+    "lng" : 8.8
+  }, {
+    "id" : "US-Johnson-228",
+    "city" : "Johnson",
+    "cc" : "US",
+    "lat" : 36.1,
+    "lng" : -94.2
+  }, {
+    "id" : "US-Omaha-229",
+    "city" : "Omaha",
+    "cc" : "US",
+    "lat" : 41.3,
+    "lng" : -95.9
+  }, {
+    "id" : "PT-Viseu-230",
+    "city" : "Viseu",
+    "cc" : "PT",
+    "lat" : 40.7,
+    "lng" : -7.9
+  }, {
+    "id" : "MY-Kuala Lumpur-231",
+    "city" : "Kuala Lumpur",
+    "cc" : "MY",
+    "lat" : 3.1,
+    "lng" : 101.7
+  }, {
+    "id" : "US-Sioux Falls-232",
+    "city" : "Sioux Falls",
+    "cc" : "US",
+    "lat" : 43.5,
+    "lng" : -96.7
+  }, {
+    "id" : "US-Libby-233",
+    "city" : "Libby",
+    "cc" : "US",
+    "lat" : 48.4,
+    "lng" : -115.6
+  }, {
+    "id" : "DE-Jena-234",
+    "city" : "Jena",
+    "cc" : "DE",
+    "lat" : 50.9,
+    "lng" : 11.6
+  }, {
+    "id" : "US-Spring-235",
+    "city" : "Spring",
+    "cc" : "US",
+    "lat" : 30.1,
+    "lng" : -95.4
+  }, {
+    "id" : "US-Fargo-236",
+    "city" : "Fargo",
+    "cc" : "US",
+    "lat" : 46.9,
+    "lng" : -96.8
+  }, {
+    "id" : "CN-Nanjing-237",
+    "city" : "Nanjing",
+    "cc" : "CN",
+    "lat" : 32.1,
+    "lng" : 118.8
+  }, {
+    "id" : "ES-Logroño-238",
+    "city" : "Logroño",
+    "cc" : "ES",
+    "lat" : 42.5,
+    "lng" : -2.4
+  }, {
+    "id" : "IT-Catanzaro-239",
+    "city" : "Catanzaro",
+    "cc" : "IT",
+    "lat" : 38.9,
+    "lng" : 16.6
+  }, {
+    "id" : "BR-Dianópolis-240",
+    "city" : "Dianópolis",
+    "cc" : "BR",
+    "lat" : -11.6,
+    "lng" : -46.8
+  }, {
+    "id" : "IL-Modi‘in Makkabbim Re‘ut-241",
+    "city" : "Modi‘in Makkabbim Re‘ut",
+    "cc" : "IL",
+    "lat" : 31.9,
+    "lng" : 35.0
+  }, {
+    "id" : "US-Buffalo-242",
+    "city" : "Buffalo",
+    "cc" : "US",
+    "lat" : 42.9,
+    "lng" : -78.9
+  }, {
+    "id" : "NL-Enschede-243",
+    "city" : "Enschede",
+    "cc" : "NL",
+    "lat" : 52.2,
+    "lng" : 6.9
+  }, {
+    "id" : "PT-Lisbon-244",
+    "city" : "Lisbon",
+    "cc" : "PT",
+    "lat" : 38.7,
+    "lng" : -9.1
+  }, {
+    "id" : "PT-Faro-245",
+    "city" : "Faro",
+    "cc" : "PT",
+    "lat" : 37.0,
+    "lng" : -7.9
+  }, {
+    "id" : "PH-Mabalacat City-246",
+    "city" : "Mabalacat City",
+    "cc" : "PH",
+    "lat" : 15.2,
+    "lng" : 120.6
+  }, {
+    "id" : "US-New York City-247",
+    "city" : "New York City",
+    "cc" : "US",
+    "lat" : 40.7,
+    "lng" : -74.0
+  }, {
+    "id" : "TH-Kathu-248",
+    "city" : "Kathu",
+    "cc" : "TH",
+    "lat" : 7.9,
+    "lng" : 98.3
+  }, {
+    "id" : "TH-Saladan-249",
+    "city" : "Saladan",
+    "cc" : "TH",
+    "lat" : 7.6,
+    "lng" : 99.0
+  }, {
+    "id" : "TH-Phuket-250",
+    "city" : "Phuket",
+    "cc" : "TH",
+    "lat" : 7.9,
+    "lng" : 98.4
+  }, {
+    "id" : "US-Wilkes-Barre-251",
+    "city" : "Wilkes-Barre",
+    "cc" : "US",
+    "lat" : 41.2,
+    "lng" : -75.9
+  }, {
+    "id" : "RU-Kursk-252",
+    "city" : "Kursk",
+    "cc" : "RU",
+    "lat" : 51.7,
+    "lng" : 36.2
+  }, {
+    "id" : "FI-Mäntsälä-253",
+    "city" : "Mäntsälä",
+    "cc" : "FI",
+    "lat" : 60.6,
+    "lng" : 25.3
+  }, {
+    "id" : "ES-Castelldefels-254",
+    "city" : "Castelldefels",
+    "cc" : "ES",
+    "lat" : 41.3,
+    "lng" : 2.0
+  }, {
+    "id" : "OM-Muscat-255",
+    "city" : "Muscat",
+    "cc" : "OM",
+    "lat" : 23.6,
+    "lng" : 58.4
+  }, {
+    "id" : "DE-Dortmund-256",
+    "city" : "Dortmund",
+    "cc" : "DE",
+    "lat" : 51.5,
+    "lng" : 7.5
+  }, {
+    "id" : "ZA-Johannesburg-257",
+    "city" : "Johannesburg",
+    "cc" : "ZA",
+    "lat" : -26.2,
+    "lng" : 28.0
+  } ]
+}
