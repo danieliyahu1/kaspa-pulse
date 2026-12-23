@@ -1,0 +1,16 @@
+{
+  "name": "kaspa-pulse-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/app.js --bundle --format=esm --minify --outfile=../src/main/resources/static/app.bundle.js"
+  },
+  "dependencies": {
+    "globe.gl": "^2.46.2",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

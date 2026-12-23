@@ -2,9 +2,52 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Every public Kaspa node on a globe. Every accepted block is a pulse." />
     <title>Kaspa Pulse</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='10' fill='%2370c7ba'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="/style.css" />
   </head>
   <body>
     <div id="globe"></div>
+    <div class="vignette"></div>
+
+    <header class="hud hud-tl">
+      <div class="brand"><span class="dot"></span>KASPA PULSE</div>
+      <div class="tagline">every public node · every accepted block</div>
+      <div class="stats">
+        <div>
+          <div class="stat-label">Blocks</div>
+          <div class="stat-value" id="blocks">0</div>
+        </div>
+        <div>
+          <div class="stat-label">Transactions</div>
+          <div class="stat-value" id="txs">0</div>
+        </div>
+        <div>
+          <div class="stat-label">Blocks / s</div>
+          <div class="stat-value" id="bps">—</div>
+        </div>
+      </div>
+    </header>
+
+    <div class="hud hud-bl">
+      <span class="status" id="status" data-state="connecting">CONNECTING</span>
+      <span><strong id="nodes">—</strong> public nodes</span>
+      <span id="places"></span>
+      <span>nodes updated <span id="updated">—</span></span>
+    </div>
+
+    <div class="hud hud-br">
+      data: <a href="https://kasnodes.com/network/geography" target="_blank" rel="noreferrer">kasnodes.com</a> ·
+      <a href="https://api.kaspa.org" target="_blank" rel="noreferrer">api.kaspa.org</a><br />
+      drag to orbit · scroll to zoom · inspired by
+      <a href="https://github.com/bilawalsidhu/gods-eye-view" target="_blank" rel="noreferrer">gods-eye-view</a>
+    </div>
+
+    <script type="module" src="/app.bundle.js"></script>
   </body>
 </html>
