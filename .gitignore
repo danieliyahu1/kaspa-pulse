@@ -1,0 +1,7 @@
+.gradle/
+build/
+frontend/node_modules/
+.metrics/
+.idea/
+*.iml
+out/
