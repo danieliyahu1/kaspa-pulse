@@ -32,7 +32,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: kaspa-pulse
-          image: ghcr.io/danieliyahu1/kaspa-pulse:sha-7f34fa9cfdcc7bca1d99b990572b84ca1fb38c88@sha256:8d8cd3bf249fd3c3a0e1db0e108db8d6d867a6e2967ad4db1624804ac270d6f7
+          image: ghcr.io/danieliyahu1/kaspa-pulse:sha-ca363fc23c99c1b9d288c2e30ecca148e15f46ec@sha256:32096e1342294c2a223a2328f84b057a3b60075e95d4a5d570760c041fc457a8
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
