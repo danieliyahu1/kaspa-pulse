@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: kaspa-pulse
+
+server:
+  port: 8080
+
+kaspa:
+  api-url: https://api.kaspa.org
+  poll-interval-ms: 750
+  feed:
+    enabled: true
+  nodes:
+    source-url: https://kasnodes.com/network/geography
+    refresh-enabled: true
+    refresh-cron: "0 17 3 * * *"
