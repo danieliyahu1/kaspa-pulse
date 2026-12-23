@@ -4,8 +4,6 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.within;
 
 import com.kaspapulse.kaspa.Block;
-import java.util.ArrayList;
-import java.util.List;
 import org.junit.jupiter.api.Test;
 
 class FeedStatsTest {
@@ -15,16 +13,11 @@ class FeedStatsTest {
         return new Block("h", 1, 1, timestampMs, txCount);
     }
 
-    private static List<Block> blocks(long timestampMs, int count) {
-        List<Block> list = new ArrayList<>();
-        for (int i = 0; i < count; i++) list.add(block(timestampMs, 1));
-        return list;
-    }
-
     @Test
     void countsBlocksAndTransactions() {
-        stats.record(List.of(block(1000, 2), block(1100, 3)));
-        stats.record(List.of(block(2000, 1)));
+        stats.record(block(1000, 2));
+        stats.record(block(1100, 3));
+        stats.record(block(2000, 1));
 
         StatsView view = stats.snapshot();
 
@@ -36,7 +29,7 @@ class FeedStatsTest {
     @Test
     void steadyTenBlocksPerSecondReadsAsTen() {
         for (int second = 1; second <= 10; second++) {
-            stats.record(blocks(second * 1000L, 10));
+            for (int i = 0; i < 10; i++) stats.record(block(second * 1000L, 1));
         }
 
         assertThat(stats.snapshot().blocksPerSecond()).isCloseTo(10.0, within(1e-6));
@@ -44,8 +37,8 @@ class FeedStatsTest {
 
     @Test
     void blocksOlderThanFiveSecondsOfBlockTimeArePruned() {
-        stats.record(blocks(1000, 5));
-        stats.record(List.of(block(6001, 1)));
+        for (int i = 0; i < 5; i++) stats.record(block(1000, 1));
+        stats.record(block(6001, 1));
 
         assertThat(stats.snapshot().blocksPerSecond()).isCloseTo(1 / 5.0, within(1e-6));
     }

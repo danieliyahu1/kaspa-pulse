@@ -1,37 +1,24 @@
 package com.kaspapulse.kaspa;
 
 import com.fasterxml.jackson.databind.JsonNode;
-import java.util.ArrayList;
-import java.util.Comparator;
-import java.util.List;
 
-/** Parses api.kaspa.org responses into the domain types. */
+/** Parses Kaspa RPC block JSON into the domain type. */
 public final class KaspaJson {
     private KaspaJson() {}
 
-    public static Sink parseSink(JsonNode root) {
-        String hash = root.path("sink").asText("");
-        if (hash.isBlank()) throw new IllegalArgumentException("blockdag response has no sink");
-        return new Sink(hash, root.path("virtualDaaScore").asLong());
-    }
-
-    public static List<Block> parseBlocks(JsonNode root) {
-        List<Block> blocks = new ArrayList<>();
-        for (JsonNode block : root.path("blocks")) {
-            JsonNode verbose = block.path("verboseData");
-            String hash = text(verbose, "hash");
-            if (hash == null) hash = text(block.path("header"), "hash");
-            if (hash == null) continue;
-            JsonNode header = block.path("header");
-            blocks.add(new Block(
-                    hash,
-                    header.path("daaScore").asLong(),
-                    verbose.path("blueScore").asLong(),
-                    header.path("timestamp").asLong(),
-                    txCount(block, verbose)));
-        }
-        blocks.sort(Comparator.comparingLong(Block::daaScore));
-        return blocks;
+    /** Returns null when the node has no usable hash for the block. */
+    public static Block parseBlock(JsonNode block) {
+        JsonNode verbose = block.path("verboseData");
+        String hash = text(verbose, "hash");
+        if (hash == null) hash = text(block.path("header"), "hash");
+        if (hash == null) return null;
+        JsonNode header = block.path("header");
+        return new Block(
+                hash,
+                header.path("daaScore").asLong(),
+                verbose.path("blueScore").asLong(),
+                header.path("timestamp").asLong(),
+                txCount(block, verbose));
     }
 
     private static String text(JsonNode node, String field) {

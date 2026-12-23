@@ -1,7 +1,6 @@
 package com.kaspapulse.web;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.mockito.Mockito.when;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.request;
@@ -9,20 +8,16 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 
 import com.kaspapulse.feed.FeedService;
 import com.kaspapulse.kaspa.Block;
-import com.kaspapulse.kaspa.KaspaApi;
-import com.kaspapulse.kaspa.Sink;
-import java.util.List;
 import org.hamcrest.Matchers;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.http.MediaType;
-import org.springframework.test.context.bean.override.mockito.MockitoBean;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.MvcResult;
 
-@SpringBootTest(properties = {"kaspa.feed.enabled=false", "kaspa.nodes.refresh-enabled=false"})
+@SpringBootTest(properties = {"kaspa.wrpc.enabled=false"})
 @AutoConfigureMockMvc
 class PulseControllerTest {
     @Autowired
@@ -30,9 +25,6 @@ class PulseControllerTest {
 
     @Autowired
     private FeedService feed;
-
-    @MockitoBean
-    private KaspaApi api;
 
     @Test
     void servesTheNodeCatalog() throws Exception {
@@ -59,11 +51,8 @@ class PulseControllerTest {
                 .andExpect(request().asyncStarted())
                 .andReturn();
 
-        when(api.sink()).thenReturn(new Sink("sink1", 1));
-        feed.pollOnce();
-        when(api.blocksAfter("sink1"))
-                .thenReturn(List.of(new Block("block-hash-1", 2, 2, 1234, 3)));
-        feed.pollOnce();
+        feed.onConnected();
+        feed.onBlock(new Block("block-hash-1", 2, 2, 1234, 3));
 
         String body = stream.getResponse().getContentAsString();
         assertThat(body)
@@ -75,7 +64,6 @@ class PulseControllerTest {
 
     @Test
     void servesTheFrontendPage() throws Exception {
-        mvc.perform(get("/"))
-                .andExpect(status().isOk());
+        mvc.perform(get("/")).andExpect(status().isOk());
     }
 }

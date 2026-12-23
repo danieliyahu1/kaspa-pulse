@@ -6,14 +6,20 @@ server:
   port: 8080
 
 kaspa:
-  api-url: https://api.kaspa.org
-  # Optional data token from https://hub.kaspa.stream — raises the rate limit.
-  api-key: ${KASPA_API_KEY:}
-  # A /blocks poll costs 10 + ~2 per returned block (free tier budget: 1500,
-  # slow refill). With an API token, lower this to ~2500 for a live feed.
-  poll-interval-ms: 35000
-  feed:
+  wrpc:
     enabled: true
+    # Optional explicit endpoint (wss://host/kaspa/mainnet/wrpc/json).
+    # Empty = discover a public node through the Kaspa Public Node Network resolvers.
+    url: ${KASPA_WRPC_URL:}
+    resolvers:
+      - https://eric.kaspa.stream
+      - https://maxim.kaspa.stream
+      - https://troy.kaspa.stream
+      - https://alex.kaspa.red
+      - https://mike.kaspa.red
+      - https://mark.kaspa.green
+      - https://jack.kaspa.blue
+    reconnect-interval-ms: 5000
   nodes:
     source-url: https://kasnodes.com/network/geography
     refresh-enabled: true
