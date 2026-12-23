@@ -1,0 +1,18 @@
+# Public application Service. The environment's routing layer reaches this
+# ClusterIP directly. The metrics port is not exposed here — it is served by the
+# separate kaspa-pulse-metrics Service and never receives public traffic.
+apiVersion: v1
+kind: Service
+metadata:
+  name: kaspa-pulse
+  namespace: kaspa-pulse
+  labels:
+    app: kaspa-pulse
+    app.kubernetes.io/name: kaspa-pulse
+spec:
+  type: ClusterIP
+  selector: { app: kaspa-pulse }
+  ports:
+    - name: http
+      port: 8080
+      targetPort: http

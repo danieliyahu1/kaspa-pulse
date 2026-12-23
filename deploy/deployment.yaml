@@ -1,0 +1,82 @@
+# kaspa-pulse — Deployment. Spring Boot serves the globe and API on port 8080
+# and health + Prometheus metrics on the internal port 9090.
+#
+# The image is pinned by the build-and-push workflow to the source commit SHA
+# and the registry digest, so the deployed bytes are immutable and traceable.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: kaspa-pulse
+  namespace: kaspa-pulse
+  labels:
+    app: kaspa-pulse
+    app.kubernetes.io/name: kaspa-pulse
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: kaspa-pulse }
+  template:
+    metadata:
+      labels:
+        app: kaspa-pulse
+        app.kubernetes.io/name: kaspa-pulse
+    spec:
+      automountServiceAccountToken: false
+      terminationGracePeriodSeconds: 30
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1000
+        runAsGroup: 1000
+        fsGroup: 1000
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: kaspa-pulse
+          image: ghcr.io/danieliyahu1/kaspa-pulse:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8080
+            - name: metrics
+              containerPort: 9090
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: 750m
+              memory: 512Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+          # Let endpoint removal propagate before SIGTERM stops the listener.
+          lifecycle:
+            preStop:
+              exec:
+                command: ["/bin/sh", "-c", "sleep 5"]
+          startupProbe:
+            httpGet: { path: /actuator/health/readiness, port: metrics }
+            periodSeconds: 5
+            timeoutSeconds: 3
+            failureThreshold: 30
+          readinessProbe:
+            httpGet: { path: /actuator/health/readiness, port: metrics }
+            periodSeconds: 10
+            timeoutSeconds: 3
+            failureThreshold: 3
+          livenessProbe:
+            httpGet: { path: /actuator/health/liveness, port: metrics }
+            periodSeconds: 10
+            timeoutSeconds: 5
+            failureThreshold: 5
+          volumeMounts:
+            # The JVM writes its temp files (Tomcat work dir, perf data) here;
+            # everything else on the root filesystem stays read-only.
+            - name: tmp
+              mountPath: /tmp
+      volumes:
+        - name: tmp
+          emptyDir:
+            sizeLimit: 64Mi

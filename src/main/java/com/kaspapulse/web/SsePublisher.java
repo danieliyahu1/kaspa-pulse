@@ -1,6 +1,8 @@
 package com.kaspapulse.web;
 
 import com.kaspapulse.feed.EventPublisher;
+import io.micrometer.core.instrument.Gauge;
+import io.micrometer.core.instrument.MeterRegistry;
 import java.io.IOException;
 import java.util.List;
 import java.util.concurrent.CopyOnWriteArrayList;
@@ -16,6 +18,12 @@ public class SsePublisher implements EventPublisher {
     private static final Logger log = LoggerFactory.getLogger(SsePublisher.class);
 
     private final List<SseEmitter> emitters = new CopyOnWriteArrayList<>();
+
+    public SsePublisher(MeterRegistry registry) {
+        Gauge.builder("kaspa.pulse.sse.subscribers", emitters, List::size)
+                .description("Currently open browser event streams")
+                .register(registry);
+    }
 
     public SseEmitter subscribe() {
         SseEmitter emitter = new SseEmitter(0L);

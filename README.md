@@ -74,8 +74,38 @@ npm run build   # writes ../src/main/resources/static/app.bundle.js
 
 Unit tests cover the block JSON parser, wRPC message parser (against a captured
 `blockAddedNotification`), resolver endpoint discovery, feed reconnect/state logic, stats,
-node page parser, expander, catalog service, feed service transitions, and a MockMvc
-SSE/endpoint integration test.
+node page parser, expander, catalog service, feed service transitions, a MockMvc
+SSE/endpoint integration test, and a metrics test that scrapes `/actuator/prometheus` and
+the health probes from a running server.
+
+## Deployment
+
+Single container, single replica, no secrets required.
+
+- **Image** — `Dockerfile` builds the boot jar and runs it on `eclipse-temurin:21-jre` as
+  uid/gid 1000 with a writable `/tmp` only. Ports: `8080` (public app), `9090` (internal
+  health + Prometheus).
+- **CI/CD** — `.github/workflows/build-and-push.yaml` runs tests + kubeconform + the
+  delivery contract check, builds and publishes the `linux/arm64` image to
+  `ghcr.io/danieliyahu1/kaspa-pulse` (tags `latest` and `sha-<commit>`), smoke-tests the
+  published image read-only, then commits `chore: pin image to <commit>` which rewrites
+  `deploy/deployment.yaml` to `ghcr.io/danieliyahu1/kaspa-pulse:sha-<commit>@sha256:<digest>`.
+  That generated pin commit only touches `deploy/**`, so it does not trigger another build.
+- **Manifests** — `deploy/` holds the namespace, Deployment (probes, resource limits,
+  hardened pod security context), public ClusterIP Service on 8080, internal metrics
+  ClusterIP Service on 9090, `VMServiceScrape`, `NetworkPolicy`, and the Grafana dashboard
+  ConfigMap (`observability` namespace, label `grafana_dashboard: "1"`). Argo CD's
+  `kaspa-pulse` Application (in the `oci-k3s-starter` repo) syncs this directory.
+- **Public route** — the Cloudflare Tunnel route `kaspa-pulse.danieliyahu.com` →
+  `http://kaspa-pulse.kaspa-pulse.svc.cluster.local:8080` (defined in
+  `oci-k3s-starter/terraform/locals.tf`).
+- **Metrics** — `/actuator/prometheus` on 9090 exposes `http_server_requests_seconds_*`
+  (rate, errors, latency histogram), `kaspa_pulse_blocks_total`,
+  `kaspa_pulse_transactions_total`, `kaspa_pulse_blocks_per_second`,
+  `kaspa_pulse_wrpc_connected`, `kaspa_pulse_wrpc_connects_total`,
+  `kaspa_pulse_wrpc_connect_failures_total`, `kaspa_pulse_sse_subscribers`, and the JVM /
+  process binders. Probes: `/actuator/health`, `/actuator/health/readiness`,
+  `/actuator/health/liveness`.
 
 ## Credits
 

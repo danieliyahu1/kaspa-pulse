@@ -5,6 +5,26 @@ spring:
 server:
   port: 8080
 
+# Health and Prometheus metrics live on their own internal container port,
+# never on the public application port.
+management:
+  server:
+    port: 9090
+  endpoints:
+    web:
+      exposure:
+        include: health,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
+  metrics:
+    tags:
+      application: kaspa-pulse
+    distribution:
+      percentiles-histogram:
+        http.server.requests: true
+
 kaspa:
   wrpc:
     enabled: true

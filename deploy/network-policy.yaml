@@ -1,0 +1,26 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: kaspa-pulse
+  namespace: kaspa-pulse
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/name: kaspa-pulse
+  # Public traffic reaches the app port through the environment routing layer;
+  # only the observability namespace may scrape the internal metrics port.
+  # Egress is unrestricted because the wRPC node, the PNN resolvers and the
+  # kasnodes.com refresh are all resolved over the internet at runtime.
+  policyTypes:
+    - Ingress
+  ingress:
+    - ports:
+        - port: 8080
+          protocol: TCP
+    - from:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: observability
+      ports:
+        - port: 9090
+          protocol: TCP

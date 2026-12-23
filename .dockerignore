@@ -1,0 +1,10 @@
+.git
+.github
+.gradle
+build
+target
+.metrics
+.idea
+*.iml
+frontend/node_modules
+deploy

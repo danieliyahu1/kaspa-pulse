@@ -1,0 +1,19 @@
+# Internal metrics Service. It selects the same application pods but exposes
+# only the metrics port, and its `app.kubernetes.io/component: metrics` label is
+# what the VMServiceScrape below matches — so the public Service is never picked
+# up as a scrape target.
+apiVersion: v1
+kind: Service
+metadata:
+  name: kaspa-pulse-metrics
+  namespace: kaspa-pulse
+  labels:
+    app.kubernetes.io/name: kaspa-pulse
+    app.kubernetes.io/component: metrics
+spec:
+  type: ClusterIP
+  selector: { app: kaspa-pulse }
+  ports:
+    - name: metrics
+      port: 9090
+      targetPort: metrics

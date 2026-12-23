@@ -1,0 +1,230 @@
+# Application overview dashboard. The Grafana sidecar picks up any ConfigMap
+# labelled `grafana_dashboard: "1"`, so this lands in Grafana automatically.
+#
+# Every query targets a metric the app actually emits:
+#   kaspa_pulse_*   — FeedService / WrpcFeed / SsePublisher (Micrometer)
+#   http_server_*   — Spring Boot web instrumentation
+#   jvm_*, process_* — Micrometer JVM binders
+# All series carry job="kaspa-pulse" via the VMServiceScrape jobLabel and
+# application="kaspa-pulse" via management.metrics.tags.application.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: kaspa-pulse-dashboard
+  namespace: observability
+  labels:
+    grafana_dashboard: "1"
+data:
+  kaspa-pulse-overview.json: |
+    {
+      "uid": "kaspa-pulse-overview",
+      "title": "Kaspa Pulse / Overview",
+      "tags": ["kaspa-pulse"],
+      "timezone": "UTC",
+      "editable": false,
+      "schemaVersion": 39,
+      "refresh": "30s",
+      "time": { "from": "now-6h", "to": "now" },
+      "templating": { "list": [] },
+      "panels": [
+        {
+          "id": 1,
+          "type": "stat",
+          "title": "wRPC connected",
+          "description": "1 when the wRPC BlockAdded subscription is open, 0 while reconnecting.",
+          "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" },
+          "gridPos": { "h": 5, "w": 4, "x": 0, "y": 0 },
+          "fieldConfig": { "defaults": { "unit": "none", "decimals": 0 }, "overrides": [] },
+          "targets": [
+            { "refId": "A", "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" }, "expr": "max(kaspa_pulse_wrpc_connected{job=\"kaspa-pulse\"}) or vector(0)", "legendFormat": "connected" }
+          ]
+        },
+        {
+          "id": 2,
+          "type": "stat",
+          "title": "Blocks / sec",
+          "description": "Accepted blocks per second (5m average).",
+          "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" },
+          "gridPos": { "h": 5, "w": 5, "x": 4, "y": 0 },
+          "fieldConfig": { "defaults": { "unit": "reqps", "decimals": 2 }, "overrides": [] },
+          "targets": [
+            { "refId": "A", "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" }, "expr": "sum(rate(kaspa_pulse_blocks_total{job=\"kaspa-pulse\"}[$__rate_interval])) or vector(0)", "legendFormat": "blocks" }
+          ]
+        },
+        {
+          "id": 3,
+          "type": "stat",
+          "title": "Transactions / sec",
+          "description": "Transactions contained in accepted blocks per second (5m average).",
+          "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" },
+          "gridPos": { "h": 5, "w": 5, "x": 9, "y": 0 },
+          "fieldConfig": { "defaults": { "unit": "reqps", "decimals": 2 }, "overrides": [] },
+          "targets": [
+            { "refId": "A", "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" }, "expr": "sum(rate(kaspa_pulse_transactions_total{job=\"kaspa-pulse\"}[$__rate_interval])) or vector(0)", "legendFormat": "transactions" }
+          ]
+        },
+        {
+          "id": 4,
+          "type": "stat",
+          "title": "Open browsers",
+          "description": "Currently connected SSE event streams.",
+          "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" },
+          "gridPos": { "h": 5, "w": 5, "x": 14, "y": 0 },
+          "fieldConfig": { "defaults": { "unit": "none", "decimals": 0 }, "overrides": [] },
+          "targets": [
+            { "refId": "A", "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" }, "expr": "max(kaspa_pulse_sse_subscribers{job=\"kaspa-pulse\"}) or vector(0)", "legendFormat": "subscribers" }
+          ]
+        },
+        {
+          "id": 5,
+          "type": "stat",
+          "title": "wRPC connect failures (1h)",
+          "description": "Connection attempts that failed or found no public endpoint in the last hour.",
+          "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" },
+          "gridPos": { "h": 5, "w": 5, "x": 19, "y": 0 },
+          "fieldConfig": { "defaults": { "unit": "none", "decimals": 0 }, "overrides": [] },
+          "targets": [
+            { "refId": "A", "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" }, "expr": "sum(increase(kaspa_pulse_wrpc_connect_failures_total{job=\"kaspa-pulse\"}[1h])) or vector(0)", "legendFormat": "failures" }
+          ]
+        },
+        {
+          "id": 6,
+          "type": "timeseries",
+          "title": "Accepted blocks and transactions per second",
+          "description": "Network block rate seen by the wRPC subscription.",
+          "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" },
+          "gridPos": { "h": 8, "w": 12, "x": 0, "y": 5 },
+          "interval": "20s",
+          "fieldConfig": {
+            "defaults": {
+              "unit": "reqps",
+              "decimals": 2,
+              "custom": {
+                "axisLabel": "per second",
+                "drawStyle": "line",
+                "fillOpacity": 10,
+                "lineWidth": 2,
+                "stacking": { "mode": "none" },
+                "showPoints": "never"
+              }
+            },
+            "overrides": []
+          },
+          "targets": [
+            { "refId": "A", "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" }, "expr": "sum(rate(kaspa_pulse_blocks_total{job=\"kaspa-pulse\"}[$__rate_interval]))", "legendFormat": "blocks" },
+            { "refId": "B", "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" }, "expr": "sum(rate(kaspa_pulse_transactions_total{job=\"kaspa-pulse\"}[$__rate_interval]))", "legendFormat": "transactions" }
+          ]
+        },
+        {
+          "id": 7,
+          "type": "timeseries",
+          "title": "HTTP request rate by status",
+          "description": "Requests handled by Spring Boot on the public port, split by response status, plus the 5xx error rate.",
+          "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" },
+          "gridPos": { "h": 8, "w": 12, "x": 12, "y": 5 },
+          "interval": "20s",
+          "fieldConfig": {
+            "defaults": {
+              "unit": "reqps",
+              "decimals": 2,
+              "custom": {
+                "axisLabel": "requests / s",
+                "drawStyle": "line",
+                "fillOpacity": 10,
+                "lineWidth": 2,
+                "stacking": { "mode": "none" },
+                "showPoints": "never"
+              }
+            },
+            "overrides": []
+          },
+          "targets": [
+            { "refId": "A", "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" }, "expr": "sum by (status) (rate(http_server_requests_seconds_count{job=\"kaspa-pulse\"}[$__rate_interval]))", "legendFormat": "{{status}}" },
+            { "refId": "B", "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" }, "expr": "sum(rate(http_server_requests_seconds_count{job=\"kaspa-pulse\",status=~\"5..\"}[$__rate_interval])) or vector(0)", "legendFormat": "5xx errors" }
+          ]
+        },
+        {
+          "id": 8,
+          "type": "timeseries",
+          "title": "HTTP request duration p95",
+          "description": "95th percentile request duration from Spring Boot's http.server.requests histogram.",
+          "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" },
+          "gridPos": { "h": 8, "w": 12, "x": 0, "y": 13 },
+          "interval": "20s",
+          "fieldConfig": {
+            "defaults": {
+              "unit": "s",
+              "decimals": 3,
+              "custom": {
+                "axisLabel": "seconds",
+                "drawStyle": "line",
+                "fillOpacity": 10,
+                "lineWidth": 2,
+                "stacking": { "mode": "none" },
+                "showPoints": "never"
+              }
+            },
+            "overrides": []
+          },
+          "targets": [
+            { "refId": "A", "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" }, "expr": "histogram_quantile(0.95, sum by (le) (rate(http_server_requests_seconds_bucket{job=\"kaspa-pulse\"}[$__rate_interval])))", "legendFormat": "p95" }
+          ]
+        },
+        {
+          "id": 9,
+          "type": "timeseries",
+          "title": "JVM heap used",
+          "description": "Heap memory in use by the Spring Boot process.",
+          "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" },
+          "gridPos": { "h": 8, "w": 12, "x": 12, "y": 13 },
+          "interval": "20s",
+          "fieldConfig": {
+            "defaults": {
+              "unit": "bytes",
+              "decimals": 0,
+              "custom": {
+                "axisLabel": "bytes",
+                "drawStyle": "line",
+                "fillOpacity": 10,
+                "lineWidth": 2,
+                "stacking": { "mode": "none" },
+                "showPoints": "never"
+              }
+            },
+            "overrides": []
+          },
+          "targets": [
+            { "refId": "A", "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" }, "expr": "sum(jvm_memory_used_bytes{job=\"kaspa-pulse\",area=\"heap\"})", "legendFormat": "heap used" },
+            { "refId": "B", "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" }, "expr": "sum(jvm_memory_max_bytes{job=\"kaspa-pulse\",area=\"heap\"})", "legendFormat": "heap max" }
+          ]
+        },
+        {
+          "id": 10,
+          "type": "timeseries",
+          "title": "Process CPU and scrape health",
+          "description": "Process CPU usage (0-1) and whether VictoriaMetrics is scraping the metrics Service.",
+          "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" },
+          "gridPos": { "h": 8, "w": 24, "x": 0, "y": 21 },
+          "interval": "20s",
+          "fieldConfig": {
+            "defaults": {
+              "unit": "none",
+              "decimals": 2,
+              "custom": {
+                "axisLabel": "ratio / up",
+                "drawStyle": "line",
+                "fillOpacity": 10,
+                "lineWidth": 2,
+                "stacking": { "mode": "none" },
+                "showPoints": "never"
+              }
+            },
+            "overrides": []
+          },
+          "targets": [
+            { "refId": "A", "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" }, "expr": "process_cpu_usage{job=\"kaspa-pulse\"}", "legendFormat": "process cpu" },
+            { "refId": "B", "datasource": { "type": "prometheus", "uid": "VictoriaMetrics" }, "expr": "max(up{job=\"kaspa-pulse\"})", "legendFormat": "scrape up" }
+          ]
+        }
+      ]
+    }

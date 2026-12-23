@@ -7,6 +7,7 @@ import com.kaspapulse.feed.FeedService;
 import com.kaspapulse.feed.FeedStatus;
 import com.kaspapulse.feed.StatsView;
 import com.kaspapulse.kaspa.Block;
+import io.micrometer.core.instrument.simple.SimpleMeterRegistry;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
@@ -60,7 +61,8 @@ class WrpcFeedTest {
     }
 
     private final RecordingPublisher publisher = new RecordingPublisher();
-    private final FeedService feed = new FeedService(publisher);
+    private final SimpleMeterRegistry registry = new SimpleMeterRegistry();
+    private final FeedService feed = new FeedService(publisher, registry);
     private final FakeConnector connector = new FakeConnector();
 
     private WrpcFeed feedWith(Optional<String> url) {
@@ -70,7 +72,7 @@ class WrpcFeedTest {
                 return url;
             }
         };
-        return new WrpcFeed(endpoints, connector, feed);
+        return new WrpcFeed(endpoints, connector, feed, registry);
     }
 
     @Test

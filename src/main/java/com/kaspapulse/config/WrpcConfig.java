@@ -3,6 +3,7 @@ package com.kaspapulse.config;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.kaspapulse.feed.FeedService;
 import com.kaspapulse.wrpc.JdkWrpcConnector;
+import io.micrometer.core.instrument.MeterRegistry;
 import com.kaspapulse.wrpc.WrpcEndpoints;
 import com.kaspapulse.wrpc.WrpcFeed;
 import com.kaspapulse.wrpc.WrpcProperties;
@@ -22,7 +23,7 @@ public class WrpcConfig {
     }
 
     @Bean(destroyMethod = "close")
-    public WrpcFeed wrpcFeed(WrpcEndpoints endpoints, FeedService feed) {
-        return new WrpcFeed(endpoints, new JdkWrpcConnector(), feed);
+    public WrpcFeed wrpcFeed(WrpcEndpoints endpoints, FeedService feed, MeterRegistry registry) {
+        return new WrpcFeed(endpoints, new JdkWrpcConnector(), feed, registry);
     }
 }
