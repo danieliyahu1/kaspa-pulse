@@ -20,18 +20,20 @@ public final class KasnodesPage {
     private KasnodesPage() {}
 
     public static List<Place> parsePlaces(String html) {
-        String blob = decodedPayload(html);
-        Place[] places;
-        try {
-            places = JSON.readValue(placesArray(blob), Place[].class);
-        } catch (JsonProcessingException e) {
-            throw new IllegalArgumentException("places array is not valid JSON", e);
-        }
+        Place[] places = readPlaces(decodedPayload(html));
         List<Place> valid = new ArrayList<>();
         for (Place place : places) {
             if (isValid(place)) valid.add(place);
         }
         return valid;
+    }
+
+    private static Place[] readPlaces(String payload) {
+        try {
+            return JSON.readValue(placesArray(payload), Place[].class);
+        } catch (JsonProcessingException e) {
+            throw new IllegalArgumentException("places array is not valid JSON", e);
+        }
     }
 
     private static String decodedPayload(String html) {
@@ -56,34 +58,47 @@ public final class KasnodesPage {
         int key = payload.indexOf(PLACES_KEY);
         if (key < 0) throw new IllegalArgumentException("places not found in page payload");
         int start = payload.indexOf('[', key);
+        return payload.substring(start, closingBracket(payload, start) + 1);
+    }
+
+    private static int closingBracket(String payload, int start) {
         int depth = 0;
-        boolean inString = false;
-        boolean escaped = false;
         for (int i = start; i < payload.length(); i++) {
             char c = payload.charAt(i);
-            if (inString) {
-                if (escaped) escaped = false;
-                else if (c == '\\') escaped = true;
-                else if (c == '"') inString = false;
-            } else if (c == '"') {
-                inString = true;
+            if (c == '"') {
+                i = endOfString(payload, i);
             } else if (c == '[') {
                 depth++;
             } else if (c == ']' && --depth == 0) {
-                return payload.substring(start, i + 1);
+                return i;
             }
         }
         throw new IllegalArgumentException("unterminated places array");
     }
 
+    private static int endOfString(String payload, int quoteIndex) {
+        for (int i = quoteIndex + 1; i < payload.length(); i++) {
+            char c = payload.charAt(i);
+            if (c == '\\') i++;
+            else if (c == '"') return i;
+        }
+        throw new IllegalArgumentException("unterminated string in places array");
+    }
+
     private static boolean isValid(Place place) {
-        return place != null
-                && place.city() != null
+        return place != null && hasLocation(place) && place.nodes() > 0;
+    }
+
+    private static boolean hasLocation(Place place) {
+        return place.city() != null
                 && !place.city().isBlank()
                 && place.cc() != null
                 && place.cc().length() == 2
-                && place.lat() >= -90 && place.lat() <= 90
-                && place.lon() >= -180 && place.lon() <= 180
-                && place.nodes() > 0;
+                && inRange(place.lat(), 90)
+                && inRange(place.lon(), 180);
+    }
+
+    private static boolean inRange(double value, double bound) {
+        return value >= -bound && value <= bound;
     }
 }

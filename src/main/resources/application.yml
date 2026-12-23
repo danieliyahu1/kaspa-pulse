@@ -7,7 +7,11 @@ server:
 
 kaspa:
   api-url: https://api.kaspa.org
-  poll-interval-ms: 750
+  # Optional data token from https://hub.kaspa.stream — raises the rate limit.
+  api-key: ${KASPA_API_KEY:}
+  # A /blocks poll costs 10 + ~2 per returned block (free tier budget: 1500,
+  # slow refill). With an API token, lower this to ~2500 for a live feed.
+  poll-interval-ms: 35000
   feed:
     enabled: true
   nodes:

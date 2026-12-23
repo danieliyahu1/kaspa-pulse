@@ -5,9 +5,6 @@ import static org.assertj.core.api.Assertions.assertThat;
 import com.kaspapulse.kaspa.Block;
 import com.kaspapulse.kaspa.KaspaApi;
 import com.kaspapulse.kaspa.Sink;
-import java.time.Clock;
-import java.time.Instant;
-import java.time.ZoneOffset;
 import java.util.ArrayList;
 import java.util.List;
 import org.junit.jupiter.api.Test;
@@ -48,8 +45,7 @@ class FeedServiceTest {
 
     private final FakeApi api = new FakeApi();
     private final RecordingPublisher publisher = new RecordingPublisher();
-    private final Clock clock = Clock.fixed(Instant.ofEpochMilli(10_000), ZoneOffset.UTC);
-    private final FeedService feed = new FeedService(api, publisher, clock);
+    private final FeedService feed = new FeedService(api, publisher);
 
     @Test
     void startsInConnectingState() {
@@ -78,8 +74,8 @@ class FeedServiceTest {
                 .containsExactly(
                         new Block("h1", 101, 101, 1, 2),
                         new Block("h2", 102, 102, 2, 3));
-        assertThat(publisher.dataFor("stats")).containsExactly(new StatsView(2, 5, 0.0));
-        assertThat(feed.stats()).isEqualTo(new StatsView(2, 5, 0.0));
+        assertThat(publisher.dataFor("stats")).containsExactly(new StatsView(2, 5, 0.4));
+        assertThat(feed.stats()).isEqualTo(new StatsView(2, 5, 0.4));
     }
 
     @Test

@@ -42,8 +42,4 @@ public class SsePublisher implements EventPublisher {
             emitters.remove(emitter);
         }
     }
-
-    public int subscriberCount() {
-        return emitters.size();
-    }
 }

@@ -51,11 +51,24 @@ class KasnodesPageTest {
     void dropsPlacesWithInvalidCoordinatesOrCountry() {
         String placesJson = """
                 [{"city":"Bad","cc":"","lat":500,"lon":2.5,"nodes":2},
+                 {"city":"Bad2","cc":"GB","lat":51.5,"lon":-900,"nodes":4},
+                 {"city":"Bad3","cc":"GB","lat":51.5,"lon":-0.1,"nodes":0},
+                 {"city":"","cc":"GB","lat":51.5,"lon":-0.1,"nodes":4},
                  {"city":"Good","cc":"GB","lat":51.5,"lon":-0.1,"nodes":4}]""";
 
         List<Place> places = KasnodesPage.parsePlaces(pageWithPlacesPayload(placesJson));
 
         assertThat(places).containsExactly(new Place("Good", "GB", 51.5, -0.1, 4));
+    }
+
+    @Test
+    void rejectsUnterminatedPlacesArray() {
+        String placesJson = "[{\"city\":\"Good\",\"cc\":\"GB\",\"lat\":51.5,\"lon\":-0.1,\"nodes\":4}";
+        String payload = placesJson.replace("\"", "\\\"");
+        String html = "<html><script>self.__next_f.push([1,\"\\\"places\\\":" + payload + "\"])</script></html>";
+
+        assertThatThrownBy(() -> KasnodesPage.parsePlaces(html))
+                .isInstanceOf(IllegalArgumentException.class);
     }
 
     @Test

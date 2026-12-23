@@ -26,7 +26,7 @@ class KaspaJsonTest {
     }
 
     @Test
-    void parsesChainBlocksSortedByDaaScore() throws Exception {
+    void parsesEveryReturnedBlockSortedByDaaScore() throws Exception {
         JsonNode root = json.readTree("""
             {"blockHashes":["a","b"],
              "blocks":[
@@ -36,13 +36,14 @@ class KaspaJsonTest {
                {"header":{"daaScore":"100","timestamp":"1700000000001"},
                 "verboseData":{"hash":"aaa","blueScore":"10","isChainBlock":true,"transactionIds":["t1"]}},
                {"header":{"daaScore":"150","timestamp":"1700000000005"},
-                "verboseData":{"hash":"red","blueScore":"12","isChainBlock":false}}
+                "verboseData":{"hash":"parallel","blueScore":"12","isChainBlock":false}}
              ]}
             """);
         List<Block> blocks = KaspaJson.parseBlocks(root);
         assertThat(blocks)
                 .containsExactly(
                         new Block("aaa", 100L, 10L, 1700000000001L, 1),
+                        new Block("parallel", 150L, 12L, 1700000000005L, 0),
                         new Block("bbb", 200L, 15L, 1700000000002L, 2));
     }
 

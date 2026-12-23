@@ -2,6 +2,7 @@ package com.kaspapulse.kaspa;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
+import static org.springframework.test.web.client.match.MockRestRequestMatchers.header;
 import static org.springframework.test.web.client.match.MockRestRequestMatchers.method;
 import static org.springframework.test.web.client.match.MockRestRequestMatchers.requestTo;
 import static org.springframework.test.web.client.response.MockRestResponseCreators.withSuccess;
@@ -59,6 +60,21 @@ class HttpKaspaApiTest {
                         new Block("h1", 100, 10, 10, 0),
                         new Block("h2", 200, 20, 20, 2));
         server.verify();
+    }
+
+    @Test
+    void sendsBearerTokenWhenAnApiKeyIsConfigured() {
+        RestClient.Builder builder = RestClient.builder().baseUrl(BASE);
+        MockRestServiceServer keyedServer = MockRestServiceServer.bindTo(builder).build();
+        HttpKaspaApi keyed = new HttpKaspaApi(builder.build(), new ObjectMapper(), "secret-token");
+        keyedServer.expect(requestTo(BASE + "/info/blockdag"))
+                .andExpect(method(HttpMethod.GET))
+                .andExpect(header("Authorization", "Bearer secret-token"))
+                .andRespond(withSuccess(
+                        "{\"sink\":\"sink-hash\",\"virtualDaaScore\":\"1\"}", MediaType.APPLICATION_JSON));
+
+        assertThat(keyed.sink().hash()).isEqualTo("sink-hash");
+        keyedServer.verify();
     }
 
     @Test

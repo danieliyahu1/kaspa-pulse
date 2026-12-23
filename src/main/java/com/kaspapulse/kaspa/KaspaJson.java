@@ -19,7 +19,6 @@ public final class KaspaJson {
         List<Block> blocks = new ArrayList<>();
         for (JsonNode block : root.path("blocks")) {
             JsonNode verbose = block.path("verboseData");
-            if (verbose.has("isChainBlock") && !verbose.get("isChainBlock").asBoolean(true)) continue;
             String hash = text(verbose, "hash");
             if (hash == null) hash = text(block.path("header"), "hash");
             if (hash == null) continue;

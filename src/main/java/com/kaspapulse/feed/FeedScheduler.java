@@ -13,7 +13,7 @@ public class FeedScheduler {
         this.feed = feed;
     }
 
-    @Scheduled(fixedDelayString = "${kaspa.poll-interval-ms:750}")
+    @Scheduled(fixedDelayString = "${kaspa.poll-interval-ms:35000}")
     public void poll() {
         feed.pollOnce();
     }

@@ -21,7 +21,14 @@ public final class UpdateNodes {
     private UpdateNodes() {}
 
     public static void main(String[] args) throws Exception {
-        String out = args.length > 0 ? args[0] : DEFAULT_OUT;
+        write(fetchCatalog(), outputPath(args));
+    }
+
+    private static String outputPath(String[] args) {
+        return args.length > 0 ? args[0] : DEFAULT_OUT;
+    }
+
+    private static NodeCatalog fetchCatalog() throws Exception {
         HttpRequest request = HttpRequest.newBuilder(URI.create(SOURCE_URL))
                 .header("user-agent", "kaspa-pulse/updateNodes")
                 .GET()
@@ -31,8 +38,10 @@ public final class UpdateNodes {
                 .body();
         List<Place> places = KasnodesPage.parsePlaces(html);
         if (places.isEmpty()) throw new IllegalStateException("no places found on " + SOURCE_URL);
-        NodeCatalog catalog =
-                NodeCatalog.fromPlaces(places, Instant.now().toString(), "kasnodes.com", SOURCE_URL);
+        return NodeCatalog.fromPlaces(places, Instant.now().toString(), "kasnodes.com", SOURCE_URL);
+    }
+
+    private static void write(NodeCatalog catalog, String out) throws Exception {
         String json = new ObjectMapper().writerWithDefaultPrettyPrinter().writeValueAsString(catalog);
         Files.writeString(Path.of(out), json + "\n");
         System.out.printf(
