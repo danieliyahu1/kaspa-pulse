@@ -23,11 +23,12 @@ public class JdkWrpcConnector implements WrpcFeed.Connector {
         return socket::abort;
     }
 
-    private static final class Listener implements WebSocket.Listener {
+    /** Package-private so tests can drive the WebSocket callbacks without a socket. */
+    static final class Listener implements WebSocket.Listener {
         private final WrpcFeed.Events events;
         private final StringBuilder fragment = new StringBuilder();
 
-        private Listener(WrpcFeed.Events events) {
+        Listener(WrpcFeed.Events events) {
             this.events = events;
         }
 

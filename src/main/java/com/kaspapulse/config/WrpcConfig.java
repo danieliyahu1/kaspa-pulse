@@ -22,8 +22,14 @@ public class WrpcConfig {
         return new WrpcEndpoints(builder.build(), json, properties.url(), properties.resolvers());
     }
 
+    @Bean
+    public WrpcFeed.Connector wrpcConnector() {
+        return new JdkWrpcConnector();
+    }
+
     @Bean(destroyMethod = "close")
-    public WrpcFeed wrpcFeed(WrpcEndpoints endpoints, FeedService feed, MeterRegistry registry) {
-        return new WrpcFeed(endpoints, new JdkWrpcConnector(), feed, registry);
+    public WrpcFeed wrpcFeed(
+            WrpcEndpoints endpoints, WrpcFeed.Connector connector, FeedService feed, MeterRegistry registry) {
+        return new WrpcFeed(endpoints, connector, feed, registry);
     }
 }
