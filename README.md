@@ -1,5 +1,7 @@
 # Kaspa Pulse
 
+**Live:** https://kaspa-pulse.danieliyahu.com/
+
 Every public Kaspa node on a globe. Every accepted block is a pulse.
 
 A small, Kaspa-only take on [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view):
