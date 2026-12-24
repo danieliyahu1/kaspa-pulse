@@ -1,88 +1,83 @@
 package com.kaspapulse.nodes;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
+import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.PropertyNamingStrategies;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
+import java.util.Map;
 
 /**
- * Reads the city list out of the public kasnodes.com geography page.
- * The page is a Next.js app; the data sits in its streamed payload chunks.
+ * Reads the geography data out of the public kasnodes.com geography page:
+ * its city list and the country / region / provider / time-zone breakdowns.
  */
 public final class KasnodesPage {
-    private static final ObjectMapper JSON = new ObjectMapper();
-    private static final Pattern PUSH =
-            Pattern.compile("self\\.__next_f\\.push\\(\\[1,\"([\\s\\S]*?)\"\\]\\)");
-    private static final String PLACES_KEY = "\"places\":[";
+    private static final ObjectMapper JSON =
+            new ObjectMapper().setPropertyNamingStrategy(PropertyNamingStrategies.SNAKE_CASE);
 
     private KasnodesPage() {}
 
     public static List<Place> parsePlaces(String html) {
-        Place[] places = readPlaces(decodedPayload(html));
+        return parseGeography(html).places();
+    }
+
+    public static Geography parseGeography(String html) {
+        String payload = KasnodesPayload.decode(html);
+        String geoJson = KasnodesPayload.jsonValue(payload, "g", '{');
+        if (geoJson != null) return withValidPlaces(read(geoJson, Geography.class));
+        String placesJson = KasnodesPayload.jsonValue(payload, "places", '[');
+        if (placesJson == null) throw new IllegalArgumentException("places not found in page payload");
+        return withValidPlaces(new Geography(
+                null,
+                readOptional(payload, "countries", CountryStat[].class),
+                readOptional(payload, "regions", RegionStat[].class),
+                List.of(read(placesJson, Place[].class)),
+                providers(payload),
+                readOptional(payload, "time_zones", TimeZoneStat[].class)));
+    }
+
+    private static Geography withValidPlaces(Geography geography) {
         List<Place> valid = new ArrayList<>();
-        for (Place place : places) {
+        for (Place place : geography.places()) {
             if (isValid(place)) valid.add(place);
         }
-        return valid;
+        return new Geography(
+                geography.crawl(),
+                geography.countries(),
+                geography.regions(),
+                valid,
+                geography.providers(),
+                geography.timeZones());
     }
 
-    private static Place[] readPlaces(String payload) {
+    private static Map<String, List<ProviderStat>> providers(String payload) {
+        String providersJson = KasnodesPayload.jsonValue(payload, "providers", '{');
+        if (providersJson == null) return Map.of();
         try {
-            return JSON.readValue(placesArray(payload), Place[].class);
+            return JSON.readValue(
+                    providersJson, new TypeReference<Map<String, List<ProviderStat>>>() {});
         } catch (JsonProcessingException e) {
-            throw new IllegalArgumentException("places array is not valid JSON", e);
+            return Map.of();
         }
     }
 
-    private static String decodedPayload(String html) {
-        Matcher matcher = PUSH.matcher(html);
-        StringBuilder payload = new StringBuilder();
-        while (matcher.find()) {
-            String chunk = decodeChunk(matcher.group(1));
-            if (chunk != null) payload.append(chunk);
-        }
-        return payload.toString();
-    }
-
-    private static String decodeChunk(String raw) {
+    private static <T> List<T> readOptional(String payload, String key, Class<T[]> type) {
+        String json = KasnodesPayload.jsonValue(payload, key, '[');
+        if (json == null) return List.of();
         try {
-            return JSON.readValue("\"" + raw + "\"", String.class);
+            return List.of(JSON.readValue(json, type));
         } catch (JsonProcessingException e) {
-            return null;
+            return List.of();
         }
     }
 
-    private static String placesArray(String payload) {
-        int key = payload.indexOf(PLACES_KEY);
-        if (key < 0) throw new IllegalArgumentException("places not found in page payload");
-        int start = payload.indexOf('[', key);
-        return payload.substring(start, closingBracket(payload, start) + 1);
-    }
-
-    private static int closingBracket(String payload, int start) {
-        int depth = 0;
-        for (int i = start; i < payload.length(); i++) {
-            char c = payload.charAt(i);
-            if (c == '"') {
-                i = endOfString(payload, i);
-            } else if (c == '[') {
-                depth++;
-            } else if (c == ']' && --depth == 0) {
-                return i;
-            }
+    private static <T> T read(String json, Class<T> type) {
+        try {
+            return JSON.readValue(json, type);
+        } catch (JsonProcessingException e) {
+            throw new IllegalArgumentException("geography data is not valid JSON", e);
         }
-        throw new IllegalArgumentException("unterminated places array");
-    }
-
-    private static int endOfString(String payload, int quoteIndex) {
-        for (int i = quoteIndex + 1; i < payload.length(); i++) {
-            char c = payload.charAt(i);
-            if (c == '\\') i++;
-            else if (c == '"') return i;
-        }
-        throw new IllegalArgumentException("unterminated string in places array");
     }
 
     private static boolean isValid(Place place) {

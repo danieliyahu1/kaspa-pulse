@@ -33,7 +33,19 @@ class PulseControllerTest {
                 .andExpect(jsonPath("$.source").value("kasnodes.com"))
                 .andExpect(jsonPath("$.count").value(Matchers.greaterThan(100)))
                 .andExpect(jsonPath("$.nodes[0].lat").isNumber())
-                .andExpect(jsonPath("$.nodes[0].lng").isNumber());
+                .andExpect(jsonPath("$.nodes[0].lng").isNumber())
+                .andExpect(jsonPath("$.countryStats.length()").value(Matchers.greaterThan(0)))
+                .andExpect(jsonPath("$.providers.length()").value(Matchers.greaterThan(0)));
+    }
+
+    @Test
+    void servesTheRelaySnapshot() throws Exception {
+        mvc.perform(get("/api/relay"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.source").value("kasnodes.com"))
+                .andExpect(jsonPath("$.waves.length()").value(Matchers.greaterThan(0)))
+                .andExpect(jsonPath("$.waves[0].hops[0].lat").isNumber())
+                .andExpect(jsonPath("$.countries[0].medianMs").isNumber());
     }
 
     @Test

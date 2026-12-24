@@ -5,7 +5,6 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.io.UncheckedIOException;
 import java.time.Instant;
-import java.util.List;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Value;
@@ -47,9 +46,12 @@ public class NodeCatalogService {
     /** One writer (the refresh job). Keeps the previous catalog on any failure. */
     public synchronized void refresh() {
         try {
-            List<Place> places = KasnodesPage.parsePlaces(fetcher.fetch(sourceUrl));
-            if (places.isEmpty()) return;
-            current = NodeCatalog.fromPlaces(places, Instant.now().toString(), SOURCE_NAME, sourceUrl);
+            Geography geography = KasnodesPage.parseGeography(fetcher.fetch(sourceUrl));
+            if (geography.places().isEmpty()) return;
+            String updatedAt = geography.finishedAt() != null
+                    ? geography.finishedAt()
+                    : Instant.now().toString();
+            current = NodeCatalog.fromGeography(geography, updatedAt, SOURCE_NAME, sourceUrl);
         } catch (RuntimeException e) {
             log.warn("node refresh failed, keeping previous catalog: {}", e.toString());
         }

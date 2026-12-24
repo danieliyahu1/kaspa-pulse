@@ -1,0 +1,4539 @@
+{
+  "source" : "kasnodes.com",
+  "sourceUrl" : "https://kasnodes.com/network/relay",
+  "updatedAt" : "2026-12-23T22:43:07.532175700Z",
+  "countries" : [ {
+    "name" : "Germany",
+    "cc" : "DE",
+    "nodes" : 50,
+    "medianMs" : 0.0,
+    "fastPct" : 100.0,
+    "p90Ms" : 187.6,
+    "completenessPct" : 97.7
+  }, {
+    "name" : "Poland",
+    "cc" : "PL",
+    "nodes" : 10,
+    "medianMs" : 0.0,
+    "fastPct" : 100.0,
+    "p90Ms" : 187.0,
+    "completenessPct" : 97.6
+  }, {
+    "name" : "Austria",
+    "cc" : "AT",
+    "nodes" : 5,
+    "medianMs" : 0.0,
+    "fastPct" : 100.0,
+    "p90Ms" : 163.0,
+    "completenessPct" : 97.6
+  }, {
+    "name" : "Italy",
+    "cc" : "IT",
+    "nodes" : 4,
+    "medianMs" : 0.0,
+    "fastPct" : 100.0,
+    "p90Ms" : 134.4,
+    "completenessPct" : 96.7
+  }, {
+    "name" : "Netherlands",
+    "cc" : "NL",
+    "nodes" : 3,
+    "medianMs" : 0.0,
+    "fastPct" : 100.0,
+    "p90Ms" : 167.7,
+    "completenessPct" : 96.0
+  }, {
+    "name" : "France",
+    "cc" : "FR",
+    "nodes" : 15,
+    "medianMs" : 3.4,
+    "fastPct" : 80.0,
+    "p90Ms" : 164.4,
+    "completenessPct" : 97.5
+  }, {
+    "name" : "Spain",
+    "cc" : "ES",
+    "nodes" : 4,
+    "medianMs" : 6.3,
+    "fastPct" : 100.0,
+    "p90Ms" : 130.7,
+    "completenessPct" : 97.3
+  }, {
+    "name" : "United Kingdom",
+    "cc" : "GB",
+    "nodes" : 5,
+    "medianMs" : 14.5,
+    "fastPct" : 80.0,
+    "p90Ms" : 160.2,
+    "completenessPct" : 97.3
+  }, {
+    "name" : "Türkiye",
+    "cc" : "TR",
+    "nodes" : 3,
+    "medianMs" : 23.9,
+    "fastPct" : 100.0,
+    "p90Ms" : 191.9,
+    "completenessPct" : 98.1
+  }, {
+    "name" : "Portugal",
+    "cc" : "PT",
+    "nodes" : 4,
+    "medianMs" : 35.2,
+    "fastPct" : 75.0,
+    "p90Ms" : 186.9,
+    "completenessPct" : 97.6
+  }, {
+    "name" : "Finland",
+    "cc" : "FI",
+    "nodes" : 11,
+    "medianMs" : 39.2,
+    "fastPct" : 81.8,
+    "p90Ms" : 233.5,
+    "completenessPct" : 98.4
+  }, {
+    "name" : "Russian Federation",
+    "cc" : "RU",
+    "nodes" : 8,
+    "medianMs" : 44.6,
+    "fastPct" : 62.5,
+    "p90Ms" : 219.2,
+    "completenessPct" : 96.6
+  }, {
+    "name" : "Canada",
+    "cc" : "CA",
+    "nodes" : 11,
+    "medianMs" : 88.2,
+    "fastPct" : 27.3,
+    "p90Ms" : 136.8,
+    "completenessPct" : 97.7
+  }, {
+    "name" : "United States",
+    "cc" : "US",
+    "nodes" : 61,
+    "medianMs" : 101.7,
+    "fastPct" : 8.2,
+    "p90Ms" : 140.1,
+    "completenessPct" : 97.7
+  }, {
+    "name" : "Singapore",
+    "cc" : "SG",
+    "nodes" : 7,
+    "medianMs" : 188.6,
+    "fastPct" : 0.0,
+    "p90Ms" : 267.1,
+    "completenessPct" : 98.3
+  }, {
+    "name" : "South Africa",
+    "cc" : "ZA",
+    "nodes" : 3,
+    "medianMs" : 202.1,
+    "fastPct" : 0.0,
+    "p90Ms" : 309.6,
+    "completenessPct" : 96.5
+  }, {
+    "name" : "Thailand",
+    "cc" : "TH",
+    "nodes" : 5,
+    "medianMs" : 213.3,
+    "fastPct" : 0.0,
+    "p90Ms" : 364.9,
+    "completenessPct" : 99.4
+  }, {
+    "name" : "Korea, Republic of",
+    "cc" : "KR",
+    "nodes" : 4,
+    "medianMs" : 250.6,
+    "fastPct" : 0.0,
+    "p90Ms" : 279.1,
+    "completenessPct" : 97.8
+  }, {
+    "name" : "Japan",
+    "cc" : "JP",
+    "nodes" : 3,
+    "medianMs" : 267.3,
+    "fastPct" : 0.0,
+    "p90Ms" : 301.3,
+    "completenessPct" : 98.8
+  }, {
+    "name" : "Australia",
+    "cc" : "AU",
+    "nodes" : 6,
+    "medianMs" : 305.3,
+    "fastPct" : 0.0,
+    "p90Ms" : 341.2,
+    "completenessPct" : 97.8
+  } ],
+  "waves" : [ {
+    "blockHash" : "af7029af3a02fbe7aa4e4c8c0ca2ebccdacb34fc521e45e56e0012f6c891b730",
+    "observedAt" : "2026-12-23T22:03:05.068631Z",
+    "sensorId" : "sensor-sin",
+    "totalAnnouncers" : 18,
+    "p50Ms" : 43.7,
+    "p90Ms" : 102.7,
+    "p99Ms" : 129.3,
+    "within100msPct" : 0.0,
+    "originRegion" : "Oceania",
+    "originLat" : -37.8,
+    "originLng" : 145.0,
+    "hops" : [ {
+      "label" : "Melbourne, AU",
+      "countryCode" : "AU",
+      "lat" : -37.8,
+      "lng" : 145.0,
+      "deltaMs" : 0.0,
+      "count" : 1
+    }, {
+      "label" : "Helsinki, FI",
+      "countryCode" : "FI",
+      "lat" : 60.2,
+      "lng" : 24.9,
+      "deltaMs" : 3.4,
+      "count" : 1
+    }, {
+      "label" : "Kursk, RU",
+      "countryCode" : "RU",
+      "lat" : 51.7,
+      "lng" : 36.2,
+      "deltaMs" : 5.5,
+      "count" : 1
+    }, {
+      "label" : "Sydney, AU",
+      "countryCode" : "AU",
+      "lat" : -33.9,
+      "lng" : 151.2,
+      "deltaMs" : 5.6,
+      "count" : 1
+    }, {
+      "label" : "Kathu, TH",
+      "countryCode" : "TH",
+      "lat" : 7.9,
+      "lng" : 98.3,
+      "deltaMs" : 9.0,
+      "count" : 1
+    }, {
+      "label" : "Kuala Lumpur, MY",
+      "countryCode" : "MY",
+      "lat" : 3.1,
+      "lng" : 101.7,
+      "deltaMs" : 18.1,
+      "count" : 1
+    }, {
+      "label" : "Muscat, OM",
+      "countryCode" : "OM",
+      "lat" : 23.6,
+      "lng" : 58.4,
+      "deltaMs" : 18.8,
+      "count" : 1
+    }, {
+      "label" : "Ko Samui, TH",
+      "countryCode" : "TH",
+      "lat" : 9.5,
+      "lng" : 99.9,
+      "deltaMs" : 19.3,
+      "count" : 1
+    }, {
+      "label" : "Moscow, RU",
+      "countryCode" : "RU",
+      "lat" : 55.8,
+      "lng" : 37.6,
+      "deltaMs" : 43.7,
+      "count" : 1
+    }, {
+      "label" : "Songkhla, TH",
+      "countryCode" : "TH",
+      "lat" : 7.2,
+      "lng" : 100.6,
+      "deltaMs" : 51.2,
+      "count" : 1
+    }, {
+      "label" : "Lauterbourg, FR",
+      "countryCode" : "FR",
+      "lat" : 49.0,
+      "lng" : 8.2,
+      "deltaMs" : 51.6,
+      "count" : 1
+    }, {
+      "label" : "Chajarí, AR",
+      "countryCode" : "AR",
+      "lat" : -30.8,
+      "lng" : -58.0,
+      "deltaMs" : 69.3,
+      "count" : 1
+    }, {
+      "label" : "Phuket, TH",
+      "countryCode" : "TH",
+      "lat" : 7.9,
+      "lng" : 98.4,
+      "deltaMs" : 71.1,
+      "count" : 1
+    }, {
+      "label" : "Seosan, KR",
+      "countryCode" : "KR",
+      "lat" : 36.8,
+      "lng" : 126.5,
+      "deltaMs" : 74.3,
+      "count" : 1
+    }, {
+      "label" : "Saladan, TH",
+      "countryCode" : "TH",
+      "lat" : 7.6,
+      "lng" : 99.0,
+      "deltaMs" : 77.5,
+      "count" : 1
+    }, {
+      "label" : "Washington, US",
+      "countryCode" : "US",
+      "lat" : 38.9,
+      "lng" : -77.0,
+      "deltaMs" : 102.7,
+      "count" : 1
+    }, {
+      "label" : "Cape Town, ZA",
+      "countryCode" : "ZA",
+      "lat" : -33.9,
+      "lng" : 18.4,
+      "deltaMs" : 129.3,
+      "count" : 1
+    }, {
+      "label" : "Johannesburg, ZA",
+      "countryCode" : "ZA",
+      "lat" : -26.2,
+      "lng" : 28.0,
+      "deltaMs" : 191.6,
+      "count" : 1
+    } ]
+  }, {
+    "blockHash" : "029f943d54e6f935021a01f05098b78ff70d4e6c1e353fe459c6d87c918c960a",
+    "observedAt" : "2026-12-23T22:02:55.067815Z",
+    "sensorId" : "sensor-sin",
+    "totalAnnouncers" : 54,
+    "p50Ms" : 57.1,
+    "p90Ms" : 164.8,
+    "p99Ms" : 357.4,
+    "within100msPct" : 0.0,
+    "originRegion" : "North America",
+    "originLat" : 38.3,
+    "originLng" : -76.6,
+    "hops" : [ {
+      "label" : "Leonardtown, US",
+      "countryCode" : "US",
+      "lat" : 38.3,
+      "lng" : -76.6,
+      "deltaMs" : 0.0,
+      "count" : 1
+    }, {
+      "label" : "Ko Samui, TH",
+      "countryCode" : "TH",
+      "lat" : 9.5,
+      "lng" : 99.9,
+      "deltaMs" : 2.3,
+      "count" : 1
+    }, {
+      "label" : "Kearney, US",
+      "countryCode" : "US",
+      "lat" : 40.7,
+      "lng" : -99.1,
+      "deltaMs" : 3.2,
+      "count" : 1
+    }, {
+      "label" : "Loveland, US",
+      "countryCode" : "US",
+      "lat" : 40.4,
+      "lng" : -105.1,
+      "deltaMs" : 3.5,
+      "count" : 1
+    }, {
+      "label" : "Granbury, US",
+      "countryCode" : "US",
+      "lat" : 32.4,
+      "lng" : -97.7,
+      "deltaMs" : 5.3,
+      "count" : 1
+    }, {
+      "label" : "Hong Kong, HK",
+      "countryCode" : "HK",
+      "lat" : 22.3,
+      "lng" : 114.2,
+      "deltaMs" : 6.4,
+      "count" : 1
+    }, {
+      "label" : "Fargo, US",
+      "countryCode" : "US",
+      "lat" : 46.9,
+      "lng" : -96.8,
+      "deltaMs" : 9.6,
+      "count" : 1
+    }, {
+      "label" : "Keokuk, US",
+      "countryCode" : "US",
+      "lat" : 40.4,
+      "lng" : -91.4,
+      "deltaMs" : 11.2,
+      "count" : 1
+    }, {
+      "label" : "Sioux Falls, US",
+      "countryCode" : "US",
+      "lat" : 43.5,
+      "lng" : -96.7,
+      "deltaMs" : 11.2,
+      "count" : 1
+    }, {
+      "label" : "Rittman, US",
+      "countryCode" : "US",
+      "lat" : 41.0,
+      "lng" : -81.8,
+      "deltaMs" : 18.1,
+      "count" : 1
+    }, {
+      "label" : "Songkhla, TH",
+      "countryCode" : "TH",
+      "lat" : 7.2,
+      "lng" : 100.6,
+      "deltaMs" : 21.6,
+      "count" : 1
+    }, {
+      "label" : "Libby, US",
+      "countryCode" : "US",
+      "lat" : 48.4,
+      "lng" : -115.6,
+      "deltaMs" : 22.6,
+      "count" : 1
+    }, {
+      "label" : "Davie, US",
+      "countryCode" : "US",
+      "lat" : 26.1,
+      "lng" : -80.2,
+      "deltaMs" : 28.0,
+      "count" : 1
+    }, {
+      "label" : "Johnson, US",
+      "countryCode" : "US",
+      "lat" : 36.1,
+      "lng" : -94.2,
+      "deltaMs" : 28.8,
+      "count" : 1
+    }, {
+      "label" : "Singapore, SG",
+      "countryCode" : "SG",
+      "lat" : 1.3,
+      "lng" : 103.7,
+      "deltaMs" : 30.7,
+      "count" : 1
+    }, {
+      "label" : "San Jose, US",
+      "countryCode" : "US",
+      "lat" : 37.3,
+      "lng" : -121.9,
+      "deltaMs" : 30.8,
+      "count" : 1
+    }, {
+      "label" : "Ogden, US",
+      "countryCode" : "US",
+      "lat" : 41.2,
+      "lng" : -111.9,
+      "deltaMs" : 32.3,
+      "count" : 1
+    }, {
+      "label" : "Buffalo, US",
+      "countryCode" : "US",
+      "lat" : 45.2,
+      "lng" : -93.9,
+      "deltaMs" : 36.0,
+      "count" : 1
+    }, {
+      "label" : "Las Vegas, US",
+      "countryCode" : "US",
+      "lat" : 36.2,
+      "lng" : -115.1,
+      "deltaMs" : 41.9,
+      "count" : 1
+    }, {
+      "label" : "Orlando, US",
+      "countryCode" : "US",
+      "lat" : 28.5,
+      "lng" : -81.3,
+      "deltaMs" : 43.0,
+      "count" : 1
+    }, {
+      "label" : "Miami, US",
+      "countryCode" : "US",
+      "lat" : 25.8,
+      "lng" : -80.2,
+      "deltaMs" : 46.2,
+      "count" : 1
+    }, {
+      "label" : "Winslow, US",
+      "countryCode" : "US",
+      "lat" : 44.5,
+      "lng" : -69.6,
+      "deltaMs" : 48.0,
+      "count" : 1
+    }, {
+      "label" : "Santa Ana, US",
+      "countryCode" : "US",
+      "lat" : 33.7,
+      "lng" : -117.9,
+      "deltaMs" : 50.3,
+      "count" : 1
+    }, {
+      "label" : "Salt Lake City, US",
+      "countryCode" : "US",
+      "lat" : 40.8,
+      "lng" : -111.9,
+      "deltaMs" : 54.0,
+      "count" : 1
+    }, {
+      "label" : "Tacoma, US",
+      "countryCode" : "US",
+      "lat" : 47.3,
+      "lng" : -122.4,
+      "deltaMs" : 56.1,
+      "count" : 1
+    }, {
+      "label" : "San Diego, US",
+      "countryCode" : "US",
+      "lat" : 32.7,
+      "lng" : -117.2,
+      "deltaMs" : 57.1,
+      "count" : 1
+    }, {
+      "label" : "Santo Domingo Oeste, DO",
+      "countryCode" : "DO",
+      "lat" : 18.5,
+      "lng" : -70.0,
+      "deltaMs" : 60.7,
+      "count" : 1
+    }, {
+      "label" : "Los Angeles, US",
+      "countryCode" : "US",
+      "lat" : 34.1,
+      "lng" : -118.2,
+      "deltaMs" : 61.5,
+      "count" : 1
+    }, {
+      "label" : "Banqiao, TW",
+      "countryCode" : "TW",
+      "lat" : 25.0,
+      "lng" : 121.5,
+      "deltaMs" : 70.3,
+      "count" : 1
+    }, {
+      "label" : "Reno, US",
+      "countryCode" : "US",
+      "lat" : 39.4,
+      "lng" : -119.7,
+      "deltaMs" : 71.2,
+      "count" : 2
+    }, {
+      "label" : "Missoula, US",
+      "countryCode" : "US",
+      "lat" : 46.9,
+      "lng" : -114.0,
+      "deltaMs" : 76.1,
+      "count" : 1
+    }, {
+      "label" : "Tokyo, JP",
+      "countryCode" : "JP",
+      "lat" : 35.7,
+      "lng" : 139.7,
+      "deltaMs" : 82.7,
+      "count" : 3
+    }, {
+      "label" : "Santiago de Querétaro, MX",
+      "countryCode" : "MX",
+      "lat" : 20.6,
+      "lng" : -100.4,
+      "deltaMs" : 90.4,
+      "count" : 1
+    }, {
+      "label" : "Saskatoon, CA",
+      "countryCode" : "CA",
+      "lat" : 52.1,
+      "lng" : -106.7,
+      "deltaMs" : 90.8,
+      "count" : 1
+    }, {
+      "label" : "Calgary, CA",
+      "countryCode" : "CA",
+      "lat" : 51.1,
+      "lng" : -114.1,
+      "deltaMs" : 93.3,
+      "count" : 1
+    }, {
+      "label" : "Winnipeg, CA",
+      "countryCode" : "CA",
+      "lat" : 49.9,
+      "lng" : -97.1,
+      "deltaMs" : 96.9,
+      "count" : 1
+    }, {
+      "label" : "Cape Town, ZA",
+      "countryCode" : "ZA",
+      "lat" : -33.9,
+      "lng" : 18.4,
+      "deltaMs" : 103.6,
+      "count" : 1
+    }, {
+      "label" : "Wildwood, US",
+      "countryCode" : "US",
+      "lat" : 28.9,
+      "lng" : -82.0,
+      "deltaMs" : 109.6,
+      "count" : 1
+    }, {
+      "label" : "Saladan, TH",
+      "countryCode" : "TH",
+      "lat" : 7.6,
+      "lng" : 99.0,
+      "deltaMs" : 121.6,
+      "count" : 1
+    }, {
+      "label" : "Seoul, KR",
+      "countryCode" : "KR",
+      "lat" : 37.6,
+      "lng" : 127.0,
+      "deltaMs" : 122.4,
+      "count" : 1
+    }, {
+      "label" : "Sydney, AU",
+      "countryCode" : "AU",
+      "lat" : -33.9,
+      "lng" : 151.2,
+      "deltaMs" : 131.4,
+      "count" : 3
+    }, {
+      "label" : "Brisbane, AU",
+      "countryCode" : "AU",
+      "lat" : -27.5,
+      "lng" : 153.0,
+      "deltaMs" : 161.9,
+      "count" : 1
+    }, {
+      "label" : "São Paulo, BR",
+      "countryCode" : "BR",
+      "lat" : -23.5,
+      "lng" : -46.6,
+      "deltaMs" : 164.8,
+      "count" : 1
+    }, {
+      "label" : "Seosan, KR",
+      "countryCode" : "KR",
+      "lat" : 36.8,
+      "lng" : 126.5,
+      "deltaMs" : 190.0,
+      "count" : 1
+    }, {
+      "label" : "Auckland, NZ",
+      "countryCode" : "NZ",
+      "lat" : -36.8,
+      "lng" : 174.8,
+      "deltaMs" : 193.2,
+      "count" : 1
+    }, {
+      "label" : "Melbourne, AU",
+      "countryCode" : "AU",
+      "lat" : -37.8,
+      "lng" : 145.0,
+      "deltaMs" : 198.9,
+      "count" : 1
+    }, {
+      "label" : "Chajarí, AR",
+      "countryCode" : "AR",
+      "lat" : -30.8,
+      "lng" : -58.0,
+      "deltaMs" : 282.8,
+      "count" : 1
+    }, {
+      "label" : "Johannesburg, ZA",
+      "countryCode" : "ZA",
+      "lat" : -26.2,
+      "lng" : 28.0,
+      "deltaMs" : 357.4,
+      "count" : 1
+    }, {
+      "label" : "Washington, US",
+      "countryCode" : "US",
+      "lat" : 38.9,
+      "lng" : -77.0,
+      "deltaMs" : 500.1,
+      "count" : 1
+    } ]
+  }, {
+    "blockHash" : "c16de62a2b8a42e41c0405a7731e5366ecc4eb15e5c1aa6a6a8e641476a55aaa",
+    "observedAt" : "2026-12-23T22:02:45.066414Z",
+    "sensorId" : "sensor-sin",
+    "totalAnnouncers" : 68,
+    "p50Ms" : 58.3,
+    "p90Ms" : 197.4,
+    "p99Ms" : 425.7,
+    "within100msPct" : 0.0,
+    "originRegion" : "North America",
+    "originLat" : 38.3,
+    "originLng" : -76.6,
+    "hops" : [ {
+      "label" : "Leonardtown, US",
+      "countryCode" : "US",
+      "lat" : 38.3,
+      "lng" : -76.6,
+      "deltaMs" : 0.0,
+      "count" : 1
+    }, {
+      "label" : "Pittsburgh, US",
+      "countryCode" : "US",
+      "lat" : 40.4,
+      "lng" : -80.0,
+      "deltaMs" : 0.4,
+      "count" : 1
+    }, {
+      "label" : "Toronto, CA",
+      "countryCode" : "CA",
+      "lat" : 43.7,
+      "lng" : -79.4,
+      "deltaMs" : 1.1,
+      "count" : 1
+    }, {
+      "label" : "Omaha, US",
+      "countryCode" : "US",
+      "lat" : 41.3,
+      "lng" : -95.9,
+      "deltaMs" : 4.0,
+      "count" : 1
+    }, {
+      "label" : "Kathu, TH",
+      "countryCode" : "TH",
+      "lat" : 7.9,
+      "lng" : 98.3,
+      "deltaMs" : 4.2,
+      "count" : 1
+    }, {
+      "label" : "Rigaud, CA",
+      "countryCode" : "CA",
+      "lat" : 45.5,
+      "lng" : -74.3,
+      "deltaMs" : 5.4,
+      "count" : 1
+    }, {
+      "label" : "Huntsville, US",
+      "countryCode" : "US",
+      "lat" : 34.7,
+      "lng" : -86.6,
+      "deltaMs" : 6.4,
+      "count" : 1
+    }, {
+      "label" : "Ko Samui, TH",
+      "countryCode" : "TH",
+      "lat" : 9.5,
+      "lng" : 99.9,
+      "deltaMs" : 6.7,
+      "count" : 1
+    }, {
+      "label" : "Dandridge, US",
+      "countryCode" : "US",
+      "lat" : 36.0,
+      "lng" : -83.4,
+      "deltaMs" : 9.6,
+      "count" : 1
+    }, {
+      "label" : "Spring, US",
+      "countryCode" : "US",
+      "lat" : 30.1,
+      "lng" : -95.4,
+      "deltaMs" : 11.4,
+      "count" : 1
+    }, {
+      "label" : "Loveland, US",
+      "countryCode" : "US",
+      "lat" : 40.4,
+      "lng" : -105.1,
+      "deltaMs" : 11.5,
+      "count" : 1
+    }, {
+      "label" : "Marietta, US",
+      "countryCode" : "US",
+      "lat" : 33.9,
+      "lng" : -84.6,
+      "deltaMs" : 12.4,
+      "count" : 1
+    }, {
+      "label" : "Rittman, US",
+      "countryCode" : "US",
+      "lat" : 41.0,
+      "lng" : -81.8,
+      "deltaMs" : 14.0,
+      "count" : 1
+    }, {
+      "label" : "Phuket, TH",
+      "countryCode" : "TH",
+      "lat" : 7.9,
+      "lng" : 98.4,
+      "deltaMs" : 14.1,
+      "count" : 1
+    }, {
+      "label" : "Albuquerque, US",
+      "countryCode" : "US",
+      "lat" : 35.1,
+      "lng" : -106.7,
+      "deltaMs" : 15.1,
+      "count" : 1
+    }, {
+      "label" : "Hong Kong, HK",
+      "countryCode" : "HK",
+      "lat" : 22.3,
+      "lng" : 114.2,
+      "deltaMs" : 17.8,
+      "count" : 1
+    }, {
+      "label" : "Granbury, US",
+      "countryCode" : "US",
+      "lat" : 32.4,
+      "lng" : -97.7,
+      "deltaMs" : 21.1,
+      "count" : 1
+    }, {
+      "label" : "Greensboro, US",
+      "countryCode" : "US",
+      "lat" : 36.1,
+      "lng" : -79.8,
+      "deltaMs" : 21.9,
+      "count" : 1
+    }, {
+      "label" : "Sioux Falls, US",
+      "countryCode" : "US",
+      "lat" : 43.5,
+      "lng" : -96.7,
+      "deltaMs" : 28.5,
+      "count" : 1
+    }, {
+      "label" : "Helsinki, FI",
+      "countryCode" : "FI",
+      "lat" : 60.2,
+      "lng" : 24.9,
+      "deltaMs" : 29.4,
+      "count" : 1
+    }, {
+      "label" : "Irvine, US",
+      "countryCode" : "US",
+      "lat" : 33.7,
+      "lng" : -117.8,
+      "deltaMs" : 29.7,
+      "count" : 1
+    }, {
+      "label" : "Ogden, US",
+      "countryCode" : "US",
+      "lat" : 41.2,
+      "lng" : -111.9,
+      "deltaMs" : 31.4,
+      "count" : 1
+    }, {
+      "label" : "Kearney, US",
+      "countryCode" : "US",
+      "lat" : 40.7,
+      "lng" : -99.1,
+      "deltaMs" : 31.6,
+      "count" : 1
+    }, {
+      "label" : "Miami, US",
+      "countryCode" : "US",
+      "lat" : 25.8,
+      "lng" : -80.2,
+      "deltaMs" : 35.2,
+      "count" : 1
+    }, {
+      "label" : "Libby, US",
+      "countryCode" : "US",
+      "lat" : 48.4,
+      "lng" : -115.6,
+      "deltaMs" : 36.6,
+      "count" : 1
+    }, {
+      "label" : "Keokuk, US",
+      "countryCode" : "US",
+      "lat" : 40.4,
+      "lng" : -91.4,
+      "deltaMs" : 37.0,
+      "count" : 1
+    }, {
+      "label" : "Johnson, US",
+      "countryCode" : "US",
+      "lat" : 36.1,
+      "lng" : -94.2,
+      "deltaMs" : 37.8,
+      "count" : 1
+    }, {
+      "label" : "Saladan, TH",
+      "countryCode" : "TH",
+      "lat" : 7.6,
+      "lng" : 99.0,
+      "deltaMs" : 39.7,
+      "count" : 1
+    }, {
+      "label" : "Songkhla, TH",
+      "countryCode" : "TH",
+      "lat" : 7.2,
+      "lng" : 100.6,
+      "deltaMs" : 40.5,
+      "count" : 1
+    }, {
+      "label" : "Davie, US",
+      "countryCode" : "US",
+      "lat" : 26.1,
+      "lng" : -80.2,
+      "deltaMs" : 41.4,
+      "count" : 1
+    }, {
+      "label" : "San Jose, US",
+      "countryCode" : "US",
+      "lat" : 37.3,
+      "lng" : -121.9,
+      "deltaMs" : 46.6,
+      "count" : 1
+    }, {
+      "label" : "Las Vegas, US",
+      "countryCode" : "US",
+      "lat" : 36.2,
+      "lng" : -115.1,
+      "deltaMs" : 47.5,
+      "count" : 1
+    }, {
+      "label" : "Santa Ana, US",
+      "countryCode" : "US",
+      "lat" : 33.7,
+      "lng" : -117.9,
+      "deltaMs" : 56.5,
+      "count" : 1
+    }, {
+      "label" : "Singapore, SG",
+      "countryCode" : "SG",
+      "lat" : 1.3,
+      "lng" : 103.9,
+      "deltaMs" : 58.3,
+      "count" : 1
+    }, {
+      "label" : "Fargo, US",
+      "countryCode" : "US",
+      "lat" : 46.9,
+      "lng" : -96.8,
+      "deltaMs" : 58.4,
+      "count" : 1
+    }, {
+      "label" : "Salt Lake City, US",
+      "countryCode" : "US",
+      "lat" : 40.8,
+      "lng" : -111.9,
+      "deltaMs" : 59.3,
+      "count" : 1
+    }, {
+      "label" : "Orlando, US",
+      "countryCode" : "US",
+      "lat" : 28.5,
+      "lng" : -81.3,
+      "deltaMs" : 59.8,
+      "count" : 1
+    }, {
+      "label" : "Winslow, US",
+      "countryCode" : "US",
+      "lat" : 44.5,
+      "lng" : -69.6,
+      "deltaMs" : 61.7,
+      "count" : 1
+    }, {
+      "label" : "Los Angeles, US",
+      "countryCode" : "US",
+      "lat" : 34.1,
+      "lng" : -118.2,
+      "deltaMs" : 63.3,
+      "count" : 1
+    }, {
+      "label" : "San Diego, US",
+      "countryCode" : "US",
+      "lat" : 32.7,
+      "lng" : -117.2,
+      "deltaMs" : 64.4,
+      "count" : 1
+    }, {
+      "label" : "Missoula, US",
+      "countryCode" : "US",
+      "lat" : 46.9,
+      "lng" : -114.0,
+      "deltaMs" : 65.8,
+      "count" : 1
+    }, {
+      "label" : "Reno, US",
+      "countryCode" : "US",
+      "lat" : 39.4,
+      "lng" : -119.7,
+      "deltaMs" : 70.1,
+      "count" : 2
+    }, {
+      "label" : "Tacoma, US",
+      "countryCode" : "US",
+      "lat" : 47.3,
+      "lng" : -122.4,
+      "deltaMs" : 72.1,
+      "count" : 1
+    }, {
+      "label" : "Santo Domingo Oeste, DO",
+      "countryCode" : "DO",
+      "lat" : 18.5,
+      "lng" : -70.0,
+      "deltaMs" : 72.9,
+      "count" : 1
+    }, {
+      "label" : "Buffalo, US",
+      "countryCode" : "US",
+      "lat" : 45.2,
+      "lng" : -93.9,
+      "deltaMs" : 74.7,
+      "count" : 1
+    }, {
+      "label" : "Wildwood, US",
+      "countryCode" : "US",
+      "lat" : 28.9,
+      "lng" : -82.0,
+      "deltaMs" : 76.6,
+      "count" : 1
+    }, {
+      "label" : "Banqiao, TW",
+      "countryCode" : "TW",
+      "lat" : 25.0,
+      "lng" : 121.5,
+      "deltaMs" : 102.5,
+      "count" : 1
+    }, {
+      "label" : "Tokyo, JP",
+      "countryCode" : "JP",
+      "lat" : 35.7,
+      "lng" : 139.7,
+      "deltaMs" : 109.6,
+      "count" : 3
+    }, {
+      "label" : "Santiago de Querétaro, MX",
+      "countryCode" : "MX",
+      "lat" : 20.6,
+      "lng" : -100.4,
+      "deltaMs" : 110.9,
+      "count" : 1
+    }, {
+      "label" : "Cape Town, ZA",
+      "countryCode" : "ZA",
+      "lat" : -33.9,
+      "lng" : 18.4,
+      "deltaMs" : 117.0,
+      "count" : 1
+    }, {
+      "label" : "Seoul, KR",
+      "countryCode" : "KR",
+      "lat" : 37.6,
+      "lng" : 127.0,
+      "deltaMs" : 142.5,
+      "count" : 1
+    }, {
+      "label" : "Brisbane, AU",
+      "countryCode" : "AU",
+      "lat" : -27.5,
+      "lng" : 153.0,
+      "deltaMs" : 169.1,
+      "count" : 1
+    }, {
+      "label" : "Melbourne, AU",
+      "countryCode" : "AU",
+      "lat" : -37.8,
+      "lng" : 145.0,
+      "deltaMs" : 174.2,
+      "count" : 1
+    }, {
+      "label" : "Sydney, AU",
+      "countryCode" : "AU",
+      "lat" : -33.9,
+      "lng" : 151.2,
+      "deltaMs" : 175.4,
+      "count" : 3
+    }, {
+      "label" : "Johannesburg, ZA",
+      "countryCode" : "ZA",
+      "lat" : -26.2,
+      "lng" : 28.0,
+      "deltaMs" : 180.0,
+      "count" : 1
+    }, {
+      "label" : "São Paulo, BR",
+      "countryCode" : "BR",
+      "lat" : -23.5,
+      "lng" : -46.6,
+      "deltaMs" : 194.3,
+      "count" : 1
+    }, {
+      "label" : "Auckland, NZ",
+      "countryCode" : "NZ",
+      "lat" : -36.8,
+      "lng" : 174.8,
+      "deltaMs" : 197.4,
+      "count" : 1
+    }, {
+      "label" : "Seosan, KR",
+      "countryCode" : "KR",
+      "lat" : 36.8,
+      "lng" : 126.5,
+      "deltaMs" : 222.3,
+      "count" : 1
+    }, {
+      "label" : "Washington, US",
+      "countryCode" : "US",
+      "lat" : 38.9,
+      "lng" : -77.0,
+      "deltaMs" : 224.7,
+      "count" : 1
+    }, {
+      "label" : "Chajarí, AR",
+      "countryCode" : "AR",
+      "lat" : -30.8,
+      "lng" : -58.0,
+      "deltaMs" : 314.4,
+      "count" : 1
+    }, {
+      "label" : "Calgary, CA",
+      "countryCode" : "CA",
+      "lat" : 51.1,
+      "lng" : -114.1,
+      "deltaMs" : 405.4,
+      "count" : 1
+    }, {
+      "label" : "Saskatoon, CA",
+      "countryCode" : "CA",
+      "lat" : 52.1,
+      "lng" : -106.7,
+      "deltaMs" : 425.7,
+      "count" : 1
+    }, {
+      "label" : "Winnipeg, CA",
+      "countryCode" : "CA",
+      "lat" : 49.9,
+      "lng" : -97.1,
+      "deltaMs" : 528.1,
+      "count" : 1
+    } ]
+  }, {
+    "blockHash" : "0b7320434a3d36a6158ec450273dff0a26d9d12a1f2e45d647e0bcf30e6912c7",
+    "observedAt" : "2026-12-23T22:02:35.065964Z",
+    "sensorId" : "sensor-sin",
+    "totalAnnouncers" : 32,
+    "p50Ms" : 38.6,
+    "p90Ms" : 136.2,
+    "p99Ms" : 226.6,
+    "within100msPct" : 0.0,
+    "originRegion" : "North America",
+    "originLat" : 40.8,
+    "originLng" : -111.9,
+    "hops" : [ {
+      "label" : "Salt Lake City, US",
+      "countryCode" : "US",
+      "lat" : 40.8,
+      "lng" : -111.9,
+      "deltaMs" : 0.0,
+      "count" : 1
+    }, {
+      "label" : "Tacoma, US",
+      "countryCode" : "US",
+      "lat" : 47.3,
+      "lng" : -122.4,
+      "deltaMs" : 1.9,
+      "count" : 1
+    }, {
+      "label" : "Las Vegas, US",
+      "countryCode" : "US",
+      "lat" : 36.2,
+      "lng" : -115.1,
+      "deltaMs" : 4.2,
+      "count" : 1
+    }, {
+      "label" : "Wildwood, US",
+      "countryCode" : "US",
+      "lat" : 28.9,
+      "lng" : -82.0,
+      "deltaMs" : 5.7,
+      "count" : 1
+    }, {
+      "label" : "San Diego, US",
+      "countryCode" : "US",
+      "lat" : 32.7,
+      "lng" : -117.2,
+      "deltaMs" : 7.2,
+      "count" : 1
+    }, {
+      "label" : "Los Angeles, US",
+      "countryCode" : "US",
+      "lat" : 34.1,
+      "lng" : -118.2,
+      "deltaMs" : 10.3,
+      "count" : 1
+    }, {
+      "label" : "Saskatoon, CA",
+      "countryCode" : "CA",
+      "lat" : 52.1,
+      "lng" : -106.7,
+      "deltaMs" : 10.3,
+      "count" : 1
+    }, {
+      "label" : "Santo Domingo Oeste, DO",
+      "countryCode" : "DO",
+      "lat" : 18.5,
+      "lng" : -70.0,
+      "deltaMs" : 10.4,
+      "count" : 1
+    }, {
+      "label" : "Calgary, CA",
+      "countryCode" : "CA",
+      "lat" : 51.1,
+      "lng" : -114.1,
+      "deltaMs" : 12.5,
+      "count" : 1
+    }, {
+      "label" : "Banqiao, TW",
+      "countryCode" : "TW",
+      "lat" : 25.0,
+      "lng" : 121.5,
+      "deltaMs" : 15.0,
+      "count" : 1
+    }, {
+      "label" : "Hong Kong, HK",
+      "countryCode" : "HK",
+      "lat" : 22.3,
+      "lng" : 114.2,
+      "deltaMs" : 18.7,
+      "count" : 1
+    }, {
+      "label" : "Tokyo, JP",
+      "countryCode" : "JP",
+      "lat" : 35.7,
+      "lng" : 139.7,
+      "deltaMs" : 28.0,
+      "count" : 3
+    }, {
+      "label" : "Missoula, US",
+      "countryCode" : "US",
+      "lat" : 46.9,
+      "lng" : -114.0,
+      "deltaMs" : 31.9,
+      "count" : 1
+    }, {
+      "label" : "Reno, US",
+      "countryCode" : "US",
+      "lat" : 39.4,
+      "lng" : -119.7,
+      "deltaMs" : 41.0,
+      "count" : 2
+    }, {
+      "label" : "Santiago de Querétaro, MX",
+      "countryCode" : "MX",
+      "lat" : 20.6,
+      "lng" : -100.4,
+      "deltaMs" : 42.5,
+      "count" : 1
+    }, {
+      "label" : "Cape Town, ZA",
+      "countryCode" : "ZA",
+      "lat" : -33.9,
+      "lng" : 18.4,
+      "deltaMs" : 56.3,
+      "count" : 1
+    }, {
+      "label" : "Saladan, TH",
+      "countryCode" : "TH",
+      "lat" : 7.6,
+      "lng" : 99.0,
+      "deltaMs" : 61.9,
+      "count" : 1
+    }, {
+      "label" : "Seoul, KR",
+      "countryCode" : "KR",
+      "lat" : 37.6,
+      "lng" : 127.0,
+      "deltaMs" : 64.7,
+      "count" : 1
+    }, {
+      "label" : "Sydney, AU",
+      "countryCode" : "AU",
+      "lat" : -33.9,
+      "lng" : 151.2,
+      "deltaMs" : 79.4,
+      "count" : 3
+    }, {
+      "label" : "São Paulo, BR",
+      "countryCode" : "BR",
+      "lat" : -23.5,
+      "lng" : -46.6,
+      "deltaMs" : 111.3,
+      "count" : 1
+    }, {
+      "label" : "Brisbane, AU",
+      "countryCode" : "AU",
+      "lat" : -27.5,
+      "lng" : 153.0,
+      "deltaMs" : 112.6,
+      "count" : 1
+    }, {
+      "label" : "Johannesburg, ZA",
+      "countryCode" : "ZA",
+      "lat" : -26.2,
+      "lng" : 28.0,
+      "deltaMs" : 118.4,
+      "count" : 1
+    }, {
+      "label" : "Seosan, KR",
+      "countryCode" : "KR",
+      "lat" : 36.8,
+      "lng" : 126.5,
+      "deltaMs" : 136.2,
+      "count" : 1
+    }, {
+      "label" : "Auckland, NZ",
+      "countryCode" : "NZ",
+      "lat" : -36.8,
+      "lng" : 174.8,
+      "deltaMs" : 136.8,
+      "count" : 1
+    }, {
+      "label" : "Melbourne, AU",
+      "countryCode" : "AU",
+      "lat" : -37.8,
+      "lng" : 145.0,
+      "deltaMs" : 142.7,
+      "count" : 1
+    }, {
+      "label" : "Chajarí, AR",
+      "countryCode" : "AR",
+      "lat" : -30.8,
+      "lng" : -58.0,
+      "deltaMs" : 226.6,
+      "count" : 1
+    }, {
+      "label" : "Washington, US",
+      "countryCode" : "US",
+      "lat" : 38.9,
+      "lng" : -77.0,
+      "deltaMs" : 227.5,
+      "count" : 1
+    } ]
+  }, {
+    "blockHash" : "886647cb7fa3b86c2a47f952aeb5c35ee0f161d31db8c9323c830f7fbeade25f",
+    "observedAt" : "2026-12-23T22:02:25.065242Z",
+    "sensorId" : "sensor-sin",
+    "totalAnnouncers" : 199,
+    "p50Ms" : 119.6,
+    "p90Ms" : 206.7,
+    "p99Ms" : 498.6,
+    "within100msPct" : 0.0,
+    "originRegion" : "North America",
+    "originLat" : 33.9,
+    "originLng" : -84.6,
+    "hops" : [ {
+      "label" : "Marietta, US",
+      "countryCode" : "US",
+      "lat" : 33.9,
+      "lng" : -84.6,
+      "deltaMs" : 0.0,
+      "count" : 1
+    }, {
+      "label" : "New York City, US",
+      "countryCode" : "US",
+      "lat" : 40.7,
+      "lng" : -74.0,
+      "deltaMs" : 1.6,
+      "count" : 1
+    }, {
+      "label" : "Pittsburgh, US",
+      "countryCode" : "US",
+      "lat" : 40.4,
+      "lng" : -80.0,
+      "deltaMs" : 2.1,
+      "count" : 1
+    }, {
+      "label" : "Manassas, US",
+      "countryCode" : "US",
+      "lat" : 38.8,
+      "lng" : -77.5,
+      "deltaMs" : 2.5,
+      "count" : 2
+    }, {
+      "label" : "Granbury, US",
+      "countryCode" : "US",
+      "lat" : 32.4,
+      "lng" : -97.7,
+      "deltaMs" : 2.9,
+      "count" : 1
+    }, {
+      "label" : "Montréal, CA",
+      "countryCode" : "CA",
+      "lat" : 45.5,
+      "lng" : -73.6,
+      "deltaMs" : 3.6,
+      "count" : 1
+    }, {
+      "label" : "Hong Kong, HK",
+      "countryCode" : "HK",
+      "lat" : 22.3,
+      "lng" : 114.2,
+      "deltaMs" : 6.2,
+      "count" : 1
+    }, {
+      "label" : "Miami, US",
+      "countryCode" : "US",
+      "lat" : 25.8,
+      "lng" : -80.2,
+      "deltaMs" : 7.2,
+      "count" : 2
+    }, {
+      "label" : "Greensboro, US",
+      "countryCode" : "US",
+      "lat" : 36.1,
+      "lng" : -79.8,
+      "deltaMs" : 8.6,
+      "count" : 1
+    }, {
+      "label" : "Albuquerque, US",
+      "countryCode" : "US",
+      "lat" : 35.1,
+      "lng" : -106.7,
+      "deltaMs" : 9.0,
+      "count" : 1
+    }, {
+      "label" : "Dandridge, US",
+      "countryCode" : "US",
+      "lat" : 36.0,
+      "lng" : -83.4,
+      "deltaMs" : 14.2,
+      "count" : 1
+    }, {
+      "label" : "Irvine, US",
+      "countryCode" : "US",
+      "lat" : 33.7,
+      "lng" : -117.8,
+      "deltaMs" : 16.0,
+      "count" : 1
+    }, {
+      "label" : "Salt Lake City, US",
+      "countryCode" : "US",
+      "lat" : 40.8,
+      "lng" : -111.9,
+      "deltaMs" : 16.7,
+      "count" : 1
+    }, {
+      "label" : "Kearney, US",
+      "countryCode" : "US",
+      "lat" : 40.7,
+      "lng" : -99.1,
+      "deltaMs" : 17.4,
+      "count" : 1
+    }, {
+      "label" : "Easton, US",
+      "countryCode" : "US",
+      "lat" : 40.7,
+      "lng" : -75.2,
+      "deltaMs" : 30.8,
+      "count" : 1
+    }, {
+      "label" : "Dallas, US",
+      "countryCode" : "US",
+      "lat" : 32.8,
+      "lng" : -96.8,
+      "deltaMs" : 31.8,
+      "count" : 1
+    }, {
+      "label" : "Wilkes-Barre, US",
+      "countryCode" : "US",
+      "lat" : 41.2,
+      "lng" : -75.9,
+      "deltaMs" : 32.1,
+      "count" : 1
+    }, {
+      "label" : "Sioux Falls, US",
+      "countryCode" : "US",
+      "lat" : 43.5,
+      "lng" : -96.7,
+      "deltaMs" : 33.7,
+      "count" : 1
+    }, {
+      "label" : "San Jose, US",
+      "countryCode" : "US",
+      "lat" : 37.3,
+      "lng" : -121.9,
+      "deltaMs" : 34.6,
+      "count" : 1
+    }, {
+      "label" : "Rigaud, CA",
+      "countryCode" : "CA",
+      "lat" : 45.5,
+      "lng" : -74.3,
+      "deltaMs" : 37.6,
+      "count" : 1
+    }, {
+      "label" : "Johnson, US",
+      "countryCode" : "US",
+      "lat" : 36.1,
+      "lng" : -94.2,
+      "deltaMs" : 37.7,
+      "count" : 1
+    }, {
+      "label" : "Longjumeau, FR",
+      "countryCode" : "FR",
+      "lat" : 48.7,
+      "lng" : 2.3,
+      "deltaMs" : 41.8,
+      "count" : 1
+    }, {
+      "label" : "Ogden, US",
+      "countryCode" : "US",
+      "lat" : 41.2,
+      "lng" : -111.9,
+      "deltaMs" : 46.8,
+      "count" : 1
+    }, {
+      "label" : "Tacoma, US",
+      "countryCode" : "US",
+      "lat" : 47.3,
+      "lng" : -122.4,
+      "deltaMs" : 48.1,
+      "count" : 1
+    }, {
+      "label" : "Orlando, US",
+      "countryCode" : "US",
+      "lat" : 28.5,
+      "lng" : -81.3,
+      "deltaMs" : 49.3,
+      "count" : 1
+    }, {
+      "label" : "Missoula, US",
+      "countryCode" : "US",
+      "lat" : 46.9,
+      "lng" : -114.0,
+      "deltaMs" : 51.1,
+      "count" : 1
+    }, {
+      "label" : "Las Vegas, US",
+      "countryCode" : "US",
+      "lat" : 36.2,
+      "lng" : -115.1,
+      "deltaMs" : 51.9,
+      "count" : 1
+    }, {
+      "label" : "San Diego, US",
+      "countryCode" : "US",
+      "lat" : 32.7,
+      "lng" : -117.2,
+      "deltaMs" : 54.7,
+      "count" : 1
+    }, {
+      "label" : "Fargo, US",
+      "countryCode" : "US",
+      "lat" : 46.9,
+      "lng" : -96.8,
+      "deltaMs" : 55.3,
+      "count" : 1
+    }, {
+      "label" : "Paris, FR",
+      "countryCode" : "FR",
+      "lat" : 48.9,
+      "lng" : 2.3,
+      "deltaMs" : 55.5,
+      "count" : 2
+    }, {
+      "label" : "Huntsville, US",
+      "countryCode" : "US",
+      "lat" : 34.7,
+      "lng" : -86.6,
+      "deltaMs" : 55.6,
+      "count" : 1
+    }, {
+      "label" : "Düsseldorf, DE",
+      "countryCode" : "DE",
+      "lat" : 51.2,
+      "lng" : 6.8,
+      "deltaMs" : 55.7,
+      "count" : 1
+    }, {
+      "label" : "Leonardtown, US",
+      "countryCode" : "US",
+      "lat" : 38.3,
+      "lng" : -76.6,
+      "deltaMs" : 56.9,
+      "count" : 1
+    }, {
+      "label" : "Nuremberg, DE",
+      "countryCode" : "DE",
+      "lat" : 49.5,
+      "lng" : 11.1,
+      "deltaMs" : 58.5,
+      "count" : 12
+    }, {
+      "label" : "Madrid, ES",
+      "countryCode" : "ES",
+      "lat" : 40.4,
+      "lng" : -3.7,
+      "deltaMs" : 62.7,
+      "count" : 2
+    }, {
+      "label" : "Libby, US",
+      "countryCode" : "US",
+      "lat" : 48.4,
+      "lng" : -115.6,
+      "deltaMs" : 65.7,
+      "count" : 1
+    }, {
+      "label" : "Davie, US",
+      "countryCode" : "US",
+      "lat" : 26.1,
+      "lng" : -80.2,
+      "deltaMs" : 69.9,
+      "count" : 1
+    }, {
+      "label" : "Winslow, US",
+      "countryCode" : "US",
+      "lat" : 44.5,
+      "lng" : -69.6,
+      "deltaMs" : 71.2,
+      "count" : 1
+    }, {
+      "label" : "Bologna, IT",
+      "countryCode" : "IT",
+      "lat" : 44.5,
+      "lng" : 11.3,
+      "deltaMs" : 71.3,
+      "count" : 1
+    }, {
+      "label" : "Losone, CH",
+      "countryCode" : "CH",
+      "lat" : 46.2,
+      "lng" : 8.8,
+      "deltaMs" : 72.4,
+      "count" : 1
+    }, {
+      "label" : "Winnipeg, CA",
+      "countryCode" : "CA",
+      "lat" : 49.9,
+      "lng" : -97.1,
+      "deltaMs" : 73.0,
+      "count" : 1
+    }, {
+      "label" : "Jesi, IT",
+      "countryCode" : "IT",
+      "lat" : 43.5,
+      "lng" : 13.2,
+      "deltaMs" : 73.5,
+      "count" : 1
+    }, {
+      "label" : "Logroño, ES",
+      "countryCode" : "ES",
+      "lat" : 42.5,
+      "lng" : -2.4,
+      "deltaMs" : 73.8,
+      "count" : 1
+    }, {
+      "label" : "Lauterbourg, FR",
+      "countryCode" : "FR",
+      "lat" : 49.0,
+      "lng" : 8.2,
+      "deltaMs" : 75.8,
+      "count" : 5
+    }, {
+      "label" : "Pforzheim, DE",
+      "countryCode" : "DE",
+      "lat" : 48.9,
+      "lng" : 8.7,
+      "deltaMs" : 76.2,
+      "count" : 1
+    }, {
+      "label" : "Buffalo, US",
+      "countryCode" : "US",
+      "lat" : 45.2,
+      "lng" : -93.9,
+      "deltaMs" : 78.1,
+      "count" : 1
+    }, {
+      "label" : "Fafe, PT",
+      "countryCode" : "PT",
+      "lat" : 41.5,
+      "lng" : -8.2,
+      "deltaMs" : 80.8,
+      "count" : 1
+    }, {
+      "label" : "Warsaw, PL",
+      "countryCode" : "PL",
+      "lat" : 52.2,
+      "lng" : 21.0,
+      "deltaMs" : 83.7,
+      "count" : 5
+    }, {
+      "label" : "Jena, DE",
+      "countryCode" : "DE",
+      "lat" : 50.9,
+      "lng" : 11.6,
+      "deltaMs" : 86.6,
+      "count" : 1
+    }, {
+      "label" : "Prague, CZ",
+      "countryCode" : "CZ",
+      "lat" : 50.1,
+      "lng" : 14.4,
+      "deltaMs" : 86.7,
+      "count" : 1
+    }, {
+      "label" : "Karlsruhe, DE",
+      "countryCode" : "DE",
+      "lat" : 49.0,
+      "lng" : 8.4,
+      "deltaMs" : 87.0,
+      "count" : 1
+    }, {
+      "label" : "London, GB",
+      "countryCode" : "GB",
+      "lat" : 51.5,
+      "lng" : -0.1,
+      "deltaMs" : 89.7,
+      "count" : 3
+    }, {
+      "label" : "Stockholm, SE",
+      "countryCode" : "SE",
+      "lat" : 59.4,
+      "lng" : 17.9,
+      "deltaMs" : 93.1,
+      "count" : 1
+    }, {
+      "label" : "Keokuk, US",
+      "countryCode" : "US",
+      "lat" : 40.4,
+      "lng" : -91.4,
+      "deltaMs" : 94.3,
+      "count" : 1
+    }, {
+      "label" : "Vienna, AT",
+      "countryCode" : "AT",
+      "lat" : 48.2,
+      "lng" : 16.4,
+      "deltaMs" : 96.6,
+      "count" : 4
+    }, {
+      "label" : "Palermo, IT",
+      "countryCode" : "IT",
+      "lat" : 38.1,
+      "lng" : 13.4,
+      "deltaMs" : 97.9,
+      "count" : 1
+    }, {
+      "label" : "Selatrað, FO",
+      "countryCode" : "FO",
+      "lat" : 62.2,
+      "lng" : -6.9,
+      "deltaMs" : 98.0,
+      "count" : 1
+    }, {
+      "label" : "Santiago de Querétaro, MX",
+      "countryCode" : "MX",
+      "lat" : 20.6,
+      "lng" : -100.4,
+      "deltaMs" : 99.4,
+      "count" : 1
+    }, {
+      "label" : "Roubaix, FR",
+      "countryCode" : "FR",
+      "lat" : 50.7,
+      "lng" : 3.2,
+      "deltaMs" : 100.5,
+      "count" : 3
+    }, {
+      "label" : "Bargfeld-Stegen, DE",
+      "countryCode" : "DE",
+      "lat" : 53.8,
+      "lng" : 10.2,
+      "deltaMs" : 104.8,
+      "count" : 1
+    }, {
+      "label" : "Świnoujście, PL",
+      "countryCode" : "PL",
+      "lat" : 53.9,
+      "lng" : 14.2,
+      "deltaMs" : 106.2,
+      "count" : 1
+    }, {
+      "label" : "Castelldefels, ES",
+      "countryCode" : "ES",
+      "lat" : 41.3,
+      "lng" : 2.0,
+      "deltaMs" : 107.4,
+      "count" : 1
+    }, {
+      "label" : "Tirana, AL",
+      "countryCode" : "AL",
+      "lat" : 41.3,
+      "lng" : 19.8,
+      "deltaMs" : 107.4,
+      "count" : 1
+    }, {
+      "label" : "Wildwood, US",
+      "countryCode" : "US",
+      "lat" : 28.9,
+      "lng" : -82.0,
+      "deltaMs" : 108.7,
+      "count" : 1
+    }, {
+      "label" : "Warsaw, PL",
+      "countryCode" : "PL",
+      "lat" : 52.2,
+      "lng" : 21.1,
+      "deltaMs" : 109.6,
+      "count" : 2
+    }, {
+      "label" : "Oegstgeest, NL",
+      "countryCode" : "NL",
+      "lat" : 52.2,
+      "lng" : 4.5,
+      "deltaMs" : 110.9,
+      "count" : 1
+    }, {
+      "label" : "Sofia, BG",
+      "countryCode" : "BG",
+      "lat" : 42.7,
+      "lng" : 23.3,
+      "deltaMs" : 113.3,
+      "count" : 2
+    }, {
+      "label" : "Mäntsälä, FI",
+      "countryCode" : "FI",
+      "lat" : 60.6,
+      "lng" : 25.3,
+      "deltaMs" : 114.9,
+      "count" : 1
+    }, {
+      "label" : "Obrenovac, RS",
+      "countryCode" : "RS",
+      "lat" : 44.7,
+      "lng" : 20.2,
+      "deltaMs" : 118.0,
+      "count" : 1
+    }, {
+      "label" : "Frankfurt am Main, DE",
+      "countryCode" : "DE",
+      "lat" : 50.1,
+      "lng" : 8.7,
+      "deltaMs" : 119.5,
+      "count" : 8
+    }, {
+      "label" : "Gebze, TR",
+      "countryCode" : "TR",
+      "lat" : 40.8,
+      "lng" : 29.4,
+      "deltaMs" : 121.5,
+      "count" : 1
+    }, {
+      "label" : "Saladan, TH",
+      "countryCode" : "TH",
+      "lat" : 7.6,
+      "lng" : 99.0,
+      "deltaMs" : 123.0,
+      "count" : 1
+    }, {
+      "label" : "Rochdale, GB",
+      "countryCode" : "GB",
+      "lat" : 53.6,
+      "lng" : -2.2,
+      "deltaMs" : 124.3,
+      "count" : 1
+    }, {
+      "label" : "Santo Domingo Oeste, DO",
+      "countryCode" : "DO",
+      "lat" : 18.5,
+      "lng" : -70.0,
+      "deltaMs" : 124.9,
+      "count" : 1
+    }, {
+      "label" : "Lille, FR",
+      "countryCode" : "FR",
+      "lat" : 50.6,
+      "lng" : 3.1,
+      "deltaMs" : 129.6,
+      "count" : 1
+    }, {
+      "label" : "Moscow, RU",
+      "countryCode" : "RU",
+      "lat" : 55.8,
+      "lng" : 37.6,
+      "deltaMs" : 131.5,
+      "count" : 5
+    }, {
+      "label" : "Seoul, KR",
+      "countryCode" : "KR",
+      "lat" : 37.6,
+      "lng" : 127.0,
+      "deltaMs" : 132.1,
+      "count" : 1
+    }, {
+      "label" : "Tokyo, JP",
+      "countryCode" : "JP",
+      "lat" : 35.7,
+      "lng" : 139.7,
+      "deltaMs" : 135.0,
+      "count" : 2
+    }, {
+      "label" : "Viseu, PT",
+      "countryCode" : "PT",
+      "lat" : 40.7,
+      "lng" : -7.9,
+      "deltaMs" : 143.8,
+      "count" : 1
+    }, {
+      "label" : "Eindhoven, NL",
+      "countryCode" : "NL",
+      "lat" : 51.4,
+      "lng" : 5.5,
+      "deltaMs" : 145.6,
+      "count" : 1
+    }, {
+      "label" : "Calgary, CA",
+      "countryCode" : "CA",
+      "lat" : 51.1,
+      "lng" : -114.1,
+      "deltaMs" : 146.9,
+      "count" : 1
+    }, {
+      "label" : "Lisbon, PT",
+      "countryCode" : "PT",
+      "lat" : 38.7,
+      "lng" : -9.1,
+      "deltaMs" : 151.6,
+      "count" : 1
+    }, {
+      "label" : "Catanzaro, IT",
+      "countryCode" : "IT",
+      "lat" : 38.9,
+      "lng" : 16.6,
+      "deltaMs" : 153.2,
+      "count" : 1
+    }, {
+      "label" : "Faro, PT",
+      "countryCode" : "PT",
+      "lat" : 37.0,
+      "lng" : -7.9,
+      "deltaMs" : 157.2,
+      "count" : 1
+    }, {
+      "label" : "Hoi Fu Court, HK",
+      "countryCode" : "HK",
+      "lat" : 22.3,
+      "lng" : 114.2,
+      "deltaMs" : 157.5,
+      "count" : 1
+    }, {
+      "label" : "Istanbul, TR",
+      "countryCode" : "TR",
+      "lat" : 41.0,
+      "lng" : 28.9,
+      "deltaMs" : 158.2,
+      "count" : 1
+    }, {
+      "label" : "Berlin, DE",
+      "countryCode" : "DE",
+      "lat" : 52.5,
+      "lng" : 13.4,
+      "deltaMs" : 159.7,
+      "count" : 4
+    }, {
+      "label" : "Köln, DE",
+      "countryCode" : "DE",
+      "lat" : 50.9,
+      "lng" : 7.0,
+      "deltaMs" : 160.0,
+      "count" : 1
+    }, {
+      "label" : "Graz, AT",
+      "countryCode" : "AT",
+      "lat" : 47.1,
+      "lng" : 15.4,
+      "deltaMs" : 161.1,
+      "count" : 1
+    }, {
+      "label" : "Falkenstein, DE",
+      "countryCode" : "DE",
+      "lat" : 50.5,
+      "lng" : 12.4,
+      "deltaMs" : 171.7,
+      "count" : 17
+    }, {
+      "label" : "Modi‘in Makkabbim Re‘ut, IL",
+      "countryCode" : "IL",
+      "lat" : 31.9,
+      "lng" : 35.0,
+      "deltaMs" : 172.0,
+      "count" : 1
+    }, {
+      "label" : "Enschede, NL",
+      "countryCode" : "NL",
+      "lat" : 52.2,
+      "lng" : 6.9,
+      "deltaMs" : 172.4,
+      "count" : 1
+    }, {
+      "label" : "Munich, DE",
+      "countryCode" : "DE",
+      "lat" : 48.1,
+      "lng" : 11.6,
+      "deltaMs" : 172.8,
+      "count" : 1
+    }, {
+      "label" : "Singapore, SG",
+      "countryCode" : "SG",
+      "lat" : 1.3,
+      "lng" : 103.9,
+      "deltaMs" : 177.1,
+      "count" : 3
+    }, {
+      "label" : "Kraków, PL",
+      "countryCode" : "PL",
+      "lat" : 50.1,
+      "lng" : 19.9,
+      "deltaMs" : 177.6,
+      "count" : 1
+    }, {
+      "label" : "Dubai, AE",
+      "countryCode" : "AE",
+      "lat" : 25.1,
+      "lng" : 55.3,
+      "deltaMs" : 178.6,
+      "count" : 1
+    }, {
+      "label" : "São Paulo, BR",
+      "countryCode" : "BR",
+      "lat" : -23.5,
+      "lng" : -46.6,
+      "deltaMs" : 178.9,
+      "count" : 1
+    }, {
+      "label" : "Kuala Lumpur, MY",
+      "countryCode" : "MY",
+      "lat" : 3.1,
+      "lng" : 101.7,
+      "deltaMs" : 180.9,
+      "count" : 1
+    }, {
+      "label" : "Singapore, SG",
+      "countryCode" : "SG",
+      "lat" : 1.3,
+      "lng" : 103.7,
+      "deltaMs" : 187.6,
+      "count" : 1
+    }, {
+      "label" : "Helsinki, FI",
+      "countryCode" : "FI",
+      "lat" : 60.2,
+      "lng" : 24.9,
+      "deltaMs" : 188.4,
+      "count" : 11
+    }, {
+      "label" : "Wrocław, PL",
+      "countryCode" : "PL",
+      "lat" : 51.1,
+      "lng" : 17.0,
+      "deltaMs" : 189.2,
+      "count" : 1
+    }, {
+      "label" : "Auckland, NZ",
+      "countryCode" : "NZ",
+      "lat" : -36.8,
+      "lng" : 174.8,
+      "deltaMs" : 189.7,
+      "count" : 1
+    }, {
+      "label" : "Bucharest, RO",
+      "countryCode" : "RO",
+      "lat" : 44.4,
+      "lng" : 26.1,
+      "deltaMs" : 191.0,
+      "count" : 1
+    }, {
+      "label" : "Muscat, OM",
+      "countryCode" : "OM",
+      "lat" : 23.6,
+      "lng" : 58.4,
+      "deltaMs" : 197.6,
+      "count" : 1
+    }, {
+      "label" : "Banqiao, TW",
+      "countryCode" : "TW",
+      "lat" : 25.0,
+      "lng" : 121.5,
+      "deltaMs" : 200.8,
+      "count" : 1
+    }, {
+      "label" : "Kranj, SI",
+      "countryCode" : "SI",
+      "lat" : 46.2,
+      "lng" : 14.4,
+      "deltaMs" : 204.3,
+      "count" : 1
+    }, {
+      "label" : "Brisbane, AU",
+      "countryCode" : "AU",
+      "lat" : -27.5,
+      "lng" : 153.0,
+      "deltaMs" : 205.6,
+      "count" : 1
+    }, {
+      "label" : "Phuket, TH",
+      "countryCode" : "TH",
+      "lat" : 7.9,
+      "lng" : 98.4,
+      "deltaMs" : 209.9,
+      "count" : 1
+    }, {
+      "label" : "Melbourne, AU",
+      "countryCode" : "AU",
+      "lat" : -37.8,
+      "lng" : 145.0,
+      "deltaMs" : 219.2,
+      "count" : 1
+    }, {
+      "label" : "Sydney, AU",
+      "countryCode" : "AU",
+      "lat" : -33.9,
+      "lng" : 151.2,
+      "deltaMs" : 226.0,
+      "count" : 3
+    }, {
+      "label" : "Kathu, TH",
+      "countryCode" : "TH",
+      "lat" : 7.9,
+      "lng" : 98.3,
+      "deltaMs" : 243.2,
+      "count" : 1
+    }, {
+      "label" : "Kursk, RU",
+      "countryCode" : "RU",
+      "lat" : 51.7,
+      "lng" : 36.2,
+      "deltaMs" : 247.9,
+      "count" : 1
+    }, {
+      "label" : "Dortmund, DE",
+      "countryCode" : "DE",
+      "lat" : 51.5,
+      "lng" : 7.5,
+      "deltaMs" : 248.7,
+      "count" : 1
+    }, {
+      "label" : "Seosan, KR",
+      "countryCode" : "KR",
+      "lat" : 36.8,
+      "lng" : 126.5,
+      "deltaMs" : 267.5,
+      "count" : 1
+    }, {
+      "label" : "Songkhla, TH",
+      "countryCode" : "TH",
+      "lat" : 7.2,
+      "lng" : 100.6,
+      "deltaMs" : 287.2,
+      "count" : 1
+    }, {
+      "label" : "Washington, US",
+      "countryCode" : "US",
+      "lat" : 38.9,
+      "lng" : -77.0,
+      "deltaMs" : 287.6,
+      "count" : 1
+    }, {
+      "label" : "Ko Samui, TH",
+      "countryCode" : "TH",
+      "lat" : 9.5,
+      "lng" : 99.9,
+      "deltaMs" : 293.1,
+      "count" : 1
+    }, {
+      "label" : "Chajarí, AR",
+      "countryCode" : "AR",
+      "lat" : -30.8,
+      "lng" : -58.0,
+      "deltaMs" : 293.6,
+      "count" : 1
+    }, {
+      "label" : "Cape Town, ZA",
+      "countryCode" : "ZA",
+      "lat" : -33.9,
+      "lng" : 18.4,
+      "deltaMs" : 371.0,
+      "count" : 1
+    }, {
+      "label" : "Saskatoon, CA",
+      "countryCode" : "CA",
+      "lat" : 52.1,
+      "lng" : -106.7,
+      "deltaMs" : 498.6,
+      "count" : 1
+    }, {
+      "label" : "Johannesburg, ZA",
+      "countryCode" : "ZA",
+      "lat" : -26.2,
+      "lng" : 28.0,
+      "deltaMs" : 715.1,
+      "count" : 1
+    }, {
+      "label" : "Roosevelt, US",
+      "countryCode" : "US",
+      "lat" : 40.3,
+      "lng" : -110.0,
+      "deltaMs" : 8470.6,
+      "count" : 1
+    } ]
+  }, {
+    "blockHash" : "049be99495fcba63543768ae1fa6883f53e7e0da87f9d9cc79f95dfcf4c1123c",
+    "observedAt" : "2026-12-23T22:02:17.826567Z",
+    "sensorId" : "sensor-nyc",
+    "totalAnnouncers" : 40,
+    "p50Ms" : 82.2,
+    "p90Ms" : 172.5,
+    "p99Ms" : 202.3,
+    "within100msPct" : 0.0,
+    "originRegion" : "Asia",
+    "originLat" : 23.6,
+    "originLng" : 58.4,
+    "hops" : [ {
+      "label" : "Muscat, OM",
+      "countryCode" : "OM",
+      "lat" : 23.6,
+      "lng" : 58.4,
+      "deltaMs" : 0.0,
+      "count" : 1
+    }, {
+      "label" : "Missoula, US",
+      "countryCode" : "US",
+      "lat" : 46.9,
+      "lng" : -114.0,
+      "deltaMs" : 7.0,
+      "count" : 1
+    }, {
+      "label" : "Hoi Fu Court, HK",
+      "countryCode" : "HK",
+      "lat" : 22.3,
+      "lng" : 114.2,
+      "deltaMs" : 11.7,
+      "count" : 1
+    }, {
+      "label" : "Cape Town, ZA",
+      "countryCode" : "ZA",
+      "lat" : -33.9,
+      "lng" : 18.4,
+      "deltaMs" : 14.6,
+      "count" : 2
+    }, {
+      "label" : "Singapore, SG",
+      "countryCode" : "SG",
+      "lat" : 1.3,
+      "lng" : 103.9,
+      "deltaMs" : 18.4,
+      "count" : 5
+    }, {
+      "label" : "São Paulo, BR",
+      "countryCode" : "BR",
+      "lat" : -23.5,
+      "lng" : -46.6,
+      "deltaMs" : 25.2,
+      "count" : 1
+    }, {
+      "label" : "Keokuk, US",
+      "countryCode" : "US",
+      "lat" : 40.4,
+      "lng" : -91.4,
+      "deltaMs" : 27.9,
+      "count" : 1
+    }, {
+      "label" : "Shanghai, CN",
+      "countryCode" : "CN",
+      "lat" : 31.2,
+      "lng" : 121.5,
+      "deltaMs" : 37.0,
+      "count" : 1
+    }, {
+      "label" : "Libby, US",
+      "countryCode" : "US",
+      "lat" : 48.4,
+      "lng" : -115.6,
+      "deltaMs" : 57.2,
+      "count" : 1
+    }, {
+      "label" : "Kuala Lumpur, MY",
+      "countryCode" : "MY",
+      "lat" : 3.1,
+      "lng" : 101.7,
+      "deltaMs" : 72.3,
+      "count" : 1
+    }, {
+      "label" : "Ko Samui, TH",
+      "countryCode" : "TH",
+      "lat" : 9.5,
+      "lng" : 99.9,
+      "deltaMs" : 74.3,
+      "count" : 1
+    }, {
+      "label" : "Kathu, TH",
+      "countryCode" : "TH",
+      "lat" : 7.9,
+      "lng" : 98.3,
+      "deltaMs" : 80.2,
+      "count" : 1
+    }, {
+      "label" : "Songkhla, TH",
+      "countryCode" : "TH",
+      "lat" : 7.2,
+      "lng" : 100.6,
+      "deltaMs" : 80.9,
+      "count" : 1
+    }, {
+      "label" : "Tokyo, JP",
+      "countryCode" : "JP",
+      "lat" : 35.7,
+      "lng" : 139.7,
+      "deltaMs" : 82.2,
+      "count" : 3
+    }, {
+      "label" : "Phuket, TH",
+      "countryCode" : "TH",
+      "lat" : 7.9,
+      "lng" : 98.4,
+      "deltaMs" : 82.7,
+      "count" : 1
+    }, {
+      "label" : "Seosan, KR",
+      "countryCode" : "KR",
+      "lat" : 36.8,
+      "lng" : 126.5,
+      "deltaMs" : 95.7,
+      "count" : 1
+    }, {
+      "label" : "Johannesburg, ZA",
+      "countryCode" : "ZA",
+      "lat" : -26.2,
+      "lng" : 28.0,
+      "deltaMs" : 102.4,
+      "count" : 1
+    }, {
+      "label" : "Singapore, SG",
+      "countryCode" : "SG",
+      "lat" : 1.3,
+      "lng" : 103.7,
+      "deltaMs" : 112.0,
+      "count" : 1
+    }, {
+      "label" : "Banqiao, TW",
+      "countryCode" : "TW",
+      "lat" : 25.0,
+      "lng" : 121.5,
+      "deltaMs" : 113.1,
+      "count" : 1
+    }, {
+      "label" : "Hong Kong, HK",
+      "countryCode" : "HK",
+      "lat" : 22.3,
+      "lng" : 114.2,
+      "deltaMs" : 114.2,
+      "count" : 1
+    }, {
+      "label" : "Seoul, KR",
+      "countryCode" : "KR",
+      "lat" : 37.6,
+      "lng" : 127.0,
+      "deltaMs" : 136.5,
+      "count" : 3
+    }, {
+      "label" : "Nanjing, CN",
+      "countryCode" : "CN",
+      "lat" : 32.1,
+      "lng" : 118.8,
+      "deltaMs" : 138.5,
+      "count" : 1
+    }, {
+      "label" : "Chajarí, AR",
+      "countryCode" : "AR",
+      "lat" : -30.8,
+      "lng" : -58.0,
+      "deltaMs" : 140.3,
+      "count" : 1
+    }, {
+      "label" : "Sydney, AU",
+      "countryCode" : "AU",
+      "lat" : -33.9,
+      "lng" : 151.2,
+      "deltaMs" : 158.2,
+      "count" : 4
+    }, {
+      "label" : "Brisbane, AU",
+      "countryCode" : "AU",
+      "lat" : -27.5,
+      "lng" : 153.0,
+      "deltaMs" : 172.5,
+      "count" : 1
+    }, {
+      "label" : "Saladan, TH",
+      "countryCode" : "TH",
+      "lat" : 7.6,
+      "lng" : 99.0,
+      "deltaMs" : 192.7,
+      "count" : 1
+    }, {
+      "label" : "Auckland, NZ",
+      "countryCode" : "NZ",
+      "lat" : -36.8,
+      "lng" : 174.8,
+      "deltaMs" : 202.3,
+      "count" : 1
+    }, {
+      "label" : "Melbourne, AU",
+      "countryCode" : "AU",
+      "lat" : -37.8,
+      "lng" : 145.0,
+      "deltaMs" : 205.5,
+      "count" : 1
+    } ]
+  }, {
+    "blockHash" : "3561146e84f67f06d0126678c72cad00e8ade45788eb3d00c15debabc496cf20",
+    "observedAt" : "2026-12-23T22:02:15.064691Z",
+    "sensorId" : "sensor-sin",
+    "totalAnnouncers" : 209,
+    "p50Ms" : 138.1,
+    "p90Ms" : 273.4,
+    "p99Ms" : 386.1,
+    "within100msPct" : 0.0,
+    "originRegion" : "Europe",
+    "originLat" : 43.5,
+    "originLng" : 13.2,
+    "hops" : [ {
+      "label" : "Jesi, IT",
+      "countryCode" : "IT",
+      "lat" : 43.5,
+      "lng" : 13.2,
+      "deltaMs" : 0.0,
+      "count" : 1
+    }, {
+      "label" : "Bargfeld-Stegen, DE",
+      "countryCode" : "DE",
+      "lat" : 53.8,
+      "lng" : 10.2,
+      "deltaMs" : 0.6,
+      "count" : 1
+    }, {
+      "label" : "Jena, DE",
+      "countryCode" : "DE",
+      "lat" : 50.9,
+      "lng" : 11.6,
+      "deltaMs" : 2.5,
+      "count" : 1
+    }, {
+      "label" : "Bologna, IT",
+      "countryCode" : "IT",
+      "lat" : 44.5,
+      "lng" : 11.3,
+      "deltaMs" : 6.4,
+      "count" : 1
+    }, {
+      "label" : "Vienna, AT",
+      "countryCode" : "AT",
+      "lat" : 48.2,
+      "lng" : 16.4,
+      "deltaMs" : 7.3,
+      "count" : 3
+    }, {
+      "label" : "Pforzheim, DE",
+      "countryCode" : "DE",
+      "lat" : 48.9,
+      "lng" : 8.7,
+      "deltaMs" : 8.5,
+      "count" : 1
+    }, {
+      "label" : "Karlsruhe, DE",
+      "countryCode" : "DE",
+      "lat" : 49.0,
+      "lng" : 8.4,
+      "deltaMs" : 13.9,
+      "count" : 1
+    }, {
+      "label" : "Warsaw, PL",
+      "countryCode" : "PL",
+      "lat" : 52.2,
+      "lng" : 21.0,
+      "deltaMs" : 19.7,
+      "count" : 5
+    }, {
+      "label" : "Madrid, ES",
+      "countryCode" : "ES",
+      "lat" : 40.4,
+      "lng" : -3.7,
+      "deltaMs" : 21.6,
+      "count" : 2
+    }, {
+      "label" : "Oegstgeest, NL",
+      "countryCode" : "NL",
+      "lat" : 52.2,
+      "lng" : 4.5,
+      "deltaMs" : 21.6,
+      "count" : 1
+    }, {
+      "label" : "Prague, CZ",
+      "countryCode" : "CZ",
+      "lat" : 50.1,
+      "lng" : 14.4,
+      "deltaMs" : 22.6,
+      "count" : 1
+    }, {
+      "label" : "Stockholm, SE",
+      "countryCode" : "SE",
+      "lat" : 59.4,
+      "lng" : 17.9,
+      "deltaMs" : 24.0,
+      "count" : 1
+    }, {
+      "label" : "Eindhoven, NL",
+      "countryCode" : "NL",
+      "lat" : 51.4,
+      "lng" : 5.5,
+      "deltaMs" : 25.6,
+      "count" : 1
+    }, {
+      "label" : "Kranj, SI",
+      "countryCode" : "SI",
+      "lat" : 46.2,
+      "lng" : 14.4,
+      "deltaMs" : 27.8,
+      "count" : 1
+    }, {
+      "label" : "Obrenovac, RS",
+      "countryCode" : "RS",
+      "lat" : 44.7,
+      "lng" : 20.2,
+      "deltaMs" : 28.4,
+      "count" : 1
+    }, {
+      "label" : "Sofia, BG",
+      "countryCode" : "BG",
+      "lat" : 42.7,
+      "lng" : 23.3,
+      "deltaMs" : 30.1,
+      "count" : 2
+    }, {
+      "label" : "Logroño, ES",
+      "countryCode" : "ES",
+      "lat" : 42.5,
+      "lng" : -2.4,
+      "deltaMs" : 31.7,
+      "count" : 1
+    }, {
+      "label" : "Munich, DE",
+      "countryCode" : "DE",
+      "lat" : 48.1,
+      "lng" : 11.6,
+      "deltaMs" : 32.0,
+      "count" : 1
+    }, {
+      "label" : "Świnoujście, PL",
+      "countryCode" : "PL",
+      "lat" : 53.9,
+      "lng" : 14.2,
+      "deltaMs" : 36.6,
+      "count" : 1
+    }, {
+      "label" : "Palermo, IT",
+      "countryCode" : "IT",
+      "lat" : 38.1,
+      "lng" : 13.4,
+      "deltaMs" : 37.1,
+      "count" : 1
+    }, {
+      "label" : "Fafe, PT",
+      "countryCode" : "PT",
+      "lat" : 41.5,
+      "lng" : -8.2,
+      "deltaMs" : 41.5,
+      "count" : 1
+    }, {
+      "label" : "Köln, DE",
+      "countryCode" : "DE",
+      "lat" : 50.9,
+      "lng" : 7.0,
+      "deltaMs" : 44.4,
+      "count" : 1
+    }, {
+      "label" : "Istanbul, TR",
+      "countryCode" : "TR",
+      "lat" : 41.0,
+      "lng" : 28.9,
+      "deltaMs" : 44.9,
+      "count" : 1
+    }, {
+      "label" : "Catanzaro, IT",
+      "countryCode" : "IT",
+      "lat" : 38.9,
+      "lng" : 16.6,
+      "deltaMs" : 50.8,
+      "count" : 1
+    }, {
+      "label" : "Frankfurt am Main, DE",
+      "countryCode" : "DE",
+      "lat" : 50.1,
+      "lng" : 8.7,
+      "deltaMs" : 50.9,
+      "count" : 6
+    }, {
+      "label" : "Warsaw, PL",
+      "countryCode" : "PL",
+      "lat" : 52.2,
+      "lng" : 21.1,
+      "deltaMs" : 52.0,
+      "count" : 2
+    }, {
+      "label" : "Selatrað, FO",
+      "countryCode" : "FO",
+      "lat" : 62.2,
+      "lng" : -6.9,
+      "deltaMs" : 52.3,
+      "count" : 1
+    }, {
+      "label" : "Tirana, AL",
+      "countryCode" : "AL",
+      "lat" : 41.3,
+      "lng" : 19.8,
+      "deltaMs" : 52.5,
+      "count" : 1
+    }, {
+      "label" : "Viseu, PT",
+      "countryCode" : "PT",
+      "lat" : 40.7,
+      "lng" : -7.9,
+      "deltaMs" : 58.3,
+      "count" : 1
+    }, {
+      "label" : "Castelldefels, ES",
+      "countryCode" : "ES",
+      "lat" : 41.3,
+      "lng" : 2.0,
+      "deltaMs" : 59.7,
+      "count" : 1
+    }, {
+      "label" : "Gebze, TR",
+      "countryCode" : "TR",
+      "lat" : 40.8,
+      "lng" : 29.4,
+      "deltaMs" : 61.4,
+      "count" : 1
+    }, {
+      "label" : "Lisbon, PT",
+      "countryCode" : "PT",
+      "lat" : 38.7,
+      "lng" : -9.1,
+      "deltaMs" : 63.1,
+      "count" : 1
+    }, {
+      "label" : "Lille, FR",
+      "countryCode" : "FR",
+      "lat" : 50.6,
+      "lng" : 3.1,
+      "deltaMs" : 63.5,
+      "count" : 1
+    }, {
+      "label" : "Moscow, RU",
+      "countryCode" : "RU",
+      "lat" : 55.8,
+      "lng" : 37.6,
+      "deltaMs" : 64.6,
+      "count" : 5
+    }, {
+      "label" : "Roubaix, FR",
+      "countryCode" : "FR",
+      "lat" : 50.7,
+      "lng" : 3.2,
+      "deltaMs" : 65.0,
+      "count" : 3
+    }, {
+      "label" : "Mäntsälä, FI",
+      "countryCode" : "FI",
+      "lat" : 60.6,
+      "lng" : 25.3,
+      "deltaMs" : 67.1,
+      "count" : 1
+    }, {
+      "label" : "Nuremberg, DE",
+      "countryCode" : "DE",
+      "lat" : 49.5,
+      "lng" : 11.1,
+      "deltaMs" : 67.8,
+      "count" : 2
+    }, {
+      "label" : "Falkenstein, DE",
+      "countryCode" : "DE",
+      "lat" : 50.5,
+      "lng" : 12.4,
+      "deltaMs" : 70.6,
+      "count" : 17
+    }, {
+      "label" : "Faro, PT",
+      "countryCode" : "PT",
+      "lat" : 37.0,
+      "lng" : -7.9,
+      "deltaMs" : 74.1,
+      "count" : 1
+    }, {
+      "label" : "London, GB",
+      "countryCode" : "GB",
+      "lat" : 51.5,
+      "lng" : -0.1,
+      "deltaMs" : 78.7,
+      "count" : 3
+    }, {
+      "label" : "Enschede, NL",
+      "countryCode" : "NL",
+      "lat" : 52.2,
+      "lng" : 6.9,
+      "deltaMs" : 83.2,
+      "count" : 1
+    }, {
+      "label" : "Berlin, DE",
+      "countryCode" : "DE",
+      "lat" : 52.5,
+      "lng" : 13.4,
+      "deltaMs" : 84.5,
+      "count" : 4
+    }, {
+      "label" : "Graz, AT",
+      "countryCode" : "AT",
+      "lat" : 47.1,
+      "lng" : 15.4,
+      "deltaMs" : 91.5,
+      "count" : 1
+    }, {
+      "label" : "Rochdale, GB",
+      "countryCode" : "GB",
+      "lat" : 53.6,
+      "lng" : -2.2,
+      "deltaMs" : 93.7,
+      "count" : 1
+    }, {
+      "label" : "Dubai, AE",
+      "countryCode" : "AE",
+      "lat" : 25.1,
+      "lng" : 55.3,
+      "deltaMs" : 100.0,
+      "count" : 1
+    }, {
+      "label" : "Kraków, PL",
+      "countryCode" : "PL",
+      "lat" : 50.1,
+      "lng" : 19.9,
+      "deltaMs" : 106.0,
+      "count" : 1
+    }, {
+      "label" : "Modi‘in Makkabbim Re‘ut, IL",
+      "countryCode" : "IL",
+      "lat" : 31.9,
+      "lng" : 35.0,
+      "deltaMs" : 111.5,
+      "count" : 1
+    }, {
+      "label" : "Helsinki, FI",
+      "countryCode" : "FI",
+      "lat" : 60.2,
+      "lng" : 24.9,
+      "deltaMs" : 113.8,
+      "count" : 11
+    }, {
+      "label" : "Muscat, OM",
+      "countryCode" : "OM",
+      "lat" : 23.6,
+      "lng" : 58.4,
+      "deltaMs" : 116.8,
+      "count" : 1
+    }, {
+      "label" : "Wrocław, PL",
+      "countryCode" : "PL",
+      "lat" : 51.1,
+      "lng" : 17.0,
+      "deltaMs" : 122.2,
+      "count" : 1
+    }, {
+      "label" : "Bucharest, RO",
+      "countryCode" : "RO",
+      "lat" : 44.4,
+      "lng" : 26.1,
+      "deltaMs" : 123.5,
+      "count" : 1
+    }, {
+      "label" : "Singapore, SG",
+      "countryCode" : "SG",
+      "lat" : 1.3,
+      "lng" : 103.9,
+      "deltaMs" : 134.6,
+      "count" : 4
+    }, {
+      "label" : "Dortmund, DE",
+      "countryCode" : "DE",
+      "lat" : 51.5,
+      "lng" : 7.5,
+      "deltaMs" : 136.4,
+      "count" : 1
+    }, {
+      "label" : "Gainesville, US",
+      "countryCode" : "US",
+      "lat" : 38.8,
+      "lng" : -77.6,
+      "deltaMs" : 138.1,
+      "count" : 1
+    }, {
+      "label" : "Boston, US",
+      "countryCode" : "US",
+      "lat" : 42.4,
+      "lng" : -71.1,
+      "deltaMs" : 142.0,
+      "count" : 3
+    }, {
+      "label" : "Reston, US",
+      "countryCode" : "US",
+      "lat" : 39.0,
+      "lng" : -77.3,
+      "deltaMs" : 143.4,
+      "count" : 1
+    }, {
+      "label" : "Ashburn, US",
+      "countryCode" : "US",
+      "lat" : 39.0,
+      "lng" : -77.5,
+      "deltaMs" : 147.6,
+      "count" : 2
+    }, {
+      "label" : "Manassas, US",
+      "countryCode" : "US",
+      "lat" : 38.8,
+      "lng" : -77.5,
+      "deltaMs" : 154.6,
+      "count" : 5
+    }, {
+      "label" : "Lauterbourg, FR",
+      "countryCode" : "FR",
+      "lat" : 49.0,
+      "lng" : 8.2,
+      "deltaMs" : 155.7,
+      "count" : 2
+    }, {
+      "label" : "Wilkes-Barre, US",
+      "countryCode" : "US",
+      "lat" : 41.2,
+      "lng" : -75.9,
+      "deltaMs" : 155.8,
+      "count" : 1
+    }, {
+      "label" : "Beauharnois, CA",
+      "countryCode" : "CA",
+      "lat" : 45.3,
+      "lng" : -73.9,
+      "deltaMs" : 158.0,
+      "count" : 2
+    }, {
+      "label" : "Kuala Lumpur, MY",
+      "countryCode" : "MY",
+      "lat" : 3.1,
+      "lng" : 101.7,
+      "deltaMs" : 159.8,
+      "count" : 1
+    }, {
+      "label" : "Kursk, RU",
+      "countryCode" : "RU",
+      "lat" : 51.7,
+      "lng" : 36.2,
+      "deltaMs" : 160.2,
+      "count" : 1
+    }, {
+      "label" : "New York City, US",
+      "countryCode" : "US",
+      "lat" : 40.7,
+      "lng" : -74.0,
+      "deltaMs" : 160.3,
+      "count" : 1
+    }, {
+      "label" : "Washington, US",
+      "countryCode" : "US",
+      "lat" : 38.9,
+      "lng" : -77.0,
+      "deltaMs" : 162.1,
+      "count" : 1
+    }, {
+      "label" : "Hoi Fu Court, HK",
+      "countryCode" : "HK",
+      "lat" : 22.3,
+      "lng" : 114.2,
+      "deltaMs" : 163.8,
+      "count" : 1
+    }, {
+      "label" : "Buford, US",
+      "countryCode" : "US",
+      "lat" : 34.1,
+      "lng" : -84.0,
+      "deltaMs" : 165.6,
+      "count" : 1
+    }, {
+      "label" : "Montréal, CA",
+      "countryCode" : "CA",
+      "lat" : 45.5,
+      "lng" : -73.6,
+      "deltaMs" : 166.4,
+      "count" : 3
+    }, {
+      "label" : "Buffalo, US",
+      "countryCode" : "US",
+      "lat" : 42.9,
+      "lng" : -78.9,
+      "deltaMs" : 166.8,
+      "count" : 1
+    }, {
+      "label" : "Dallas, US",
+      "countryCode" : "US",
+      "lat" : 32.8,
+      "lng" : -96.8,
+      "deltaMs" : 176.1,
+      "count" : 1
+    }, {
+      "label" : "Spring, US",
+      "countryCode" : "US",
+      "lat" : 30.1,
+      "lng" : -95.4,
+      "deltaMs" : 179.4,
+      "count" : 1
+    }, {
+      "label" : "Houston, US",
+      "countryCode" : "US",
+      "lat" : 29.8,
+      "lng" : -95.4,
+      "deltaMs" : 179.9,
+      "count" : 2
+    }, {
+      "label" : "Omaha, US",
+      "countryCode" : "US",
+      "lat" : 41.3,
+      "lng" : -95.9,
+      "deltaMs" : 180.8,
+      "count" : 1
+    }, {
+      "label" : "Easton, US",
+      "countryCode" : "US",
+      "lat" : 40.7,
+      "lng" : -75.2,
+      "deltaMs" : 182.2,
+      "count" : 1
+    }, {
+      "label" : "Chicago, US",
+      "countryCode" : "US",
+      "lat" : 41.9,
+      "lng" : -87.7,
+      "deltaMs" : 183.0,
+      "count" : 1
+    }, {
+      "label" : "Rigaud, CA",
+      "countryCode" : "CA",
+      "lat" : 45.5,
+      "lng" : -74.3,
+      "deltaMs" : 183.1,
+      "count" : 1
+    }, {
+      "label" : "Pittsburgh, US",
+      "countryCode" : "US",
+      "lat" : 40.4,
+      "lng" : -80.0,
+      "deltaMs" : 183.6,
+      "count" : 1
+    }, {
+      "label" : "Marietta, US",
+      "countryCode" : "US",
+      "lat" : 33.9,
+      "lng" : -84.6,
+      "deltaMs" : 185.8,
+      "count" : 1
+    }, {
+      "label" : "Kathu, TH",
+      "countryCode" : "TH",
+      "lat" : 7.9,
+      "lng" : 98.3,
+      "deltaMs" : 186.5,
+      "count" : 1
+    }, {
+      "label" : "Phuket, TH",
+      "countryCode" : "TH",
+      "lat" : 7.9,
+      "lng" : 98.4,
+      "deltaMs" : 187.4,
+      "count" : 1
+    }, {
+      "label" : "Leonardtown, US",
+      "countryCode" : "US",
+      "lat" : 38.3,
+      "lng" : -76.6,
+      "deltaMs" : 187.8,
+      "count" : 1
+    }, {
+      "label" : "Cary, US",
+      "countryCode" : "US",
+      "lat" : 35.8,
+      "lng" : -78.8,
+      "deltaMs" : 189.0,
+      "count" : 1
+    }, {
+      "label" : "Dandridge, US",
+      "countryCode" : "US",
+      "lat" : 36.0,
+      "lng" : -83.4,
+      "deltaMs" : 191.6,
+      "count" : 1
+    }, {
+      "label" : "Albuquerque, US",
+      "countryCode" : "US",
+      "lat" : 35.1,
+      "lng" : -106.7,
+      "deltaMs" : 191.8,
+      "count" : 1
+    }, {
+      "label" : "Ko Samui, TH",
+      "countryCode" : "TH",
+      "lat" : 9.5,
+      "lng" : 99.9,
+      "deltaMs" : 194.9,
+      "count" : 1
+    }, {
+      "label" : "Fargo, US",
+      "countryCode" : "US",
+      "lat" : 46.9,
+      "lng" : -96.8,
+      "deltaMs" : 195.9,
+      "count" : 1
+    }, {
+      "label" : "Loveland, US",
+      "countryCode" : "US",
+      "lat" : 40.4,
+      "lng" : -105.1,
+      "deltaMs" : 196.1,
+      "count" : 1
+    }, {
+      "label" : "Granbury, US",
+      "countryCode" : "US",
+      "lat" : 32.4,
+      "lng" : -97.7,
+      "deltaMs" : 200.4,
+      "count" : 1
+    }, {
+      "label" : "Rittman, US",
+      "countryCode" : "US",
+      "lat" : 41.0,
+      "lng" : -81.8,
+      "deltaMs" : 200.7,
+      "count" : 1
+    }, {
+      "label" : "Miami, US",
+      "countryCode" : "US",
+      "lat" : 25.8,
+      "lng" : -80.2,
+      "deltaMs" : 201.3,
+      "count" : 2
+    }, {
+      "label" : "Songkhla, TH",
+      "countryCode" : "TH",
+      "lat" : 7.2,
+      "lng" : 100.6,
+      "deltaMs" : 203.2,
+      "count" : 1
+    }, {
+      "label" : "Toronto, CA",
+      "countryCode" : "CA",
+      "lat" : 43.7,
+      "lng" : -79.4,
+      "deltaMs" : 203.5,
+      "count" : 1
+    }, {
+      "label" : "Kearney, US",
+      "countryCode" : "US",
+      "lat" : 40.7,
+      "lng" : -99.1,
+      "deltaMs" : 204.9,
+      "count" : 1
+    }, {
+      "label" : "Sioux Falls, US",
+      "countryCode" : "US",
+      "lat" : 43.5,
+      "lng" : -96.7,
+      "deltaMs" : 206.2,
+      "count" : 1
+    }, {
+      "label" : "Irvine, US",
+      "countryCode" : "US",
+      "lat" : 33.7,
+      "lng" : -117.8,
+      "deltaMs" : 213.4,
+      "count" : 1
+    }, {
+      "label" : "Huntsville, US",
+      "countryCode" : "US",
+      "lat" : 34.7,
+      "lng" : -86.6,
+      "deltaMs" : 216.1,
+      "count" : 1
+    }, {
+      "label" : "Singapore, SG",
+      "countryCode" : "SG",
+      "lat" : 1.3,
+      "lng" : 103.7,
+      "deltaMs" : 216.2,
+      "count" : 1
+    }, {
+      "label" : "Greensboro, US",
+      "countryCode" : "US",
+      "lat" : 36.1,
+      "lng" : -79.8,
+      "deltaMs" : 219.0,
+      "count" : 1
+    }, {
+      "label" : "Johnson, US",
+      "countryCode" : "US",
+      "lat" : 36.1,
+      "lng" : -94.2,
+      "deltaMs" : 219.8,
+      "count" : 1
+    }, {
+      "label" : "Davie, US",
+      "countryCode" : "US",
+      "lat" : 26.1,
+      "lng" : -80.2,
+      "deltaMs" : 222.3,
+      "count" : 1
+    }, {
+      "label" : "Ogden, US",
+      "countryCode" : "US",
+      "lat" : 41.2,
+      "lng" : -111.9,
+      "deltaMs" : 224.8,
+      "count" : 1
+    }, {
+      "label" : "San Jose, US",
+      "countryCode" : "US",
+      "lat" : 37.3,
+      "lng" : -121.9,
+      "deltaMs" : 225.3,
+      "count" : 1
+    }, {
+      "label" : "Buffalo, US",
+      "countryCode" : "US",
+      "lat" : 45.2,
+      "lng" : -93.9,
+      "deltaMs" : 229.7,
+      "count" : 1
+    }, {
+      "label" : "Orlando, US",
+      "countryCode" : "US",
+      "lat" : 28.5,
+      "lng" : -81.3,
+      "deltaMs" : 232.9,
+      "count" : 1
+    }, {
+      "label" : "Libby, US",
+      "countryCode" : "US",
+      "lat" : 48.4,
+      "lng" : -115.6,
+      "deltaMs" : 234.0,
+      "count" : 1
+    }, {
+      "label" : "Winslow, US",
+      "countryCode" : "US",
+      "lat" : 44.5,
+      "lng" : -69.6,
+      "deltaMs" : 236.5,
+      "count" : 1
+    }, {
+      "label" : "Santa Ana, US",
+      "countryCode" : "US",
+      "lat" : 33.7,
+      "lng" : -117.9,
+      "deltaMs" : 238.8,
+      "count" : 1
+    }, {
+      "label" : "Tacoma, US",
+      "countryCode" : "US",
+      "lat" : 47.3,
+      "lng" : -122.4,
+      "deltaMs" : 239.8,
+      "count" : 1
+    }, {
+      "label" : "Salt Lake City, US",
+      "countryCode" : "US",
+      "lat" : 40.8,
+      "lng" : -111.9,
+      "deltaMs" : 241.0,
+      "count" : 1
+    }, {
+      "label" : "San Diego, US",
+      "countryCode" : "US",
+      "lat" : 32.7,
+      "lng" : -117.2,
+      "deltaMs" : 250.1,
+      "count" : 1
+    }, {
+      "label" : "Las Vegas, US",
+      "countryCode" : "US",
+      "lat" : 36.2,
+      "lng" : -115.1,
+      "deltaMs" : 250.5,
+      "count" : 1
+    }, {
+      "label" : "Hong Kong, HK",
+      "countryCode" : "HK",
+      "lat" : 22.3,
+      "lng" : 114.2,
+      "deltaMs" : 254.0,
+      "count" : 1
+    }, {
+      "label" : "Santo Domingo Oeste, DO",
+      "countryCode" : "DO",
+      "lat" : 18.5,
+      "lng" : -70.0,
+      "deltaMs" : 254.7,
+      "count" : 1
+    }, {
+      "label" : "Los Angeles, US",
+      "countryCode" : "US",
+      "lat" : 34.1,
+      "lng" : -118.2,
+      "deltaMs" : 256.4,
+      "count" : 1
+    }, {
+      "label" : "Banqiao, TW",
+      "countryCode" : "TW",
+      "lat" : 25.0,
+      "lng" : 121.5,
+      "deltaMs" : 258.2,
+      "count" : 1
+    }, {
+      "label" : "Wildwood, US",
+      "countryCode" : "US",
+      "lat" : 28.9,
+      "lng" : -82.0,
+      "deltaMs" : 261.4,
+      "count" : 1
+    }, {
+      "label" : "Reno, US",
+      "countryCode" : "US",
+      "lat" : 39.4,
+      "lng" : -119.7,
+      "deltaMs" : 269.4,
+      "count" : 2
+    }, {
+      "label" : "Tokyo, JP",
+      "countryCode" : "JP",
+      "lat" : 35.7,
+      "lng" : 139.7,
+      "deltaMs" : 273.4,
+      "count" : 3
+    }, {
+      "label" : "Missoula, US",
+      "countryCode" : "US",
+      "lat" : 46.9,
+      "lng" : -114.0,
+      "deltaMs" : 275.9,
+      "count" : 1
+    }, {
+      "label" : "Santiago de Querétaro, MX",
+      "countryCode" : "MX",
+      "lat" : 20.6,
+      "lng" : -100.4,
+      "deltaMs" : 288.3,
+      "count" : 1
+    }, {
+      "label" : "Seoul, KR",
+      "countryCode" : "KR",
+      "lat" : 37.6,
+      "lng" : 127.0,
+      "deltaMs" : 303.0,
+      "count" : 1
+    }, {
+      "label" : "Saladan, TH",
+      "countryCode" : "TH",
+      "lat" : 7.6,
+      "lng" : 99.0,
+      "deltaMs" : 304.3,
+      "count" : 1
+    }, {
+      "label" : "Cape Town, ZA",
+      "countryCode" : "ZA",
+      "lat" : -33.9,
+      "lng" : 18.4,
+      "deltaMs" : 309.6,
+      "count" : 1
+    }, {
+      "label" : "Calgary, CA",
+      "countryCode" : "CA",
+      "lat" : 51.1,
+      "lng" : -114.1,
+      "deltaMs" : 313.2,
+      "count" : 1
+    }, {
+      "label" : "Saskatoon, CA",
+      "countryCode" : "CA",
+      "lat" : 52.1,
+      "lng" : -106.7,
+      "deltaMs" : 318.0,
+      "count" : 1
+    }, {
+      "label" : "Sydney, AU",
+      "countryCode" : "AU",
+      "lat" : -33.9,
+      "lng" : 151.2,
+      "deltaMs" : 327.4,
+      "count" : 3
+    }, {
+      "label" : "Melbourne, AU",
+      "countryCode" : "AU",
+      "lat" : -37.8,
+      "lng" : 145.0,
+      "deltaMs" : 346.7,
+      "count" : 1
+    }, {
+      "label" : "Brisbane, AU",
+      "countryCode" : "AU",
+      "lat" : -27.5,
+      "lng" : 153.0,
+      "deltaMs" : 353.7,
+      "count" : 1
+    }, {
+      "label" : "São Paulo, BR",
+      "countryCode" : "BR",
+      "lat" : -23.5,
+      "lng" : -46.6,
+      "deltaMs" : 357.3,
+      "count" : 1
+    }, {
+      "label" : "Johannesburg, ZA",
+      "countryCode" : "ZA",
+      "lat" : -26.2,
+      "lng" : 28.0,
+      "deltaMs" : 365.3,
+      "count" : 1
+    }, {
+      "label" : "Seosan, KR",
+      "countryCode" : "KR",
+      "lat" : 36.8,
+      "lng" : 126.5,
+      "deltaMs" : 381.7,
+      "count" : 1
+    }, {
+      "label" : "Keokuk, US",
+      "countryCode" : "US",
+      "lat" : 40.4,
+      "lng" : -91.4,
+      "deltaMs" : 381.9,
+      "count" : 1
+    }, {
+      "label" : "Auckland, NZ",
+      "countryCode" : "NZ",
+      "lat" : -36.8,
+      "lng" : 174.8,
+      "deltaMs" : 384.5,
+      "count" : 1
+    }, {
+      "label" : "Winnipeg, CA",
+      "countryCode" : "CA",
+      "lat" : 49.9,
+      "lng" : -97.1,
+      "deltaMs" : 393.9,
+      "count" : 1
+    }, {
+      "label" : "Chajarí, AR",
+      "countryCode" : "AR",
+      "lat" : -30.8,
+      "lng" : -58.0,
+      "deltaMs" : 469.2,
+      "count" : 1
+    }, {
+      "label" : "Roosevelt, US",
+      "countryCode" : "US",
+      "lat" : 40.3,
+      "lng" : -110.0,
+      "deltaMs" : 18390.4,
+      "count" : 1
+    } ]
+  }, {
+    "blockHash" : "2d9f610bb5506df3ef6a09c467e596c7278c53d7e7b863d509b0d9ec60d1fc7c",
+    "observedAt" : "2026-12-23T22:02:07.825388Z",
+    "sensorId" : "sensor-nyc",
+    "totalAnnouncers" : 174,
+    "p50Ms" : 77.1,
+    "p90Ms" : 266.7,
+    "p99Ms" : 486.3,
+    "within100msPct" : 0.0,
+    "originRegion" : "Europe",
+    "originLat" : 51.5,
+    "originLng" : -0.1,
+    "hops" : [ {
+      "label" : "Spring, US",
+      "countryCode" : "US",
+      "lat" : 30.1,
+      "lng" : -95.4,
+      "deltaMs" : 3.2,
+      "count" : 1
+    }, {
+      "label" : "Roubaix, FR",
+      "countryCode" : "FR",
+      "lat" : 50.7,
+      "lng" : 3.2,
+      "deltaMs" : 5.7,
+      "count" : 3
+    }, {
+      "label" : "Houston, US",
+      "countryCode" : "US",
+      "lat" : 29.8,
+      "lng" : -95.4,
+      "deltaMs" : 11.4,
+      "count" : 1
+    }, {
+      "label" : "Rochdale, GB",
+      "countryCode" : "GB",
+      "lat" : 53.6,
+      "lng" : -2.2,
+      "deltaMs" : 11.7,
+      "count" : 1
+    }, {
+      "label" : "Tokyo, JP",
+      "countryCode" : "JP",
+      "lat" : 35.7,
+      "lng" : 139.7,
+      "deltaMs" : 12.3,
+      "count" : 3
+    }, {
+      "label" : "Washington, US",
+      "countryCode" : "US",
+      "lat" : 38.9,
+      "lng" : -77.0,
+      "deltaMs" : 17.3,
+      "count" : 1
+    }, {
+      "label" : "Calgary, CA",
+      "countryCode" : "CA",
+      "lat" : 51.1,
+      "lng" : -114.1,
+      "deltaMs" : 18.1,
+      "count" : 1
+    }, {
+      "label" : "Boston, US",
+      "countryCode" : "US",
+      "lat" : 42.4,
+      "lng" : -71.1,
+      "deltaMs" : 20.2,
+      "count" : 2
+    }, {
+      "label" : "London, GB",
+      "countryCode" : "GB",
+      "lat" : 51.5,
+      "lng" : -0.1,
+      "deltaMs" : 23.2,
+      "count" : 3
+    }, {
+      "label" : "Lille, FR",
+      "countryCode" : "FR",
+      "lat" : 50.6,
+      "lng" : 3.1,
+      "deltaMs" : 24.1,
+      "count" : 1
+    }, {
+      "label" : "Losone, CH",
+      "countryCode" : "CH",
+      "lat" : 46.2,
+      "lng" : 8.8,
+      "deltaMs" : 26.5,
+      "count" : 1
+    }, {
+      "label" : "Missoula, US",
+      "countryCode" : "US",
+      "lat" : 46.9,
+      "lng" : -114.0,
+      "deltaMs" : 27.2,
+      "count" : 1
+    }, {
+      "label" : "Dallas, US",
+      "countryCode" : "US",
+      "lat" : 32.8,
+      "lng" : -96.8,
+      "deltaMs" : 28.0,
+      "count" : 1
+    }, {
+      "label" : "Enschede, NL",
+      "countryCode" : "NL",
+      "lat" : 52.2,
+      "lng" : 6.9,
+      "deltaMs" : 30.0,
+      "count" : 1
+    }, {
+      "label" : "Keokuk, US",
+      "countryCode" : "US",
+      "lat" : 40.4,
+      "lng" : -91.4,
+      "deltaMs" : 32.2,
+      "count" : 1
+    }, {
+      "label" : "Frankfurt am Main, DE",
+      "countryCode" : "DE",
+      "lat" : 50.1,
+      "lng" : 8.7,
+      "deltaMs" : 32.5,
+      "count" : 8
+    }, {
+      "label" : "Longjumeau, FR",
+      "countryCode" : "FR",
+      "lat" : 48.7,
+      "lng" : 2.3,
+      "deltaMs" : 35.4,
+      "count" : 1
+    }, {
+      "label" : "Bargfeld-Stegen, DE",
+      "countryCode" : "DE",
+      "lat" : 53.8,
+      "lng" : 10.2,
+      "deltaMs" : 35.8,
+      "count" : 1
+    }, {
+      "label" : "Paris, FR",
+      "countryCode" : "FR",
+      "lat" : 48.9,
+      "lng" : 2.3,
+      "deltaMs" : 40.1,
+      "count" : 1
+    }, {
+      "label" : "Santiago de Querétaro, MX",
+      "countryCode" : "MX",
+      "lat" : 20.6,
+      "lng" : -100.4,
+      "deltaMs" : 43.9,
+      "count" : 1
+    }, {
+      "label" : "Berlin, DE",
+      "countryCode" : "DE",
+      "lat" : 52.5,
+      "lng" : 13.4,
+      "deltaMs" : 45.3,
+      "count" : 3
+    }, {
+      "label" : "Düsseldorf, DE",
+      "countryCode" : "DE",
+      "lat" : 51.2,
+      "lng" : 6.8,
+      "deltaMs" : 45.8,
+      "count" : 1
+    }, {
+      "label" : "Jesi, IT",
+      "countryCode" : "IT",
+      "lat" : 43.5,
+      "lng" : 13.2,
+      "deltaMs" : 46.7,
+      "count" : 1
+    }, {
+      "label" : "Oegstgeest, NL",
+      "countryCode" : "NL",
+      "lat" : 52.2,
+      "lng" : 4.5,
+      "deltaMs" : 47.0,
+      "count" : 1
+    }, {
+      "label" : "Falkenstein, DE",
+      "countryCode" : "DE",
+      "lat" : 50.5,
+      "lng" : 12.4,
+      "deltaMs" : 48.4,
+      "count" : 16
+    }, {
+      "label" : "Nuremberg, DE",
+      "countryCode" : "DE",
+      "lat" : 49.5,
+      "lng" : 11.1,
+      "deltaMs" : 49.9,
+      "count" : 11
+    }, {
+      "label" : "Jena, DE",
+      "countryCode" : "DE",
+      "lat" : 50.9,
+      "lng" : 11.6,
+      "deltaMs" : 53.9,
+      "count" : 1
+    }, {
+      "label" : "Selatrað, FO",
+      "countryCode" : "FO",
+      "lat" : 62.2,
+      "lng" : -6.9,
+      "deltaMs" : 54.0,
+      "count" : 1
+    }, {
+      "label" : "Pforzheim, DE",
+      "countryCode" : "DE",
+      "lat" : 48.9,
+      "lng" : 8.7,
+      "deltaMs" : 55.5,
+      "count" : 1
+    }, {
+      "label" : "Stockholm, SE",
+      "countryCode" : "SE",
+      "lat" : 59.4,
+      "lng" : 17.9,
+      "deltaMs" : 55.7,
+      "count" : 1
+    }, {
+      "label" : "Vienna, AT",
+      "countryCode" : "AT",
+      "lat" : 48.2,
+      "lng" : 16.4,
+      "deltaMs" : 60.8,
+      "count" : 4
+    }, {
+      "label" : "Warsaw, PL",
+      "countryCode" : "PL",
+      "lat" : 52.2,
+      "lng" : 21.0,
+      "deltaMs" : 63.2,
+      "count" : 5
+    }, {
+      "label" : "Logroño, ES",
+      "countryCode" : "ES",
+      "lat" : 42.5,
+      "lng" : -2.4,
+      "deltaMs" : 66.9,
+      "count" : 1
+    }, {
+      "label" : "Bologna, IT",
+      "countryCode" : "IT",
+      "lat" : 44.5,
+      "lng" : 11.3,
+      "deltaMs" : 69.2,
+      "count" : 1
+    }, {
+      "label" : "Sioux Falls, US",
+      "countryCode" : "US",
+      "lat" : 43.5,
+      "lng" : -96.7,
+      "deltaMs" : 70.9,
+      "count" : 1
+    }, {
+      "label" : "Köln, DE",
+      "countryCode" : "DE",
+      "lat" : 50.9,
+      "lng" : 7.0,
+      "deltaMs" : 71.8,
+      "count" : 1
+    }, {
+      "label" : "Hong Kong, HK",
+      "countryCode" : "HK",
+      "lat" : 22.3,
+      "lng" : 114.2,
+      "deltaMs" : 72.7,
+      "count" : 1
+    }, {
+      "label" : "Castelldefels, ES",
+      "countryCode" : "ES",
+      "lat" : 41.3,
+      "lng" : 2.0,
+      "deltaMs" : 73.2,
+      "count" : 1
+    }, {
+      "label" : "Warsaw, PL",
+      "countryCode" : "PL",
+      "lat" : 52.2,
+      "lng" : 21.1,
+      "deltaMs" : 76.7,
+      "count" : 2
+    }, {
+      "label" : "Huntsville, US",
+      "countryCode" : "US",
+      "lat" : 34.7,
+      "lng" : -86.6,
+      "deltaMs" : 79.1,
+      "count" : 1
+    }, {
+      "label" : "Mäntsälä, FI",
+      "countryCode" : "FI",
+      "lat" : 60.6,
+      "lng" : 25.3,
+      "deltaMs" : 79.6,
+      "count" : 1
+    }, {
+      "label" : "Saskatoon, CA",
+      "countryCode" : "CA",
+      "lat" : 52.1,
+      "lng" : -106.7,
+      "deltaMs" : 80.4,
+      "count" : 1
+    }, {
+      "label" : "Karlsruhe, DE",
+      "countryCode" : "DE",
+      "lat" : 49.0,
+      "lng" : 8.4,
+      "deltaMs" : 82.6,
+      "count" : 1
+    }, {
+      "label" : "Bucharest, RO",
+      "countryCode" : "RO",
+      "lat" : 44.4,
+      "lng" : 26.1,
+      "deltaMs" : 83.0,
+      "count" : 1
+    }, {
+      "label" : "Johnson, US",
+      "countryCode" : "US",
+      "lat" : 36.1,
+      "lng" : -94.2,
+      "deltaMs" : 83.5,
+      "count" : 1
+    }, {
+      "label" : "Graz, AT",
+      "countryCode" : "AT",
+      "lat" : 47.1,
+      "lng" : 15.4,
+      "deltaMs" : 85.4,
+      "count" : 1
+    }, {
+      "label" : "Singapore, SG",
+      "countryCode" : "SG",
+      "lat" : 1.3,
+      "lng" : 103.9,
+      "deltaMs" : 86.0,
+      "count" : 5
+    }, {
+      "label" : "Moscow, RU",
+      "countryCode" : "RU",
+      "lat" : 55.8,
+      "lng" : 37.6,
+      "deltaMs" : 86.8,
+      "count" : 4
+    }, {
+      "label" : "Madrid, ES",
+      "countryCode" : "ES",
+      "lat" : 40.4,
+      "lng" : -3.7,
+      "deltaMs" : 87.9,
+      "count" : 2
+    }, {
+      "label" : "Fafe, PT",
+      "countryCode" : "PT",
+      "lat" : 41.5,
+      "lng" : -8.2,
+      "deltaMs" : 89.1,
+      "count" : 1
+    }, {
+      "label" : "Istanbul, TR",
+      "countryCode" : "TR",
+      "lat" : 41.0,
+      "lng" : 28.9,
+      "deltaMs" : 92.4,
+      "count" : 1
+    }, {
+      "label" : "Palermo, IT",
+      "countryCode" : "IT",
+      "lat" : 38.1,
+      "lng" : 13.4,
+      "deltaMs" : 96.5,
+      "count" : 1
+    }, {
+      "label" : "Lisbon, PT",
+      "countryCode" : "PT",
+      "lat" : 38.7,
+      "lng" : -9.1,
+      "deltaMs" : 98.0,
+      "count" : 1
+    }, {
+      "label" : "Helsinki, FI",
+      "countryCode" : "FI",
+      "lat" : 60.2,
+      "lng" : 24.9,
+      "deltaMs" : 98.5,
+      "count" : 11
+    }, {
+      "label" : "Faro, PT",
+      "countryCode" : "PT",
+      "lat" : 37.0,
+      "lng" : -7.9,
+      "deltaMs" : 99.2,
+      "count" : 1
+    }, {
+      "label" : "Świnoujście, PL",
+      "countryCode" : "PL",
+      "lat" : 53.9,
+      "lng" : 14.2,
+      "deltaMs" : 102.8,
+      "count" : 1
+    }, {
+      "label" : "São Paulo, BR",
+      "countryCode" : "BR",
+      "lat" : -23.5,
+      "lng" : -46.6,
+      "deltaMs" : 106.1,
+      "count" : 1
+    }, {
+      "label" : "Kursk, RU",
+      "countryCode" : "RU",
+      "lat" : 51.7,
+      "lng" : 36.2,
+      "deltaMs" : 107.1,
+      "count" : 1
+    }, {
+      "label" : "Lauterbourg, FR",
+      "countryCode" : "FR",
+      "lat" : 49.0,
+      "lng" : 8.2,
+      "deltaMs" : 108.3,
+      "count" : 3
+    }, {
+      "label" : "Kraków, PL",
+      "countryCode" : "PL",
+      "lat" : 50.1,
+      "lng" : 19.9,
+      "deltaMs" : 110.1,
+      "count" : 1
+    }, {
+      "label" : "Obrenovac, RS",
+      "countryCode" : "RS",
+      "lat" : 44.7,
+      "lng" : 20.2,
+      "deltaMs" : 117.8,
+      "count" : 1
+    }, {
+      "label" : "Trnovec Bartolovečki, HR",
+      "countryCode" : "HR",
+      "lat" : 46.3,
+      "lng" : 16.4,
+      "deltaMs" : 121.9,
+      "count" : 1
+    }, {
+      "label" : "Dortmund, DE",
+      "countryCode" : "DE",
+      "lat" : 51.5,
+      "lng" : 7.5,
+      "deltaMs" : 128.3,
+      "count" : 1
+    }, {
+      "label" : "Viseu, PT",
+      "countryCode" : "PT",
+      "lat" : 40.7,
+      "lng" : -7.9,
+      "deltaMs" : 133.1,
+      "count" : 1
+    }, {
+      "label" : "Munich, DE",
+      "countryCode" : "DE",
+      "lat" : 48.1,
+      "lng" : 11.6,
+      "deltaMs" : 136.2,
+      "count" : 1
+    }, {
+      "label" : "Modi‘in Makkabbim Re‘ut, IL",
+      "countryCode" : "IL",
+      "lat" : 31.9,
+      "lng" : 35.0,
+      "deltaMs" : 146.5,
+      "count" : 1
+    }, {
+      "label" : "Wildwood, US",
+      "countryCode" : "US",
+      "lat" : 28.9,
+      "lng" : -82.0,
+      "deltaMs" : 150.8,
+      "count" : 1
+    }, {
+      "label" : "Ogden, US",
+      "countryCode" : "US",
+      "lat" : 41.2,
+      "lng" : -111.9,
+      "deltaMs" : 156.0,
+      "count" : 1
+    }, {
+      "label" : "Tirana, AL",
+      "countryCode" : "AL",
+      "lat" : 41.3,
+      "lng" : 19.8,
+      "deltaMs" : 159.1,
+      "count" : 1
+    }, {
+      "label" : "Eindhoven, NL",
+      "countryCode" : "NL",
+      "lat" : 51.4,
+      "lng" : 5.5,
+      "deltaMs" : 183.5,
+      "count" : 1
+    }, {
+      "label" : "Lyon, FR",
+      "countryCode" : "FR",
+      "lat" : 45.7,
+      "lng" : 4.8,
+      "deltaMs" : 187.0,
+      "count" : 1
+    }, {
+      "label" : "Dubai, AE",
+      "countryCode" : "AE",
+      "lat" : 25.1,
+      "lng" : 55.3,
+      "deltaMs" : 189.0,
+      "count" : 1
+    }, {
+      "label" : "Prague, CZ",
+      "countryCode" : "CZ",
+      "lat" : 50.1,
+      "lng" : 14.4,
+      "deltaMs" : 190.6,
+      "count" : 1
+    }, {
+      "label" : "Chajarí, AR",
+      "countryCode" : "AR",
+      "lat" : -30.8,
+      "lng" : -58.0,
+      "deltaMs" : 199.0,
+      "count" : 1
+    }, {
+      "label" : "Sofia, BG",
+      "countryCode" : "BG",
+      "lat" : 42.7,
+      "lng" : 23.3,
+      "deltaMs" : 206.9,
+      "count" : 2
+    }, {
+      "label" : "Sydney, AU",
+      "countryCode" : "AU",
+      "lat" : -33.9,
+      "lng" : 151.2,
+      "deltaMs" : 216.9,
+      "count" : 4
+    }, {
+      "label" : "Seoul, KR",
+      "countryCode" : "KR",
+      "lat" : 37.6,
+      "lng" : 127.0,
+      "deltaMs" : 219.8,
+      "count" : 3
+    }, {
+      "label" : "Seosan, KR",
+      "countryCode" : "KR",
+      "lat" : 36.8,
+      "lng" : 126.5,
+      "deltaMs" : 239.9,
+      "count" : 1
+    }, {
+      "label" : "Nanjing, CN",
+      "countryCode" : "CN",
+      "lat" : 32.1,
+      "lng" : 118.8,
+      "deltaMs" : 240.2,
+      "count" : 1
+    }, {
+      "label" : "Banqiao, TW",
+      "countryCode" : "TW",
+      "lat" : 25.0,
+      "lng" : 121.5,
+      "deltaMs" : 240.3,
+      "count" : 1
+    }, {
+      "label" : "Hoi Fu Court, HK",
+      "countryCode" : "HK",
+      "lat" : 22.3,
+      "lng" : 114.2,
+      "deltaMs" : 244.0,
+      "count" : 1
+    }, {
+      "label" : "Auckland, NZ",
+      "countryCode" : "NZ",
+      "lat" : -36.8,
+      "lng" : 174.8,
+      "deltaMs" : 251.2,
+      "count" : 1
+    }, {
+      "label" : "Kuala Lumpur, MY",
+      "countryCode" : "MY",
+      "lat" : 3.1,
+      "lng" : 101.7,
+      "deltaMs" : 255.3,
+      "count" : 1
+    }, {
+      "label" : "Melbourne, AU",
+      "countryCode" : "AU",
+      "lat" : -37.8,
+      "lng" : 145.0,
+      "deltaMs" : 266.7,
+      "count" : 1
+    }, {
+      "label" : "Kranj, SI",
+      "countryCode" : "SI",
+      "lat" : 46.2,
+      "lng" : 14.4,
+      "deltaMs" : 269.7,
+      "count" : 1
+    }, {
+      "label" : "Brisbane, AU",
+      "countryCode" : "AU",
+      "lat" : -27.5,
+      "lng" : 153.0,
+      "deltaMs" : 270.8,
+      "count" : 1
+    }, {
+      "label" : "Shanghai, CN",
+      "countryCode" : "CN",
+      "lat" : 31.2,
+      "lng" : 121.5,
+      "deltaMs" : 292.3,
+      "count" : 1
+    }, {
+      "label" : "Phuket, TH",
+      "countryCode" : "TH",
+      "lat" : 7.9,
+      "lng" : 98.4,
+      "deltaMs" : 292.7,
+      "count" : 1
+    }, {
+      "label" : "Wrocław, PL",
+      "countryCode" : "PL",
+      "lat" : 51.1,
+      "lng" : 17.0,
+      "deltaMs" : 342.9,
+      "count" : 1
+    }, {
+      "label" : "Saladan, TH",
+      "countryCode" : "TH",
+      "lat" : 7.6,
+      "lng" : 99.0,
+      "deltaMs" : 346.7,
+      "count" : 1
+    }, {
+      "label" : "Kathu, TH",
+      "countryCode" : "TH",
+      "lat" : 7.9,
+      "lng" : 98.3,
+      "deltaMs" : 376.4,
+      "count" : 1
+    }, {
+      "label" : "Ko Samui, TH",
+      "countryCode" : "TH",
+      "lat" : 9.5,
+      "lng" : 99.9,
+      "deltaMs" : 376.5,
+      "count" : 1
+    }, {
+      "label" : "Johannesburg, ZA",
+      "countryCode" : "ZA",
+      "lat" : -26.2,
+      "lng" : 28.0,
+      "deltaMs" : 377.1,
+      "count" : 1
+    }, {
+      "label" : "Songkhla, TH",
+      "countryCode" : "TH",
+      "lat" : 7.2,
+      "lng" : 100.6,
+      "deltaMs" : 399.3,
+      "count" : 1
+    }, {
+      "label" : "Muscat, OM",
+      "countryCode" : "OM",
+      "lat" : 23.6,
+      "lng" : 58.4,
+      "deltaMs" : 404.7,
+      "count" : 1
+    }, {
+      "label" : "Gebze, TR",
+      "countryCode" : "TR",
+      "lat" : 40.8,
+      "lng" : 29.4,
+      "deltaMs" : 486.3,
+      "count" : 1
+    }, {
+      "label" : "Singapore, SG",
+      "countryCode" : "SG",
+      "lat" : 1.3,
+      "lng" : 103.7,
+      "deltaMs" : 693.0,
+      "count" : 1
+    }, {
+      "label" : "Cape Town, ZA",
+      "countryCode" : "ZA",
+      "lat" : -33.9,
+      "lng" : 18.4,
+      "deltaMs" : 720.8,
+      "count" : 2
+    } ]
+  }, {
+    "blockHash" : "58adeb6e0cf531183e5d323a66e06b8e8085b50d270756307c13f39bcad0c330",
+    "observedAt" : "2026-12-23T22:02:05.064484Z",
+    "sensorId" : "sensor-sin",
+    "totalAnnouncers" : 25,
+    "p50Ms" : 64.6,
+    "p90Ms" : 222.8,
+    "p99Ms" : 1367.5,
+    "within100msPct" : 0.0,
+    "originRegion" : "North America",
+    "originLat" : 49.9,
+    "originLng" : -97.1,
+    "hops" : [ {
+      "label" : "Winnipeg, CA",
+      "countryCode" : "CA",
+      "lat" : 49.9,
+      "lng" : -97.1,
+      "deltaMs" : 0.0,
+      "count" : 1
+    }, {
+      "label" : "Saskatoon, CA",
+      "countryCode" : "CA",
+      "lat" : 52.1,
+      "lng" : -106.7,
+      "deltaMs" : 12.6,
+      "count" : 1
+    }, {
+      "label" : "Calgary, CA",
+      "countryCode" : "CA",
+      "lat" : 51.1,
+      "lng" : -114.1,
+      "deltaMs" : 14.7,
+      "count" : 1
+    }, {
+      "label" : "Banqiao, TW",
+      "countryCode" : "TW",
+      "lat" : 25.0,
+      "lng" : 121.5,
+      "deltaMs" : 16.4,
+      "count" : 1
+    }, {
+      "label" : "Santiago de Querétaro, MX",
+      "countryCode" : "MX",
+      "lat" : 20.6,
+      "lng" : -100.4,
+      "deltaMs" : 22.9,
+      "count" : 1
+    }, {
+      "label" : "Cape Town, ZA",
+      "countryCode" : "ZA",
+      "lat" : -33.9,
+      "lng" : 18.4,
+      "deltaMs" : 27.3,
+      "count" : 1
+    }, {
+      "label" : "Tokyo, JP",
+      "countryCode" : "JP",
+      "lat" : 35.7,
+      "lng" : 139.7,
+      "deltaMs" : 31.4,
+      "count" : 2
+    }, {
+      "label" : "Washington, US",
+      "countryCode" : "US",
+      "lat" : 38.9,
+      "lng" : -77.0,
+      "deltaMs" : 45.4,
+      "count" : 1
+    }, {
+      "label" : "Seoul, KR",
+      "countryCode" : "KR",
+      "lat" : 37.6,
+      "lng" : 127.0,
+      "deltaMs" : 53.3,
+      "count" : 1
+    }, {
+      "label" : "Reno, US",
+      "countryCode" : "US",
+      "lat" : 39.4,
+      "lng" : -119.7,
+      "deltaMs" : 55.3,
+      "count" : 2
+    }, {
+      "label" : "Los Angeles, US",
+      "countryCode" : "US",
+      "lat" : 34.1,
+      "lng" : -118.2,
+      "deltaMs" : 80.2,
+      "count" : 1
+    }, {
+      "label" : "Brisbane, AU",
+      "countryCode" : "AU",
+      "lat" : -27.5,
+      "lng" : 153.0,
+      "deltaMs" : 83.0,
+      "count" : 1
+    }, {
+      "label" : "Sydney, AU",
+      "countryCode" : "AU",
+      "lat" : -33.9,
+      "lng" : 151.2,
+      "deltaMs" : 88.7,
+      "count" : 3
+    }, {
+      "label" : "Johannesburg, ZA",
+      "countryCode" : "ZA",
+      "lat" : -26.2,
+      "lng" : 28.0,
+      "deltaMs" : 91.5,
+      "count" : 1
+    }, {
+      "label" : "São Paulo, BR",
+      "countryCode" : "BR",
+      "lat" : -23.5,
+      "lng" : -46.6,
+      "deltaMs" : 107.5,
+      "count" : 1
+    }, {
+      "label" : "Auckland, NZ",
+      "countryCode" : "NZ",
+      "lat" : -36.8,
+      "lng" : 174.8,
+      "deltaMs" : 111.4,
+      "count" : 1
+    }, {
+      "label" : "Seosan, KR",
+      "countryCode" : "KR",
+      "lat" : 36.8,
+      "lng" : 126.5,
+      "deltaMs" : 133.0,
+      "count" : 1
+    }, {
+      "label" : "Chajarí, AR",
+      "countryCode" : "AR",
+      "lat" : -30.8,
+      "lng" : -58.0,
+      "deltaMs" : 222.8,
+      "count" : 1
+    }, {
+      "label" : "Melbourne, AU",
+      "countryCode" : "AU",
+      "lat" : -37.8,
+      "lng" : 145.0,
+      "deltaMs" : 233.0,
+      "count" : 1
+    }, {
+      "label" : "Lauterbourg, FR",
+      "countryCode" : "FR",
+      "lat" : 49.0,
+      "lng" : 8.2,
+      "deltaMs" : 1367.5,
+      "count" : 1
+    }, {
+      "label" : "Roosevelt, US",
+      "countryCode" : "US",
+      "lat" : 40.3,
+      "lng" : -110.0,
+      "deltaMs" : 28229.3,
+      "count" : 1
+    } ]
+  }, {
+    "blockHash" : "d0cc7a1f43163469fd271e083c494d59e83608ad2bb5de3cce13eb28a27523cd",
+    "observedAt" : "2026-12-23T22:01:57.825360Z",
+    "sensorId" : "sensor-nyc",
+    "totalAnnouncers" : 55,
+    "p50Ms" : 123.0,
+    "p90Ms" : 228.0,
+    "p99Ms" : 272.4,
+    "within100msPct" : 0.0,
+    "originRegion" : "North America",
+    "originLat" : 40.8,
+    "originLng" : -111.9,
+    "hops" : [ {
+      "label" : "Salt Lake City, US",
+      "countryCode" : "US",
+      "lat" : 40.8,
+      "lng" : -111.9,
+      "deltaMs" : 0.0,
+      "count" : 1
+    }, {
+      "label" : "Wildwood, US",
+      "countryCode" : "US",
+      "lat" : 28.9,
+      "lng" : -82.0,
+      "deltaMs" : 6.6,
+      "count" : 1
+    }, {
+      "label" : "Dubai, AE",
+      "countryCode" : "AE",
+      "lat" : 25.1,
+      "lng" : 55.3,
+      "deltaMs" : 12.8,
+      "count" : 1
+    }, {
+      "label" : "Irvine, US",
+      "countryCode" : "US",
+      "lat" : 33.7,
+      "lng" : -117.8,
+      "deltaMs" : 15.5,
+      "count" : 1
+    }, {
+      "label" : "Washington, US",
+      "countryCode" : "US",
+      "lat" : 38.9,
+      "lng" : -77.0,
+      "deltaMs" : 18.5,
+      "count" : 1
+    }, {
+      "label" : "Las Vegas, US",
+      "countryCode" : "US",
+      "lat" : 36.2,
+      "lng" : -115.1,
+      "deltaMs" : 23.6,
+      "count" : 1
+    }, {
+      "label" : "León de los Aldama, MX",
+      "countryCode" : "MX",
+      "lat" : 21.1,
+      "lng" : -101.7,
+      "deltaMs" : 25.5,
+      "count" : 1
+    }, {
+      "label" : "Libby, US",
+      "countryCode" : "US",
+      "lat" : 48.4,
+      "lng" : -115.6,
+      "deltaMs" : 28.0,
+      "count" : 1
+    }, {
+      "label" : "Lauterbourg, FR",
+      "countryCode" : "FR",
+      "lat" : 49.0,
+      "lng" : 8.2,
+      "deltaMs" : 37.5,
+      "count" : 1
+    }, {
+      "label" : "Reno, US",
+      "countryCode" : "US",
+      "lat" : 39.4,
+      "lng" : -119.7,
+      "deltaMs" : 39.6,
+      "count" : 1
+    }, {
+      "label" : "Santa Ana, US",
+      "countryCode" : "US",
+      "lat" : 33.7,
+      "lng" : -117.9,
+      "deltaMs" : 40.4,
+      "count" : 1
+    }, {
+      "label" : "Winnipeg, CA",
+      "countryCode" : "CA",
+      "lat" : 49.9,
+      "lng" : -97.1,
+      "deltaMs" : 50.5,
+      "count" : 1
+    }, {
+      "label" : "Tacoma, US",
+      "countryCode" : "US",
+      "lat" : 47.3,
+      "lng" : -122.4,
+      "deltaMs" : 52.8,
+      "count" : 1
+    }, {
+      "label" : "Santiago de Querétaro, MX",
+      "countryCode" : "MX",
+      "lat" : 20.6,
+      "lng" : -100.4,
+      "deltaMs" : 57.9,
+      "count" : 1
+    }, {
+      "label" : "San Diego, US",
+      "countryCode" : "US",
+      "lat" : 32.7,
+      "lng" : -117.2,
+      "deltaMs" : 62.4,
+      "count" : 1
+    }, {
+      "label" : "Saskatoon, CA",
+      "countryCode" : "CA",
+      "lat" : 52.1,
+      "lng" : -106.7,
+      "deltaMs" : 67.2,
+      "count" : 1
+    }, {
+      "label" : "Missoula, US",
+      "countryCode" : "US",
+      "lat" : 46.9,
+      "lng" : -114.0,
+      "deltaMs" : 74.5,
+      "count" : 1
+    }, {
+      "label" : "Muscat, OM",
+      "countryCode" : "OM",
+      "lat" : 23.6,
+      "lng" : 58.4,
+      "deltaMs" : 75.4,
+      "count" : 1
+    }, {
+      "label" : "Calgary, CA",
+      "countryCode" : "CA",
+      "lat" : 51.1,
+      "lng" : -114.1,
+      "deltaMs" : 77.6,
+      "count" : 1
+    }, {
+      "label" : "Hoi Fu Court, HK",
+      "countryCode" : "HK",
+      "lat" : 22.3,
+      "lng" : 114.2,
+      "deltaMs" : 92.1,
+      "count" : 1
+    }, {
+      "label" : "Singapore, SG",
+      "countryCode" : "SG",
+      "lat" : 1.3,
+      "lng" : 103.9,
+      "deltaMs" : 98.3,
+      "count" : 4
+    }, {
+      "label" : "Shanghai, CN",
+      "countryCode" : "CN",
+      "lat" : 31.2,
+      "lng" : 121.5,
+      "deltaMs" : 111.4,
+      "count" : 1
+    }, {
+      "label" : "São Paulo, BR",
+      "countryCode" : "BR",
+      "lat" : -23.5,
+      "lng" : -46.6,
+      "deltaMs" : 112.6,
+      "count" : 1
+    }, {
+      "label" : "Kuala Lumpur, MY",
+      "countryCode" : "MY",
+      "lat" : 3.1,
+      "lng" : 101.7,
+      "deltaMs" : 113.8,
+      "count" : 1
+    }, {
+      "label" : "Los Angeles, US",
+      "countryCode" : "US",
+      "lat" : 34.1,
+      "lng" : -118.2,
+      "deltaMs" : 128.3,
+      "count" : 1
+    }, {
+      "label" : "Hong Kong, HK",
+      "countryCode" : "HK",
+      "lat" : 22.3,
+      "lng" : 114.2,
+      "deltaMs" : 133.9,
+      "count" : 1
+    }, {
+      "label" : "Cape Town, ZA",
+      "countryCode" : "ZA",
+      "lat" : -33.9,
+      "lng" : 18.4,
+      "deltaMs" : 141.2,
+      "count" : 2
+    }, {
+      "label" : "Phuket, TH",
+      "countryCode" : "TH",
+      "lat" : 7.9,
+      "lng" : 98.4,
+      "deltaMs" : 144.0,
+      "count" : 1
+    }, {
+      "label" : "Ko Samui, TH",
+      "countryCode" : "TH",
+      "lat" : 9.5,
+      "lng" : 99.9,
+      "deltaMs" : 148.8,
+      "count" : 1
+    }, {
+      "label" : "Kathu, TH",
+      "countryCode" : "TH",
+      "lat" : 7.9,
+      "lng" : 98.3,
+      "deltaMs" : 150.1,
+      "count" : 1
+    }, {
+      "label" : "Songkhla, TH",
+      "countryCode" : "TH",
+      "lat" : 7.2,
+      "lng" : 100.6,
+      "deltaMs" : 155.7,
+      "count" : 1
+    }, {
+      "label" : "Tokyo, JP",
+      "countryCode" : "JP",
+      "lat" : 35.7,
+      "lng" : 139.7,
+      "deltaMs" : 160.7,
+      "count" : 3
+    }, {
+      "label" : "Banqiao, TW",
+      "countryCode" : "TW",
+      "lat" : 25.0,
+      "lng" : 121.5,
+      "deltaMs" : 171.3,
+      "count" : 1
+    }, {
+      "label" : "Seosan, KR",
+      "countryCode" : "KR",
+      "lat" : 36.8,
+      "lng" : 126.5,
+      "deltaMs" : 173.0,
+      "count" : 1
+    }, {
+      "label" : "Johannesburg, ZA",
+      "countryCode" : "ZA",
+      "lat" : -26.2,
+      "lng" : 28.0,
+      "deltaMs" : 176.3,
+      "count" : 1
+    }, {
+      "label" : "Singapore, SG",
+      "countryCode" : "SG",
+      "lat" : 1.3,
+      "lng" : 103.7,
+      "deltaMs" : 186.8,
+      "count" : 1
+    }, {
+      "label" : "Seoul, KR",
+      "countryCode" : "KR",
+      "lat" : 37.6,
+      "lng" : 127.0,
+      "deltaMs" : 194.0,
+      "count" : 3
+    }, {
+      "label" : "Chajarí, AR",
+      "countryCode" : "AR",
+      "lat" : -30.8,
+      "lng" : -58.0,
+      "deltaMs" : 203.1,
+      "count" : 1
+    }, {
+      "label" : "Nanjing, CN",
+      "countryCode" : "CN",
+      "lat" : 32.1,
+      "lng" : 118.8,
+      "deltaMs" : 228.0,
+      "count" : 1
+    }, {
+      "label" : "Sydney, AU",
+      "countryCode" : "AU",
+      "lat" : -33.9,
+      "lng" : 151.2,
+      "deltaMs" : 229.1,
+      "count" : 4
+    }, {
+      "label" : "Brisbane, AU",
+      "countryCode" : "AU",
+      "lat" : -27.5,
+      "lng" : 153.0,
+      "deltaMs" : 231.8,
+      "count" : 1
+    }, {
+      "label" : "Melbourne, AU",
+      "countryCode" : "AU",
+      "lat" : -37.8,
+      "lng" : 145.0,
+      "deltaMs" : 270.9,
+      "count" : 1
+    }, {
+      "label" : "Saladan, TH",
+      "countryCode" : "TH",
+      "lat" : 7.6,
+      "lng" : 99.0,
+      "deltaMs" : 272.4,
+      "count" : 1
+    }, {
+      "label" : "Auckland, NZ",
+      "countryCode" : "NZ",
+      "lat" : -36.8,
+      "lng" : 174.8,
+      "deltaMs" : 287.5,
+      "count" : 1
+    } ]
+  } ]
+}

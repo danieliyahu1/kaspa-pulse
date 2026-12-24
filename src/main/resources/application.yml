@@ -44,3 +44,7 @@ kaspa:
     source-url: https://kasnodes.com/network/geography
     refresh-enabled: true
     refresh-cron: "0 17 3 * * *"
+  relay:
+    source-url: https://kasnodes.com/network/relay
+    refresh-enabled: true
+    refresh-cron: "0 23 * * * *"

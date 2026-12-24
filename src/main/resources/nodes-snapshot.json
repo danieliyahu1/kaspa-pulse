@@ -1,7 +1,7 @@
 {
   "source" : "kasnodes.com",
   "sourceUrl" : "https://kasnodes.com/network/geography",
-  "updatedAt" : "2026-12-23T18:00:54.005748800Z",
+  "updatedAt" : "2026-12-23T22:43:06.178504200Z",
   "places" : 157,
   "countries" : 43,
   "count" : 258,
@@ -1553,5 +1553,849 @@
     "cc" : "ZA",
     "lat" : -26.2,
     "lng" : 28.0
+  } ],
+  "countryStats" : [ {
+    "cc" : "US",
+    "country" : "United States",
+    "nodes" : 62,
+    "change24h" : 0
+  }, {
+    "cc" : "DE",
+    "country" : "Germany",
+    "nodes" : 51,
+    "change24h" : 0
+  }, {
+    "cc" : "FR",
+    "country" : "France",
+    "nodes" : 15,
+    "change24h" : 0
+  }, {
+    "cc" : "RU",
+    "country" : "Russian Federation",
+    "nodes" : 12,
+    "change24h" : 0
+  }, {
+    "cc" : "FI",
+    "country" : "Finland",
+    "nodes" : 11,
+    "change24h" : 0
+  }, {
+    "cc" : "CA",
+    "country" : "Canada",
+    "nodes" : 10,
+    "change24h" : 0
+  }, {
+    "cc" : "PL",
+    "country" : "Poland",
+    "nodes" : 10,
+    "change24h" : 0
+  }, {
+    "cc" : "SG",
+    "country" : "Singapore",
+    "nodes" : 7,
+    "change24h" : 0
+  }, {
+    "cc" : "AU",
+    "country" : "Australia",
+    "nodes" : 6,
+    "change24h" : 0
+  }, {
+    "cc" : "AT",
+    "country" : "Austria",
+    "nodes" : 5,
+    "change24h" : 0
+  }, {
+    "cc" : "GB",
+    "country" : "United Kingdom",
+    "nodes" : 5,
+    "change24h" : 0
+  }, {
+    "cc" : "TH",
+    "country" : "Thailand",
+    "nodes" : 5,
+    "change24h" : 0
+  }, {
+    "cc" : "BR",
+    "country" : "Brazil",
+    "nodes" : 4,
+    "change24h" : 0
+  }, {
+    "cc" : "ES",
+    "country" : "Spain",
+    "nodes" : 4,
+    "change24h" : 0
+  }, {
+    "cc" : "IT",
+    "country" : "Italy",
+    "nodes" : 4,
+    "change24h" : 0
+  }, {
+    "cc" : "KR",
+    "country" : "Korea, Republic of",
+    "nodes" : 4,
+    "change24h" : 0
+  }, {
+    "cc" : "PT",
+    "country" : "Portugal",
+    "nodes" : 4,
+    "change24h" : 0
+  }, {
+    "cc" : "JP",
+    "country" : "Japan",
+    "nodes" : 3,
+    "change24h" : 0
+  }, {
+    "cc" : "NL",
+    "country" : "Netherlands",
+    "nodes" : 3,
+    "change24h" : 0
+  }, {
+    "cc" : "TR",
+    "country" : "Türkiye",
+    "nodes" : 3,
+    "change24h" : 0
+  }, {
+    "cc" : "ZA",
+    "country" : "South Africa",
+    "nodes" : 3,
+    "change24h" : 0
+  }, {
+    "cc" : "BG",
+    "country" : "Bulgaria",
+    "nodes" : 2,
+    "change24h" : 0
+  }, {
+    "cc" : "CN",
+    "country" : "China",
+    "nodes" : 2,
+    "change24h" : 0
+  }, {
+    "cc" : "HK",
+    "country" : "Hong Kong",
+    "nodes" : 2,
+    "change24h" : 0
+  }, {
+    "cc" : "MX",
+    "country" : "Mexico",
+    "nodes" : 2,
+    "change24h" : 0
+  }, {
+    "cc" : "TW",
+    "country" : "Taiwan, Province of China",
+    "nodes" : 2,
+    "change24h" : 0
+  }, {
+    "cc" : "AE",
+    "country" : "United Arab Emirates",
+    "nodes" : 1,
+    "change24h" : 0
+  }, {
+    "cc" : "AL",
+    "country" : "Albania",
+    "nodes" : 1,
+    "change24h" : 0
+  }, {
+    "cc" : "AR",
+    "country" : "Argentina",
+    "nodes" : 1,
+    "change24h" : 0
+  }, {
+    "cc" : "CH",
+    "country" : "Switzerland",
+    "nodes" : 1,
+    "change24h" : 0
+  }, {
+    "cc" : "CZ",
+    "country" : "Czechia",
+    "nodes" : 1,
+    "change24h" : 0
+  }, {
+    "cc" : "FO",
+    "country" : "Faroe Islands",
+    "nodes" : 1,
+    "change24h" : 0
+  }, {
+    "cc" : "GP",
+    "country" : "Guadeloupe",
+    "nodes" : 1,
+    "change24h" : 0
+  }, {
+    "cc" : "HR",
+    "country" : "Croatia",
+    "nodes" : 1,
+    "change24h" : 0
+  }, {
+    "cc" : "IL",
+    "country" : "Israel",
+    "nodes" : 1,
+    "change24h" : 0
+  }, {
+    "cc" : "MY",
+    "country" : "Malaysia",
+    "nodes" : 1,
+    "change24h" : 0
+  }, {
+    "cc" : "NZ",
+    "country" : "New Zealand",
+    "nodes" : 1,
+    "change24h" : 0
+  }, {
+    "cc" : "OM",
+    "country" : "Oman",
+    "nodes" : 1,
+    "change24h" : 0
+  }, {
+    "cc" : "PH",
+    "country" : "Philippines",
+    "nodes" : 1,
+    "change24h" : 0
+  }, {
+    "cc" : "RO",
+    "country" : "Romania",
+    "nodes" : 1,
+    "change24h" : 0
+  }, {
+    "cc" : "RS",
+    "country" : "Serbia",
+    "nodes" : 1,
+    "change24h" : 0
+  }, {
+    "cc" : "SE",
+    "country" : "Sweden",
+    "nodes" : 1,
+    "change24h" : 0
+  }, {
+    "cc" : "SI",
+    "country" : "Slovenia",
+    "nodes" : 1,
+    "change24h" : 0
+  } ],
+  "regionStats" : [ {
+    "name" : "Europe",
+    "nodes" : 134,
+    "countries" : 20,
+    "change24h" : 0,
+    "top" : [ "DE", "FR", "RU" ]
+  }, {
+    "name" : "North America",
+    "nodes" : 74,
+    "countries" : 3,
+    "change24h" : 0,
+    "top" : [ "US", "CA", "MX" ]
+  }, {
+    "name" : "Asia",
+    "nodes" : 30,
+    "countries" : 12,
+    "change24h" : 0,
+    "top" : [ "SG", "TH", "KR" ]
+  }, {
+    "name" : "Oceania",
+    "nodes" : 7,
+    "countries" : 2,
+    "change24h" : 0,
+    "top" : [ "AU", "NZ" ]
+  }, {
+    "name" : "Other",
+    "nodes" : 5,
+    "countries" : 3,
+    "change24h" : 0,
+    "top" : [ "TR", "FO", "GP" ]
+  }, {
+    "name" : "South America",
+    "nodes" : 5,
+    "countries" : 2,
+    "change24h" : 0,
+    "top" : [ "BR", "AR" ]
+  }, {
+    "name" : "Africa",
+    "nodes" : 3,
+    "countries" : 1,
+    "change24h" : 0,
+    "top" : [ "ZA" ]
+  } ],
+  "providers" : [ {
+    "name" : "Hetzner Online GmbH",
+    "asn" : "AS24940",
+    "nodes" : 31
+  }, {
+    "name" : "OVH SAS",
+    "asn" : "AS16276",
+    "nodes" : 18
+  }, {
+    "name" : "netcup GmbH",
+    "asn" : "AS197540",
+    "nodes" : 12
+  }, {
+    "name" : "IONOS SE",
+    "asn" : "AS8560",
+    "nodes" : 9
+  }, {
+    "name" : "AT&T Enterprises, LLC",
+    "asn" : "AS7018",
+    "nodes" : 8
+  }, {
+    "name" : "MEVSPACE sp. z o.o.",
+    "asn" : "AS201814",
+    "nodes" : 7
+  }, {
+    "name" : "Hostinger International Limited",
+    "asn" : "AS47583",
+    "nodes" : 6
+  }, {
+    "name" : "Contabo GmbH",
+    "asn" : "AS51167",
+    "nodes" : 6
+  }, {
+    "name" : "TOT Public Company Limited",
+    "asn" : "AS23969",
+    "nodes" : 5
+  }, {
+    "name" : "netcup GmbH",
+    "asn" : "AS214996",
+    "nodes" : 4
+  }, {
+    "name" : "The Constant Company, LLC",
+    "asn" : "AS20473",
+    "nodes" : 4
+  }, {
+    "name" : "Shaw Communications",
+    "asn" : "AS6327",
+    "nodes" : 3
+  }, {
+    "name" : "Cox Communications Inc.",
+    "asn" : "AS22773",
+    "nodes" : 3
+  }, {
+    "name" : "Charter Communications LLC",
+    "asn" : "AS20115",
+    "nodes" : 3
+  }, {
+    "name" : "HOSTKEY B.V.",
+    "asn" : "AS57043",
+    "nodes" : 3
+  }, {
+    "name" : "Amazon.com, Inc.",
+    "asn" : "AS16509",
+    "nodes" : 3
+  }, {
+    "name" : "Vodafone GmbH",
+    "asn" : "AS3209",
+    "nodes" : 2
+  }, {
+    "name" : "Free SAS",
+    "asn" : "AS12322",
+    "nodes" : 2
+  }, {
+    "name" : "Vodafone Libertel B.V.",
+    "asn" : "AS33915",
+    "nodes" : 2
+  }, {
+    "name" : "Netia SA",
+    "asn" : "AS12741",
+    "nodes" : 2
+  }, {
+    "name" : "Deutsche Telekom AG",
+    "asn" : "AS3320",
+    "nodes" : 2
+  }, {
+    "name" : "AFRIHOST SP (PTY) LTD",
+    "asn" : "AS37611",
+    "nodes" : 2
+  }, {
+    "name" : "Comcast Cable Communications, LLC",
+    "asn" : "AS7922",
+    "nodes" : 2
+  }, {
+    "name" : "Latitude.sh",
+    "asn" : "AS396356",
+    "nodes" : 2
+  }, {
+    "name" : "LG DACOM Corporation",
+    "asn" : "AS3786",
+    "nodes" : 2
+  }, {
+    "name" : "Neterra Ltd.",
+    "asn" : "AS34224",
+    "nodes" : 2
+  }, {
+    "name" : "Aussie Fibre Pty Ltd",
+    "asn" : "AS4764",
+    "nodes" : 2
+  }, {
+    "name" : "Telecom Italia S.p.A.",
+    "asn" : "AS3269",
+    "nodes" : 2
+  }, {
+    "name" : "Videotron Ltee",
+    "asn" : "AS5769",
+    "nodes" : 2
+  }, {
+    "name" : "Orange S.A.",
+    "asn" : "AS3215",
+    "nodes" : 2
+  }, {
+    "name" : "Charter Communications, Inc",
+    "asn" : "AS33363",
+    "nodes" : 2
+  }, {
+    "name" : "HostPapa",
+    "asn" : "AS36352",
+    "nodes" : 2
+  }, {
+    "name" : "Opticom Group AO",
+    "asn" : "AS49106",
+    "nodes" : 1
+  }, {
+    "name" : "JSC \"Ufanet\"",
+    "asn" : "AS60095",
+    "nodes" : 1
+  }, {
+    "name" : "Leaseweb USA, Inc.",
+    "asn" : "AS394380",
+    "nodes" : 1
+  }, {
+    "name" : "JSC IOT",
+    "asn" : "AS29182",
+    "nodes" : 1
+  }, {
+    "name" : "T-2, d.o.o.",
+    "asn" : "AS34779",
+    "nodes" : 1
+  }, {
+    "name" : "SETI WEBA LTD",
+    "asn" : "AS196750",
+    "nodes" : 1
+  }, {
+    "name" : "Latitude.sh LTDA",
+    "asn" : "AS262287",
+    "nodes" : 1
+  }, {
+    "name" : "Alestra, S. de R.L. de C.V.",
+    "asn" : "AS11172",
+    "nodes" : 1
+  }, {
+    "name" : "Scaleway SAS",
+    "asn" : "AS12876",
+    "nodes" : 1
+  }, {
+    "name" : "HOSTKEY B.V.",
+    "asn" : "AS50867",
+    "nodes" : 1
+  }, {
+    "name" : "JSC Selectel",
+    "asn" : "AS61976",
+    "nodes" : 1
+  }, {
+    "name" : "Virgin Media Limited",
+    "asn" : "AS5089",
+    "nodes" : 1
+  }, {
+    "name" : "Lightwire LTD",
+    "asn" : "AS45267",
+    "nodes" : 1
+  }, {
+    "name" : "A1 Telekom Austria AG",
+    "asn" : "AS8447",
+    "nodes" : 1
+  }, {
+    "name" : "Hetzner Online GmbH",
+    "asn" : "AS213230",
+    "nodes" : 1
+  }, {
+    "name" : "UAB Cherry Servers",
+    "asn" : "AS204770",
+    "nodes" : 1
+  }, {
+    "name" : "Domain names registrar REG.RU, Ltd",
+    "asn" : "AS49352",
+    "nodes" : 1
+  }, {
+    "name" : "Hetzner Online GmbH",
+    "asn" : "AS215859",
+    "nodes" : 1
+  }, {
+    "name" : "Breezeline",
+    "asn" : "AS11776",
+    "nodes" : 1
+  }, {
+    "name" : "LEASEWEB AUSTRALIA PTY LIMITED",
+    "asn" : "AS136988",
+    "nodes" : 1
+  }, {
+    "name" : "Connext LLC",
+    "asn" : "AS399282",
+    "nodes" : 1
+  }, {
+    "name" : "Abissnet sh.a.",
+    "asn" : "AS35047",
+    "nodes" : 1
+  }, {
+    "name" : "Leaptel",
+    "asn" : "AS134090",
+    "nodes" : 1
+  }, {
+    "name" : "Ehinet Srl",
+    "asn" : "AS43989",
+    "nodes" : 1
+  }, {
+    "name" : "Amazon.com, Inc.",
+    "asn" : "AS14618",
+    "nodes" : 1
+  }, {
+    "name" : "kbro CO. Ltd.",
+    "asn" : "AS38841",
+    "nodes" : 1
+  }, {
+    "name" : "LEASEWEB HONG KONG LIMITED",
+    "asn" : "AS133752",
+    "nodes" : 1
+  }, {
+    "name" : "Google Fiber Inc.",
+    "asn" : "AS16591",
+    "nodes" : 1
+  }, {
+    "name" : "Data Communication Business Group",
+    "asn" : "AS3462",
+    "nodes" : 1
+  }, {
+    "name" : "Carrytel",
+    "asn" : "AS395965",
+    "nodes" : 1
+  }, {
+    "name" : "Pulse",
+    "asn" : "AS394838",
+    "nodes" : 1
+  }, {
+    "name" : "STRATA NETWORKS",
+    "asn" : "AS30432",
+    "nodes" : 1
+  }, {
+    "name" : "Alibaba (US) Technology Co., Ltd.",
+    "asn" : "AS45102",
+    "nodes" : 1
+  }, {
+    "name" : "Charter Communications Inc",
+    "asn" : "AS20001",
+    "nodes" : 1
+  }, {
+    "name" : "Allo Communications LLC",
+    "asn" : "AS15108",
+    "nodes" : 1
+  }, {
+    "name" : "JSC TIMEWEB",
+    "asn" : "AS9123",
+    "nodes" : 1
+  }, {
+    "name" : "Itelsa",
+    "asn" : "AS263236",
+    "nodes" : 1
+  }, {
+    "name" : "Leaseweb USA, Inc.",
+    "asn" : "AS30633",
+    "nodes" : 1
+  }, {
+    "name" : "Leaseweb USA, Inc.",
+    "asn" : "AS7203",
+    "nodes" : 1
+  }, {
+    "name" : "P/F Telefonverkid",
+    "asn" : "AS15389",
+    "nodes" : 1
+  }, {
+    "name" : "YUnet International d.o.o.",
+    "asn" : "AS8771",
+    "nodes" : 1
+  }, {
+    "name" : "Charter Communications Inc",
+    "asn" : "AS11426",
+    "nodes" : 1
+  }, {
+    "name" : "Bitwise Yazilim Internet Ve Ticaret Limited Sirketi",
+    "asn" : "AS211567",
+    "nodes" : 1
+  }, {
+    "name" : "Hohl IT e.U.",
+    "asn" : "AS40994",
+    "nodes" : 1
+  }, {
+    "name" : "Charter Communications Inc",
+    "asn" : "AS11351",
+    "nodes" : 1
+  }, {
+    "name" : "Optimum",
+    "asn" : "AS19108",
+    "nodes" : 1
+  }, {
+    "name" : "VULUT BILISIM TEKNOLOJILERI LIMITED SIRKETI",
+    "asn" : "AS214854",
+    "nodes" : 1
+  }, {
+    "name" : "Gigaclear Limited",
+    "asn" : "AS56329",
+    "nodes" : 1
+  }, {
+    "name" : "Korea Telecom",
+    "asn" : "AS4766",
+    "nodes" : 1
+  }, {
+    "name" : "Oracle Corporation",
+    "asn" : "AS31898",
+    "nodes" : 1
+  }, {
+    "name" : "NOS COMUNICACOES, S.A.",
+    "asn" : "AS2860",
+    "nodes" : 1
+  }, {
+    "name" : "Vereinigte Stadtwerke Media GmbH",
+    "asn" : "AS198930",
+    "nodes" : 1
+  }, {
+    "name" : "Launtel",
+    "asn" : "AS134697",
+    "nodes" : 1
+  }, {
+    "name" : "Zenlayer Inc",
+    "asn" : "AS21859",
+    "nodes" : 1
+  }, {
+    "name" : "Fastweb SpA",
+    "asn" : "AS30722",
+    "nodes" : 1
+  }, {
+    "name" : "Mediacom Communications Corp",
+    "asn" : "AS30036",
+    "nodes" : 1
+  }, {
+    "name" : "Ezee Fiber",
+    "asn" : "AS35847",
+    "nodes" : 1
+  }, {
+    "name" : "MAN net Ltd.",
+    "asn" : "AS47118",
+    "nodes" : 1
+  }, {
+    "name" : "MAGIC NET D.O.O.",
+    "asn" : "AS44377",
+    "nodes" : 1
+  }, {
+    "name" : "AC Systemy Sp. z o.o.",
+    "asn" : "AS205679",
+    "nodes" : 1
+  }, {
+    "name" : "Broadband for the Rural North Limited.",
+    "asn" : "AS58273",
+    "nodes" : 1
+  }, {
+    "name" : "WholeSale Internet, Inc.",
+    "asn" : "AS32097",
+    "nodes" : 1
+  }, {
+    "name" : "Netsec Limited",
+    "asn" : "AS45753",
+    "nodes" : 1
+  }, {
+    "name" : "DIGI ROMANIA S.A.",
+    "asn" : "AS8708",
+    "nodes" : 1
+  }, {
+    "name" : "Twin Lakes Telephone Cooperative Corporation",
+    "asn" : "AS19331",
+    "nodes" : 1
+  }, {
+    "name" : "Microplex PTY LTD",
+    "asn" : "AS4804",
+    "nodes" : 1
+  }, {
+    "name" : "ORIGINAL AS CZ-NORDICTELECOMREGIONAL",
+    "asn" : "AS42908",
+    "nodes" : 1
+  }, {
+    "name" : "SK Broadband Co Ltd",
+    "asn" : "AS9318",
+    "nodes" : 1
+  }, {
+    "name" : "Charter Communications LLC",
+    "asn" : "AS33588",
+    "nodes" : 1
+  }, {
+    "name" : "INTERNET MULTIFEED CO.",
+    "asn" : "AS55391",
+    "nodes" : 1
+  }, {
+    "name" : "RCN",
+    "asn" : "AS6079",
+    "nodes" : 1
+  }, {
+    "name" : "NetCologne Gesellschaft fur Telekommunikation mbH",
+    "asn" : "AS8422",
+    "nodes" : 1
+  }, {
+    "name" : "Windstream Communications LLC",
+    "asn" : "AS7029",
+    "nodes" : 1
+  }, {
+    "name" : "China Telecom (Group)",
+    "asn" : "AS4812",
+    "nodes" : 1
+  }, {
+    "name" : "PROSPERO OOO",
+    "asn" : "AS200593",
+    "nodes" : 1
+  }, {
+    "name" : "Verizon Business",
+    "asn" : "AS701",
+    "nodes" : 1
+  }, {
+    "name" : "Brightspeed",
+    "asn" : "AS19901",
+    "nodes" : 1
+  }, {
+    "name" : "Swisscom (Switzerland) Ltd",
+    "asn" : "AS3303",
+    "nodes" : 1
+  }, {
+    "name" : "CenturyLink Communications, LLC",
+    "asn" : "AS209",
+    "nodes" : 1
+  }, {
+    "name" : "MEO - SERVICOS DE COMUNICACOES E MULTIMEDIA S.A.",
+    "asn" : "AS3243",
+    "nodes" : 1
+  }, {
+    "name" : "SDN Communications",
+    "asn" : "AS13576",
+    "nodes" : 1
+  }, {
+    "name" : "Montana Sky Networks, Inc.",
+    "asn" : "AS18897",
+    "nodes" : 1
+  }, {
+    "name" : "Snaju Development",
+    "asn" : "AS399646",
+    "nodes" : 1
+  }, {
+    "name" : "IP Server LLC",
+    "asn" : "AS44812",
+    "nodes" : 1
+  }, {
+    "name" : "Midcontinent Communications",
+    "asn" : "AS11232",
+    "nodes" : 1
+  }, {
+    "name" : "CHINANET BACKBONE",
+    "asn" : "AS4134",
+    "nodes" : 1
+  }, {
+    "name" : "Hostinger Operations UAB",
+    "asn" : "AS47583",
+    "nodes" : 1
+  }, {
+    "name" : "TEX TELECOM EIRELI",
+    "asn" : "AS269571",
+    "nodes" : 1
+  }, {
+    "name" : "Cellcom Fixed Line Communication L.P",
+    "asn" : "AS1680",
+    "nodes" : 1
+  }, {
+    "name" : "Dimension Data",
+    "asn" : "AS20011",
+    "nodes" : 1
+  }, {
+    "name" : "Odido Netherlands B.V.",
+    "asn" : "AS50266",
+    "nodes" : 1
+  }, {
+    "name" : "Joel Conceição trading as WebTejo",
+    "asn" : "AS214913",
+    "nodes" : 1
+  }, {
+    "name" : "DMNS - DOMINIOS, S.A.",
+    "asn" : "AS33876",
+    "nodes" : 1
+  }, {
+    "name" : "Globe Telecoms",
+    "asn" : "AS4775",
+    "nodes" : 1
+  }, {
+    "name" : "UAB \"Cherry Servers\"",
+    "asn" : "AS210162",
+    "nodes" : 1
+  }, {
+    "name" : "Enzu Inc",
+    "asn" : "AS18978",
+    "nodes" : 1
+  }, {
+    "name" : "PJSC \"Vimpelcom\"",
+    "asn" : "AS8402",
+    "nodes" : 1
+  }, {
+    "name" : "Valoo Oy",
+    "asn" : "AS202246",
+    "nodes" : 1
+  }, {
+    "name" : "TELEFONICA DE ESPANA S.A.U.",
+    "asn" : "AS3352",
+    "nodes" : 1
+  }, {
+    "name" : "OmanTel NAP",
+    "asn" : "AS28885",
+    "nodes" : 1
+  }, {
+    "name" : "Telefonica Germany GmbH & Co.OHG",
+    "asn" : "AS6805",
+    "nodes" : 1
+  } ],
+  "timeZones" : [ {
+    "utcOffsetH" : -8,
+    "nodes" : 8
+  }, {
+    "utcOffsetH" : -7,
+    "nodes" : 7
+  }, {
+    "utcOffsetH" : -6,
+    "nodes" : 21
+  }, {
+    "utcOffsetH" : -5,
+    "nodes" : 38
+  }, {
+    "utcOffsetH" : -4,
+    "nodes" : 1
+  }, {
+    "utcOffsetH" : -3,
+    "nodes" : 5
+  }, {
+    "utcOffsetH" : 0,
+    "nodes" : 10
+  }, {
+    "utcOffsetH" : 1,
+    "nodes" : 99
+  }, {
+    "utcOffsetH" : 2,
+    "nodes" : 18
+  }, {
+    "utcOffsetH" : 3,
+    "nodes" : 14
+  }, {
+    "utcOffsetH" : 4,
+    "nodes" : 2
+  }, {
+    "utcOffsetH" : 7,
+    "nodes" : 6
+  }, {
+    "utcOffsetH" : 8,
+    "nodes" : 15
+  }, {
+    "utcOffsetH" : 9,
+    "nodes" : 7
+  }, {
+    "utcOffsetH" : 10,
+    "nodes" : 1
+  }, {
+    "utcOffsetH" : 11,
+    "nodes" : 5
+  }, {
+    "utcOffsetH" : 13,
+    "nodes" : 1
   } ]
 }

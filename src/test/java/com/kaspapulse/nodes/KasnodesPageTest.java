@@ -38,6 +38,23 @@ class KasnodesPageTest {
     }
 
     @Test
+    void parsesCountryRegionProviderAndTimeZoneBreakdowns() throws IOException {
+        Geography geography = KasnodesPage.parseGeography(fixture());
+
+        assertThat(geography.countries()).hasSizeGreaterThan(20);
+        assertThat(geography.countries()).allSatisfy(c -> {
+            assertThat(c.cc()).hasSize(2);
+            assertThat(c.country()).isNotBlank();
+            assertThat(c.nodes()).isPositive();
+        });
+        assertThat(geography.regions()).hasSizeGreaterThanOrEqualTo(5);
+        assertThat(geography.worldwideProviders()).hasSizeGreaterThan(10);
+        assertThat(geography.worldwideProviders().getFirst().asn()).startsWith("AS");
+        assertThat(geography.timeZones()).isNotEmpty();
+        assertThat(geography.finishedAt()).isNotBlank();
+    }
+
+    @Test
     void parsesAnEscapedNextPayload() {
         String placesJson =
                 "[{\"city\":\"Testville\",\"cc\":\"XX\",\"lat\":1.5,\"lon\":2.5,\"nodes\":3}]";
