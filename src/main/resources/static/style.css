@@ -654,21 +654,6 @@ button {
   text-shadow: 0 0 30px rgba(112, 199, 186, 0.28);
 }
 
-.hero-value.bump {
-  animation: valueBump 0.34s ease-out;
-}
-
-@keyframes valueBump {
-  0% {
-    color: var(--teal-hot);
-    text-shadow: 0 0 26px rgba(112, 199, 186, 0.9);
-  }
-  100% {
-    color: var(--ink-strong);
-    text-shadow: 0 0 30px rgba(112, 199, 186, 0.28);
-  }
-}
-
 .hero-rule {
   position: relative;
   height: 1px;
@@ -1411,14 +1396,6 @@ button {
   border-radius: 50%;
   background: var(--teal);
   box-shadow: 0 0 10px rgba(112, 199, 186, 0.9);
-}
-
-.key-ring {
-  width: 11px;
-  height: 11px;
-  border: 1px solid rgba(112, 199, 186, 0.8);
-  border-radius: 50%;
-  box-shadow: 0 0 8px rgba(112, 199, 186, 0.42);
 }
 
 .key-pillar {

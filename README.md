@@ -2,7 +2,7 @@
 
 **Live:** https://kaspa-pulse.danieliyahu.com/
 
-Every public Kaspa node on a globe. Every accepted block is a pulse.
+Every public Kaspa node on a globe. Each sampled block pulses where it was first heard.
 
 A small, Kaspa-only take on [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view):
 one satellite-atlas 3D globe, one dot per public Kaspa node at its public (city-level)
@@ -57,18 +57,18 @@ moving because 9090 belongs to the first instance):
   night-lights map, topology relief and a live solar terminator), a fixed cloud layer, thin
   atmospheric shells, a procedural starfield and selective bloom. There is no graticule and
   no auto-rotation by default: clouds, stars and camera hold still while you read the map.
-  Public nodes are a shader point layer with expanding pulse rings (about three rings at a
-  time), backed by city glow halos and vertical light pillars scaled by cluster density.
-  Pulses are paced at the measured blocks/s.
+  Public nodes are a shader point layer backed by city glow halos and vertical light pillars
+  scaled by cluster density. Nodes stay static: only the first city to hear a sampled block
+  pulses, via the relay marker.
 - **HUD** — God's-Eye-style glass telemetry: live blocks/transactions/blocks-per-second
   readout with a throughput sparkline, UTC clock, live compass/bearing tape, camera
   coordinates and subsolar point. Hovering a node shows its public node id; clicking pins
   that node and its city cluster in the target-lock card. The Network Index switches between
   ranked city clusters (searchable with `/`), country bars and hosting-provider bars. The
-  Block Relay card cycles through the sampled waves every nine seconds (or on click), marks
-  where each block was first heard on the globe, and states that this is propagation, not
-  block origin. `ORBIT` is opt-in, `PULSES` can be paused, and `RESET VIEW` returns to the
-  static opening view. The layout adapts to narrow portrait screens.
+  Block Relay card cycles through the sampled waves every nine seconds (or on click), pulses
+  the marker where each block was first heard on the globe, and states that this is
+  propagation, not block origin. `ORBIT` is opt-in and `RESET VIEW` returns to the static
+  opening view. The layout adapts to narrow portrait screens.
 - **Visual assets** — `earth-day.webp`, `earth-bathy.webp`, `earth-night.jpg`,
   `earth-topology.webp`, `earth-water.webp` and `earth-clouds.webp` are bundled locally so
   the map needs no runtime image CDN.
@@ -104,7 +104,7 @@ npm install
 npm run build   # writes ../src/main/resources/static/app.bundle.js
 ```
 
-Source lives in `frontend/src/app.js` (HUD, SSE wiring, pulse queue, relay waves, tabs,
+Source lives in `frontend/src/app.js` (HUD, SSE wiring, relay waves, tabs,
 search and selection) and `frontend/src/globe.js` (Three.js scene, shaders, camera flights,
 node picking, relay marker and labels).
 

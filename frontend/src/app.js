@@ -3,7 +3,6 @@ import { createGlobe, subsolarPoint } from './globe.js';
 const $ = (id) => document.getElementById(id);
 const fmt = new Intl.NumberFormat('en-US');
 const clamp = (v, min, max) => Math.min(max, Math.max(min, v));
-const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
 
 const state = {
   catalog: null,
@@ -14,7 +13,6 @@ const state = {
   // The globe stays still until the viewer asks for ORBIT. Nothing should drift on its own.
   orbitOn: false,
   orbitBeforeSelect: false,
-  pulsesOn: !reduceMotion,
   currentBps: 0,
   booted: false,
   bearing: -1,
@@ -31,13 +29,6 @@ const state = {
 function setText(id, text) {
   const el = $(id);
   if (el && el.textContent !== text) el.textContent = text;
-}
-
-function bump(el) {
-  if (!el) return;
-  el.classList.remove('bump');
-  void el.offsetWidth;
-  el.classList.add('bump');
 }
 
 function fmtLat(value, digits = 1) {
@@ -215,10 +206,6 @@ function initSparkline() {
 
 // ───────────────────────────── Telemetry + SSE ─────────────────────────────
 
-let pulseSpacingMs = 100;
-const pulseQueue = [];
-let nextPulseAt = 0;
-
 function setStatus(feedState) {
   const normalized = feedState === 'live' ? 'live' : feedState === 'connecting' ? 'connecting' : 'retrying';
   const el = $('status');
@@ -237,37 +224,11 @@ function showStats(stats) {
   if (Number.isFinite(bps) && bps > 0) {
     setText('bps', bps.toFixed(1));
     state.currentBps = bps;
-    pulseSpacingMs = clamp(1000 / bps, 25, 1200);
-    state.globe?.setPulseInterval(pulseSpacingMs / 1000);
   } else {
     setText('bps', '—');
     state.currentBps = 0;
   }
 }
-
-function queuePulse() {
-  if (pulseQueue.length < 2000) pulseQueue.push(performance.now());
-}
-
-function firePulse(nowMs) {
-  bump($('blocks'));
-  state.globe?.pulse(nowMs);
-}
-
-function pulseLoop() {
-  window.requestAnimationFrame(pulseLoop);
-  if (!state.pulsesOn || !state.globe) return;
-  const nowMs = performance.now();
-  let guard = 0;
-  while (pulseQueue.length && nowMs >= nextPulseAt && guard < 200) {
-    guard += 1;
-    const queuedAt = pulseQueue.shift();
-    nextPulseAt = Math.max(nowMs, queuedAt) + pulseSpacingMs;
-    firePulse(nowMs);
-  }
-}
-
-window.requestAnimationFrame(pulseLoop);
 
 function connectFeed(globe) {
   const source = new EventSource('/api/events');
@@ -286,10 +247,6 @@ function connectFeed(globe) {
     } catch {
       /* Ignore malformed frames; the next stats event replaces them. */
     }
-  });
-
-  source.addEventListener('block', () => {
-    if (state.pulsesOn) queuePulse();
   });
 
   source.onerror = () => setStatus('retrying');
@@ -673,15 +630,10 @@ function initRelay(relay) {
 
 function updateDock() {
   const orbitBtn = $('toggleOrbit');
-  const pulseBtn = $('togglePulse');
 
   orbitBtn.classList.toggle('is-active', state.orbitOn);
   orbitBtn.setAttribute('aria-pressed', String(state.orbitOn));
   orbitBtn.title = state.orbitOn ? 'Pause auto-orbit' : 'Start auto-orbit';
-
-  pulseBtn.classList.toggle('is-active', state.pulsesOn);
-  pulseBtn.setAttribute('aria-pressed', String(state.pulsesOn));
-  pulseBtn.title = state.pulsesOn ? 'Pause block pulses' : 'Resume block pulses';
 }
 
 // ───────────────────────────── UI wiring ─────────────────────────────
@@ -700,17 +652,6 @@ function onToggleOrbit() {
   }
   state.orbitOn = !state.orbitOn;
   state.globe.setAutoRotate(state.orbitOn);
-  updateDock();
-}
-
-function onTogglePulse() {
-  state.pulsesOn = !state.pulsesOn;
-  if (state.pulsesOn) {
-    nextPulseAt = performance.now();
-  } else {
-    pulseQueue.length = 0;
-  }
-  if (state.globe) state.globe.setPulses(state.pulsesOn);
   updateDock();
 }
 
@@ -795,7 +736,6 @@ function onGlobalKeydown(event) {
 function bindUi() {
   $('closeCity').addEventListener('click', onCloseCity);
   $('toggleOrbit').addEventListener('click', onToggleOrbit);
-  $('togglePulse').addEventListener('click', onTogglePulse);
   $('resetView').addEventListener('click', onResetView);
   $('relayWave').addEventListener('click', onRelayNext);
 
@@ -923,8 +863,6 @@ async function main() {
 
   state.globe = globe;
   state.cities = globe.cities;
-  globe.setPulses(state.pulsesOn);
-  globe.setPulseInterval(pulseSpacingMs / 1000);
   globe.setAutoRotate(state.orbitOn);
 
   renderClusters('');

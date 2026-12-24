@@ -495,10 +495,6 @@ const NODE_FRAGMENT = /* glsl */ `
   uniform vec3 uColor;
   uniform vec3 uCoreColor;
   uniform vec3 uAccentColor;
-  uniform float uPulseT;
-  uniform float uPulseInterval;
-  uniform float uPulseLife;
-  uniform float uPulseOn;
 
   varying float vSizePx;
   varying float vCorePx;
@@ -512,34 +508,13 @@ const NODE_FRAGMENT = /* glsl */ `
     float core = 1.0 - smoothstep(cr * 0.15, cr * 1.36, d);
     float halo = exp(-(d * d) / (cr * cr * 6.5 + 0.0001)) * (0.15 + 0.11 * vEmphasis);
 
-    float rings = 0.0;
-    float flash = 0.0;
-    if (uPulseOn > 0.5) {
-      float interval = max(uPulseInterval, 0.03);
-      float life = max(uPulseLife, 0.2);
-      for (int k = 0; k < 4; k++) {
-        float age = uPulseT + float(k) * interval;
-        if (age >= 0.0 && age < life) {
-          float t = age / life;
-          float ease = 1.0 - pow(1.0 - t, 2.2);
-          float radius = mix(cr * 1.9, vSizePx * 0.46, ease);
-          float width = max(0.62, cr * mix(0.95, 0.34, t));
-          float ring = 1.0 - smoothstep(0.0, width, abs(d - radius));
-          float echo = 1.0 - smoothstep(0.0, width * 2.6, abs(d - radius + cr * 0.7));
-          rings += (ring + echo * 0.22) * pow(1.0 - t, 1.65);
-        }
-      }
-      flash = exp(-uPulseT * 5.4);
-    }
-
-    float alpha = core + halo * (0.42 + flash * 0.22) + rings * 0.25;
+    float alpha = core + halo * 0.42;
     alpha = clamp(alpha, 0.0, 1.0);
     if (alpha < 0.012) discard;
 
-    float hot = clamp(core + flash * 0.38 * core, 0.0, 1.0);
-    vec3 col = mix(uColor, uCoreColor, hot);
+    vec3 col = mix(uColor, uCoreColor, clamp(core, 0.0, 1.0));
     col = mix(col, uAccentColor, vEmphasis * 0.28);
-    col *= 1.0 + core * 0.98 + flash * 0.60 + rings * 0.16 + vEmphasis * 0.42;
+    col *= 1.0 + core * 0.98 + vEmphasis * 0.42;
     col *= 0.90 + 0.10 * sin(vPhase * 6.28318);
 
     gl_FragColor = vec4(col, alpha);
@@ -874,12 +849,6 @@ export async function createGlobe({
   scene.add(makeAtmosphere(1.105, 2.9, 0.2, sunDirection, atmoColor));
 
   // Shared uniforms
-  const pulseUniforms = {
-    uPulseT: { value: 10 },
-    uPulseInterval: { value: 0.1 },
-    uPulseLife: { value: 0.36 },
-    uPulseOn: { value: 1 },
-  };
   const hoverCityUniform = { value: -1 };
   const selectedCityUniform = { value: -1 };
   const pixelRatioUniform = { value: screenPixelRatio() };
@@ -916,7 +885,6 @@ export async function createGlobe({
 
   const nodeMaterial = new THREE.ShaderMaterial({
     uniforms: {
-      ...pulseUniforms,
       uColor: { value: tealColor },
       uCoreColor: { value: coreColor },
       uAccentColor: { value: accentColor },
@@ -1069,9 +1037,6 @@ export async function createGlobe({
   let relayOriginVector = null;
   let autoRotate = Boolean(initialOrbit);
   let flight = null;
-  let lastPulseAtSec = -100;
-  let pulsesEnabled = true;
-  let pulseInterval = 0.1;
   let lastFrame = performance.now();
   let frameCount = 0;
   const pointer = { x: 0, y: 0, active: false, type: 'mouse', down: false };
@@ -1482,24 +1447,6 @@ export async function createGlobe({
     flyToPosition(initialVec, initialDistance, 1500);
     }
 
-    setPulses(enabled) {
-    pulsesEnabled = Boolean(enabled);
-    pulseUniforms.uPulseOn.value = pulsesEnabled ? 1 : 0;
-    if (!pulsesEnabled) pulseUniforms.uPulseT.value = 10;
-    }
-
-    setPulseInterval(seconds) {
-    if (!Number.isFinite(seconds) || seconds <= 0) return;
-    pulseInterval = clamp(seconds, 0.03, 2);
-    pulseUniforms.uPulseInterval.value = pulseInterval;
-    // Keep at most ~3 concurrent rings per node: enough to read as live, not a light show.
-    pulseUniforms.uPulseLife.value = clamp(pulseInterval * 3.0, 0.36, 1.3);
-    }
-
-    pulse(nowMs = performance.now()) {
-    lastPulseAtSec = nowMs / 1000;
-    }
-
     updateSun(date = new Date()) {
     const point = subsolarPoint(date);
     sunDirection.value.copy(latLngToVector3(point.lat, point.lng, 1));
@@ -1522,10 +1469,6 @@ export async function createGlobe({
       if (t >= 1) finishFlight();
     }
 
-    updatePulseClock(time) {
-      pulseUniforms.uPulseT.value = pulsesEnabled ? clamp(time - lastPulseAtSec, 0, 12) : 10;
-    }
-
     refreshPointerHover() {
       if (pointer.active && pointer.type === 'mouse' && !pointer.down && !rowHoverCity) {
         updateHoverAt(pointer.x, pointer.y, 'mouse');
@@ -1543,7 +1486,6 @@ export async function createGlobe({
       lastFrame = now;
       frameCount += 1;
       advanceCamera(now, dt);
-      updatePulseClock(now / 1000);
       camera.updateMatrixWorld();
       refreshPointerHover();
       updateTarget();
@@ -1598,7 +1540,7 @@ export async function createGlobe({
     onPointerLeave, onPointerDown, onPointerUp, finishClick, updateLabels, labelInsideX, labelInsideY, labelExcluded,
     labelFits, relayLabelOverlap, labelOverlaps, labelCandidate, updateLabelSlot, renderLabelSlots, updateTarget,
     updateRelayMarker, relayMarkerPoint, markerInsideHorizontally, computeCameraInfo, setAutoRotate, resetView,
-    setPulses, setPulseInterval, pulse, updateSun, frame, advanceCamera, updatePulseClock, refreshPointerHover,
+    updateSun, frame, advanceCamera, refreshPointerHover,
     reportCamera, onPointerCancel, onControlsStart, setHoverCity, setLabelsVisible, dispose,
   } = new Runtime();
 
@@ -1623,9 +1565,6 @@ export async function createGlobe({
     setRelayOrigin,
     setAutoRotate,
     resetView,
-    setPulses,
-    setPulseInterval,
-    pulse,
     updateSun,
     getCameraInfo: computeCameraInfo,
     setLabelsVisible,

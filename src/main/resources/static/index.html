@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta
       name="description"
-      content="Every public Kaspa node on a live 3D globe. Every accepted block sends a pulse across the network."
+      content="Every public Kaspa node on a live 3D globe. The first city to hear each sampled block pulses."
     />
     <meta name="theme-color" content="#01040a" />
     <title>Kaspa Pulse — Global Node Overwatch</title>
@@ -146,7 +146,7 @@
           </div>
           <div class="telemetry-foot">
             <i class="foot-tick"></i>
-            <span>EVERY BLOCK PULSES ALL NODES</span>
+            <span>FIRST HEARD CITY PULSES PER SAMPLED BLOCK</span>
           </div>
         </aside>
 
@@ -267,8 +267,8 @@
             <strong id="detailNode">—</strong>
           </div>
           <p class="detail-note">
-            Every node in this cluster pulses together when a block is accepted. Kaspa blocks do not identify which node
-            accepted them.
+            Kaspa blocks do not identify which node accepted them. The relay marker pulses where a sampled block was
+            first heard among public nodes.
           </p>
         </aside>
       </div>
@@ -276,7 +276,6 @@
       <aside class="panel legend" aria-label="Signal key">
         <div class="legend-title">SIGNAL KEY</div>
         <div class="legend-row"><i class="key key-node"></i><span>PUBLIC NODE</span></div>
-        <div class="legend-row"><i class="key key-ring"></i><span>ACCEPTED BLOCK PULSE</span></div>
         <div class="legend-row"><i class="key key-pillar"></i><span>CLUSTER DENSITY</span></div>
         <div class="legend-row"><i class="key key-relay"></i><span>RELAY WAVE FIRST HEARD</span></div>
         <div class="legend-sep"></div>
@@ -295,15 +294,6 @@
             <circle cx="12.8" cy="5.6" r="1" fill="currentColor" />
           </svg>
           <span>ORBIT</span>
-        </button>
-        <i class="dock-sep" aria-hidden="true"></i>
-        <button class="dock-btn is-active" id="togglePulse" type="button" aria-pressed="true">
-          <svg viewBox="0 0 16 16" aria-hidden="true">
-            <circle cx="8" cy="8" r="1.6" fill="currentColor" />
-            <circle cx="8" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".85" />
-            <circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1" opacity=".45" />
-          </svg>
-          <span>PULSES</span>
         </button>
         <i class="dock-sep" aria-hidden="true"></i>
         <button class="dock-btn" id="resetView" type="button">
