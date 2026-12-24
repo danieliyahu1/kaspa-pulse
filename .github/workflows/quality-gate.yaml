@@ -1,9 +1,10 @@
 # Deterministic PR quality gate — no agent.
 #
 # On a PR to main: run crapper (CRAP / cyclomatic complexity, with Gradle +
-# JaCoCo coverage) and dryer (structural duplication) on the code the PR
-# changes, comment the results on the PR, and fail the check when a changed
-# function reaches CRAP 10 or a changed duplicate reaches similarity 0.8.
+# JaCoCo coverage for Java and headless-Chrome LCOV coverage for the frontend)
+# and dryer (structural duplication) on the code the PR changes, comment the
+# results on the PR, and fail the check when a changed function reaches CRAP 10
+# or a changed duplicate reaches similarity 0.8.
 #
 # If the tools cannot run at all, the check stays green and the reason is
 # posted as a PR comment instead: a tool that never ran is not a threshold
@@ -45,6 +46,15 @@ jobs:
         with:
           distribution: temurin
           java-version: "21"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install frontend dependencies
+        run: npm --prefix frontend ci --no-audit --no-fund
 
       - uses: gradle/actions/setup-gradle@v4
 
