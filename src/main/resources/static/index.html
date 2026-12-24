@@ -2,77 +2,331 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Every public Kaspa node on a globe. Every accepted block is a pulse." />
-    <title>Kaspa Pulse</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Every public Kaspa node on a live 3D globe. Every accepted block sends a pulse across the network."
+    />
+    <meta name="theme-color" content="#01040a" />
+    <title>Kaspa Pulse — Global Node Overwatch</title>
     <link
       rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='10' fill='%2370c7ba'/%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23030b10'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%2370c7ba' stroke-opacity='.45' stroke-width='2'/%3E%3Cpath d='M8 33h12l5-10 7 20 6-14 4 4h14' fill='none' stroke='%2370c7ba' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='33' r='3.5' fill='%23e9fffb'/%3E%3C/svg%3E"
     />
     <link rel="stylesheet" href="/style.css" />
   </head>
   <body>
-    <div id="globe"></div>
-    <div class="vignette"></div>
-
-    <header class="hud hud-tl">
-      <div class="brand"><span class="dot"></span>KASPA PULSE</div>
-      <div class="tagline">every public node · every accepted block</div>
-      <div class="stats">
-        <div>
-          <div class="stat-label">Blocks</div>
-          <div class="stat-value" id="blocks">0</div>
-        </div>
-        <div>
-          <div class="stat-label">Transactions</div>
-          <div class="stat-value" id="txs">0</div>
-        </div>
-        <div>
-          <div class="stat-label">Blocks / s</div>
-          <div class="stat-value" id="bps">—</div>
-        </div>
+    <div id="boot" class="boot" role="status" aria-live="polite">
+      <div class="boot-inner">
+        <div class="boot-ring" aria-hidden="true"><i></i><i></i><i></i><span></span></div>
+        <div class="boot-title">KASPA <span>PULSE</span></div>
+        <div class="boot-sub" id="bootMsg">INITIALIZING GLOBAL OVERWATCH</div>
+        <div class="boot-bar" aria-hidden="true"><i></i></div>
       </div>
-    </header>
-
-    <aside class="hud hud-tr panel" id="panel" aria-label="Network details">
-      <section class="panel-relay">
-        <div class="panel-title">Block relay</div>
-        <div class="panel-sub">the first city to hear each sampled block pulses · kasnodes.com sensors</div>
-        <div class="relay-wave" id="relay-wave" title="Click for the next sampled block">
-          <div class="relay-head">
-            <span class="relay-block" id="relay-block">—</span>
-            <span class="relay-origin" id="relay-origin"></span>
-          </div>
-          <dl class="relay-stats" id="relay-stats"></dl>
-          <div class="relay-hops" id="relay-hops"></div>
-        </div>
-      </section>
-      <section id="node-section" hidden>
-        <div class="panel-title">Selected node</div>
-        <div class="node-card" id="node-card"></div>
-      </section>
-      <section>
-        <div class="panel-title">Nodes by country</div>
-        <ol class="bars" id="country-list"></ol>
-      </section>
-      <section>
-        <div class="panel-title">Hosting providers</div>
-        <ol class="bars" id="provider-list"></ol>
-      </section>
-    </aside>
-
-    <div class="hud hud-bl">
-      <span class="status" id="status" data-state="connecting">CONNECTING</span>
-      <span><strong id="nodes">—</strong> public nodes</span>
-      <span id="places"></span>
-      <span>nodes updated <span id="updated">—</span></span>
     </div>
 
-    <div class="hud hud-br">
-      data: <a href="https://kasnodes.com/network/geography" target="_blank" rel="noreferrer">kasnodes.com</a> ·
-      Kaspa PNN (wRPC)<br />
-      drag to orbit · scroll to zoom · hover a node · inspired by
-      <a href="https://github.com/bilawalsidhu/gods-eye-view" target="_blank" rel="noreferrer">gods-eye-view</a>
+    <div id="app" class="app" data-ready="false">
+      <div id="globe" class="globe-host"></div>
+      <div class="fx fx-scan" aria-hidden="true"></div>
+      <div class="fx fx-vignette" aria-hidden="true"></div>
+
+      <div class="edge-frame" aria-hidden="true">
+        <i class="corner corner-tl"></i>
+        <i class="corner corner-tr"></i>
+        <i class="corner corner-bl"></i>
+        <i class="corner corner-br"></i>
+        <i class="edge-ruler edge-ruler-left"></i>
+        <i class="edge-ruler edge-ruler-right"></i>
+      </div>
+
+      <div id="city-labels" class="city-labels" aria-hidden="true"></div>
+
+      <div id="relayMarker" class="relay-marker" hidden aria-hidden="true">
+        <i class="relay-ping"></i>
+        <i class="relay-ping relay-ping-late"></i>
+        <b class="relay-core"></b>
+        <span class="relay-tag">RELAY FIRST HEARD · <strong data-relay-city>—</strong></span>
+      </div>
+
+      <div id="target" class="target" hidden aria-hidden="true">
+        <div class="target-reticle">
+          <i></i><i></i><i></i><i></i><b></b><span></span>
+        </div>
+        <div class="target-tag">
+          <span class="target-kicker">TARGET LOCK</span>
+          <strong data-target-name>—</strong>
+          <small data-target-meta>—</small>
+        </div>
+      </div>
+
+      <header class="topbar">
+        <div class="brand-group">
+          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+            <defs>
+              <linearGradient id="brandGradient" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#c9fff8" />
+                <stop offset="0.55" stop-color="#70c7ba" />
+                <stop offset="1" stop-color="#2f8f9c" />
+              </linearGradient>
+            </defs>
+            <circle cx="24" cy="24" r="21" fill="none" stroke="rgba(112,199,186,.25)" stroke-width="1" />
+            <circle
+              cx="24"
+              cy="24"
+              r="18.5"
+              fill="none"
+              stroke="rgba(112,199,186,.55)"
+              stroke-width="1"
+              stroke-dasharray="38 16 8 16"
+              stroke-linecap="round"
+              transform="rotate(-58 24 24)"
+            />
+            <path
+              d="M5.5 24.5h9.2l3.8-8.7 6.1 18.4 5.2-13.8 3.4 4.1h9.3"
+              fill="none"
+              stroke="url(#brandGradient)"
+              stroke-width="2.1"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <circle cx="24" cy="24.5" r="2.3" fill="#f1fffc" />
+          </svg>
+          <div>
+            <div class="brand-title">KASPA <span>PULSE</span></div>
+            <div class="brand-sub">GLOBAL NODE OVERWATCH</div>
+          </div>
+        </div>
+
+        <div class="compass" aria-hidden="true">
+          <canvas id="bearingStrip" class="bearing-strip"></canvas>
+          <i class="compass-pointer"></i>
+          <div class="compass-readout">
+            <span id="bearing">000°</span>
+            <span class="compass-sep">/</span>
+            <span id="viewMode">ORBITAL SCAN</span>
+          </div>
+        </div>
+
+        <div class="top-meta">
+          <div class="utc">
+            <span class="utc-label">UTC</span>
+            <span class="utc-time" id="utcClock">--:--:--</span>
+          </div>
+          <span class="status" id="status" data-state="connecting">
+            <i></i>
+            <span id="statusText">CONNECTING</span>
+          </span>
+        </div>
+      </header>
+
+      <div class="left-rail">
+        <aside class="panel telemetry" aria-label="Live network telemetry">
+          <div class="panel-head">
+            <span class="panel-kicker">LIVE TELEMETRY</span>
+            <span class="panel-code">KSP-01</span>
+          </div>
+          <div class="hero-metric">
+            <div class="hero-label">BLOCKS ACCEPTED</div>
+            <div class="hero-value" id="blocks">0</div>
+            <div class="hero-rule"><i></i></div>
+          </div>
+          <div class="metric-grid">
+            <div>
+              <div class="metric-label">TRANSACTIONS</div>
+              <div class="metric-value" id="txs">0</div>
+            </div>
+            <div>
+              <div class="metric-label">BLOCKS / SEC</div>
+              <div class="metric-value" id="bps">—</div>
+            </div>
+          </div>
+          <div class="wave">
+            <div class="wave-head"><span>THROUGHPUT</span><span id="waveNow">0.0 b/s</span></div>
+            <canvas id="throughput" class="throughput" aria-hidden="true"></canvas>
+          </div>
+          <div class="telemetry-foot">
+            <i class="foot-tick"></i>
+            <span>EVERY BLOCK PULSES ALL NODES</span>
+          </div>
+        </aside>
+
+        <aside class="panel directory" aria-label="Network index">
+          <div class="panel-head">
+            <span class="panel-kicker">NETWORK INDEX</span>
+            <span class="panel-code" id="clusterTotal">— PLACES</span>
+          </div>
+          <div class="dir-tabs" role="tablist" aria-label="Index view">
+            <button
+              class="dir-tab is-active"
+              id="tabClusters"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="clustersView"
+              data-dir-tab="clusters"
+            >
+              CLUSTERS
+            </button>
+            <button
+              class="dir-tab"
+              id="tabCountries"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="countriesView"
+              tabindex="-1"
+              data-dir-tab="countries"
+            >
+              COUNTRIES
+            </button>
+            <button
+              class="dir-tab"
+              id="tabProviders"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="providersView"
+              tabindex="-1"
+              data-dir-tab="providers"
+            >
+              HOSTING
+            </button>
+          </div>
+
+          <div class="dir-view dir-view-clusters" id="clustersView" role="tabpanel" aria-labelledby="tabClusters">
+            <label class="search">
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.3" />
+                <path d="M10.5 10.5 14 14" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+              </svg>
+              <input
+                id="clusterSearch"
+                type="search"
+                placeholder="FILTER CITY / COUNTRY"
+                autocomplete="off"
+                spellcheck="false"
+                aria-label="Filter node clusters by city or country"
+              />
+              <kbd>/</kbd>
+            </label>
+            <div class="cluster-list" id="clusterList"></div>
+          </div>
+
+          <div class="dir-view bars" id="countriesView" role="tabpanel" aria-labelledby="tabCountries" hidden></div>
+          <div class="dir-view bars" id="providersView" role="tabpanel" aria-labelledby="tabProviders" hidden></div>
+
+          <div class="directory-foot">
+            <span><strong id="nodes">—</strong> PUBLIC NODES</span>
+            <span><strong id="countries">—</strong> COUNTRIES</span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="right-rail">
+        <aside class="panel relay" id="relayPanel" aria-label="Sampled block relay wave">
+          <div class="panel-head">
+            <span class="panel-kicker">BLOCK RELAY</span>
+            <span class="panel-code" id="relayCounter">— / —</span>
+          </div>
+          <button class="relay-wave" id="relayWave" type="button" title="Show the next sampled block wave">
+            <span class="relay-top">
+              <span class="relay-block" id="relayBlock">—</span>
+              <span class="relay-origin" id="relayOrigin">—</span>
+            </span>
+            <dl class="relay-stats" id="relayStats"></dl>
+            <span class="relay-foot">
+              <span class="relay-hops" id="relayHops"></span>
+              <span class="relay-next">NEXT ›</span>
+            </span>
+          </button>
+          <div class="relay-source">
+            <span id="relaySensor">KASNODES SENSOR</span>
+            <span>FIRST-HEARD WAVE · NOT BLOCK ORIGIN</span>
+          </div>
+        </aside>
+
+        <aside class="panel detail" id="cityPanel" hidden aria-live="polite" aria-label="Target cluster details">
+          <div class="panel-head">
+            <span class="panel-kicker">TARGET LOCK</span>
+            <button class="icon-btn" id="closeCity" type="button" aria-label="Release target lock">
+              <svg viewBox="0 0 14 14" aria-hidden="true">
+                <path d="M3 3l8 8M11 3l-8 8" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+          <div class="detail-country" id="detailCountry">—</div>
+          <h2 class="detail-city" id="detailCity">—</h2>
+          <div class="detail-stats">
+            <div><span>NODES</span><strong id="detailNodes">—</strong></div>
+            <div><span>SHARE</span><strong id="detailShare">—</strong></div>
+            <div><span>LAT</span><strong id="detailLat">—</strong></div>
+            <div><span>LNG</span><strong id="detailLng">—</strong></div>
+          </div>
+          <div class="detail-node" id="detailNodeRow" hidden>
+            <span>PINNED NODE</span>
+            <strong id="detailNode">—</strong>
+          </div>
+          <p class="detail-note">
+            Every node in this cluster pulses together when a block is accepted. Kaspa blocks do not identify which node
+            accepted them.
+          </p>
+        </aside>
+      </div>
+
+      <aside class="panel legend" aria-label="Signal key">
+        <div class="legend-title">SIGNAL KEY</div>
+        <div class="legend-row"><i class="key key-node"></i><span>PUBLIC NODE</span></div>
+        <div class="legend-row"><i class="key key-ring"></i><span>ACCEPTED BLOCK PULSE</span></div>
+        <div class="legend-row"><i class="key key-pillar"></i><span>CLUSTER DENSITY</span></div>
+        <div class="legend-row"><i class="key key-relay"></i><span>RELAY WAVE FIRST HEARD</span></div>
+        <div class="legend-sep"></div>
+        <div class="legend-solar" id="solarInfo">SUBSOLAR —</div>
+      </aside>
+
+      <div class="viewport-readout" aria-hidden="true">
+        <span id="coordReadout">LAT 24.0°N · LON 24.0°E · ALT 2.72 R</span>
+      </div>
+
+      <nav class="dock" aria-label="Globe controls">
+        <button class="dock-btn" id="toggleOrbit" type="button" aria-pressed="false" title="Start auto-orbit">
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <circle cx="8" cy="8" r="2" fill="currentColor" />
+            <ellipse cx="8" cy="8" rx="6.2" ry="2.8" fill="none" stroke="currentColor" stroke-width="1.2" transform="rotate(-24 8 8)" />
+            <circle cx="12.8" cy="5.6" r="1" fill="currentColor" />
+          </svg>
+          <span>ORBIT</span>
+        </button>
+        <i class="dock-sep" aria-hidden="true"></i>
+        <button class="dock-btn is-active" id="togglePulse" type="button" aria-pressed="true">
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <circle cx="8" cy="8" r="1.6" fill="currentColor" />
+            <circle cx="8" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".85" />
+            <circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1" opacity=".45" />
+          </svg>
+          <span>PULSES</span>
+        </button>
+        <i class="dock-sep" aria-hidden="true"></i>
+        <button class="dock-btn" id="resetView" type="button">
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M8 1.8v3.1M8 11.1v3.1M1.8 8h3.1M11.1 8h3.1" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+            <circle cx="8" cy="8" r="3.1" fill="none" stroke="currentColor" stroke-width="1.2" />
+          </svg>
+          <span>RESET VIEW</span>
+        </button>
+      </nav>
+
+      <div class="credits">
+        DATA <a href="https://kasnodes.com/network/geography" target="_blank" rel="noreferrer">kasnodes.com</a> · KASPA PNN
+        (wRPC) · NODES UPDATED <span id="updated">—</span><br />
+        INSPIRED BY
+        <a href="https://github.com/bilawalsidhu/gods-eye-view" target="_blank" rel="noreferrer">GOD'S EYE VIEW</a>
+      </div>
+
+      <div id="tooltip" class="tooltip" role="status" aria-live="polite" hidden>
+        <div class="tt-city" id="ttCity"></div>
+        <div class="tt-meta" id="ttMeta"></div>
+        <div class="tt-node" id="ttNode" hidden></div>
+      </div>
     </div>
 
     <script type="module" src="/app.bundle.js"></script>

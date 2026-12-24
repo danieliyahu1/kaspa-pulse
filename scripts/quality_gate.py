@@ -11,10 +11,12 @@ changed before its CRAP score counts, so pre-existing debt in a touched file
 does not block an unrelated edit. A duplicate pair counts when either side
 overlaps changed lines.
 
-Coverage is produced with Gradle + JaCoCo, then placed where crapper's loader
-expects it (target/site/jacoco/jacoco.xml). A tool that cannot run completely
-is not a threshold violation: the script exits 3 and writes the reason, so the
-caller can comment instead of failing.
+Coverage is produced with Gradle + JaCoCo for Java (staged at
+target/site/jacoco/jacoco.xml) and by the headless-Chrome run in
+frontend/test/coverage.mjs for the frontend (LCOV at
+target/coverage/frontend/lcov.info), where crapper's loader finds both. A tool
+that cannot run completely is not a threshold violation: the script exits 3 and
+writes the reason, so the caller can comment instead of failing.
 """
 
 from __future__ import annotations
@@ -40,10 +42,25 @@ DUPLICATION_THRESHOLD = 0.8
 DUPLICATION_MIN_LINES = 4
 DUPLICATION_MIN_NODES = 20
 
-# The gate has to know whether the tests and JaCoCo finished, so it runs the
-# coverage command itself instead of letting crapper run it and score 0%.
-# An argument vector, not a string, so no shell is involved.
-COVERAGE_COMMAND = ["./gradlew", "test", "jacocoTestReport", "--console=plain"]
+# The gate has to know whether the tests and coverage finished, so it runs the
+# coverage commands itself instead of letting crapper run them and score 0%.
+# Each entry is an argument vector, not a string, so no shell is involved.
+# Java comes from Gradle + JaCoCo; the browser app comes from its headless
+# Chrome run in frontend/scripts/coverage.mjs, which writes LCOV for crapper.
+_NPM = "npm.cmd" if sys.platform == "win32" else "npm"
+_GRADLEW = "gradlew.bat" if sys.platform == "win32" else "./gradlew"
+COVERAGE_COMMANDS = [
+    [_GRADLEW, "test", "jacocoTestReport", "--console=plain"],
+    [_NPM, "--prefix", "frontend", "run", "coverage"],
+]
+
+# Files that are not authored, coverage-measured application code: the
+# generated browser bundle (the real frontend source is scored instead) and
+# this gate script itself, which has no Python coverage command to read.
+IGNORED_SOURCES = {
+    "src/main/resources/static/app.bundle.js",
+    "scripts/quality_gate.py",
+}
 
 GRADLE_JACOCO_REPORT = Path("build/reports/jacoco/test/jacocoTestReport.xml")
 CRAPPER_JACOCO_REPORT = Path("target/site/jacoco/jacoco.xml")
@@ -183,6 +200,8 @@ def _crap_findings(
         language = language_of(relative)
         if language is None or is_test_file(relative):
             continue
+        if relative.as_posix() in IGNORED_SOURCES:
+            continue
         if not _has_coverage_setup(full, root, language):
             # crapper had no way to score this file. Passing would report a
             # gate that never ran, so it is an error, not a skip.
@@ -204,12 +223,13 @@ def _crap_findings(
         return [], 0, problems
 
     if not use_existing_coverage:
-        status = run_coverage(root, files, COVERAGE_COMMAND)
-        if status != 0:
-            problems.append(
-                f"the coverage command exited {status}; CRAP was not scored"
-            )
-            return [], 0, problems
+        for command in COVERAGE_COMMANDS:
+            status = run_coverage(root, files, command)
+            if status != 0:
+                problems.append(
+                    f"the coverage command {' '.join(command)} exited {status}; CRAP was not scored"
+                )
+                return [], 0, problems
     _stage_jacoco_for_crapper(root)
     bundle = load_bundle(root)
     if not _has_coverage(bundle):
