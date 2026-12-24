@@ -188,6 +188,208 @@ body {
   color: var(--ink);
 }
 
+.hud-tr {
+  top: 22px;
+  right: 24px;
+  width: 264px;
+  max-height: calc(100vh - 118px);
+  overflow-y: auto;
+  padding: 14px 16px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  backdrop-filter: blur(8px);
+  pointer-events: auto;
+  font-size: 11px;
+}
+
+.panel section + section {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.panel-title {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.panel-sub {
+  margin-top: 4px;
+  font-size: 9.5px;
+  line-height: 1.5;
+  color: var(--muted);
+  opacity: 0.85;
+}
+
+.relay-wave {
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.relay-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.relay-block {
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.relay-origin {
+  font-size: 9.5px;
+  color: var(--teal-bright);
+  text-align: right;
+}
+
+.relay-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px 10px;
+  margin: 12px 0 0;
+}
+
+.relay-stats dt {
+  font-size: 8.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.relay-stats dd {
+  margin: 2px 0 0;
+  font-size: 11.5px;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.relay-hops {
+  margin-top: 8px;
+  font-size: 9.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+#globe canvas.clickable {
+  cursor: pointer;
+}
+
+.node-card {
+  margin-top: 8px;
+}
+
+.node-name {
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.node-country {
+  margin-top: 2px;
+  font-size: 10px;
+  color: var(--teal-bright);
+}
+
+.node-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 6px;
+  margin: 9px 0 0;
+}
+
+.node-meta dt {
+  font-size: 8.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.node-meta dd {
+  margin: 2px 0 0;
+  font-size: 10px;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.bars {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bars li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 52px 26px;
+  align-items: center;
+  gap: 8px;
+}
+
+.bar-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--ink);
+  font-size: 10.5px;
+}
+
+.bar-track {
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(112, 199, 186, 0.14);
+  overflow: hidden;
+}
+
+.bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: 2px;
+  background: linear-gradient(90deg, rgba(112, 199, 186, 0.45), var(--teal));
+}
+
+.bars b {
+  font-weight: 500;
+  text-align: right;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  font-size: 10.5px;
+}
+
+.float-tooltip-kap {
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: rgba(4, 16, 18, 0.9);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 7px 10px;
+  white-space: nowrap;
+}
+
+.tip strong {
+  font-weight: 600;
+  color: var(--teal-bright);
+}
+
+.tip span {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+@media (max-width: 760px) {
+  .hud-tr {
+    display: none;
+  }
+}
+
 @media (max-width: 640px) {
   .hud-tl {
     top: 14px;

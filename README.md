@@ -4,7 +4,8 @@ Every public Kaspa node on a globe. Every accepted block is a pulse.
 
 A small, Kaspa-only take on [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view):
 one dark 3D globe, one dot per public Kaspa node at its public (city-level) location,
-and a pulse across all nodes each time the network accepts a block.
+live block and transaction counters, and block-relay waves replayed from kasnodes.com
+sensor measurements.
 
 ## Run
 
@@ -32,12 +33,18 @@ Single Spring Boot jar, one port, no database. `./gradlew bootJar` produces
   block timestamps), and one `block` event per block added.
 - **Nodes** — `NodeCatalogService` serves the bundled `nodes-snapshot.json` immediately and
   refreshes it daily from the public kasnodes.com geography page, keeping the previous
-  catalog if the fetch fails. `GET /api/nodes` returns it.
+  catalog if the fetch fails. `GET /api/nodes` returns one dot per public node plus the
+  crawl's country, region, hosting-provider (ASN) and time-zone breakdowns.
+- **Relay** — `RelayService` serves the bundled `relay-snapshot.json` and refreshes hourly
+  from the kasnodes.com block-relay page: per-country relay spread and ten sampled block
+  waves (where each was heard first, and every announcing city with its delay).
+  `GET /api/relay` returns it.
 - **Frontend** — plain JS + [globe.gl](https://github.com/vasturiano/globe.gl) in
-  `src/main/resources/static` (`index.html`, `style.css`, built `app.bundle.js`). Nodes are
-  one `THREE.Points` shader layer: a core dot plus an expanding ring per pulse. Pulses are
-  paced at the measured blocks/s.
-- **Endpoints** — `GET /api/nodes`, `GET /api/stats`, `GET /api/events` (SSE), `GET /`.
+  `src/main/resources/static` (`index.html`, `style.css`, built `app.bundle.js`). One dot
+  per public node (hover for city and country). The block-relay panel cycles through the
+  sampled waves, pulsing the city that announced each block first; country and
+  hosting-provider bars sit under it.
+- **Endpoints** — `GET /api/nodes`, `GET /api/relay`, `GET /api/stats`, `GET /api/events` (SSE), `GET /`.
 
 ## Data sources and trust
 
@@ -51,7 +58,10 @@ Single Spring Boot jar, one port, no database. `./gradlew bootJar` produces
   are spread slightly so each is its own dot. It is not an official source, and counts are
   approximate. An independent community map (`nodes.kaspa.ws`) reported 296 nodes / 45
   countries the same day.
-- Kaspa blocks do not identify which node accepted them, so every block pulses **all** nodes.
+- **Block relay** — kasnodes.com's hourly sensors (Nuremberg, New York, Singapore)
+  listen to every public node and record where each sampled block is heard first and how
+  long it takes to reach other cities. That is a measurement of public-node propagation,
+  not block origin: Kaspa blocks do not say which node relayed them or where they were mined.
 - Why not gRPC? Public PNN nodes only expose wRPC over 443 (`/wrpc/borsh` and
   `/wrpc/json`); kaspad's gRPC port 16110 is not reachable on them. wRPC JSON is the same
   node RPC, keyless and streaming.

@@ -34,6 +34,33 @@
       </div>
     </header>
 
+    <aside class="hud hud-tr panel" id="panel" aria-label="Network details">
+      <section class="panel-relay">
+        <div class="panel-title">Block relay</div>
+        <div class="panel-sub">the first city to hear each sampled block pulses · kasnodes.com sensors</div>
+        <div class="relay-wave" id="relay-wave" title="Click for the next sampled block">
+          <div class="relay-head">
+            <span class="relay-block" id="relay-block">—</span>
+            <span class="relay-origin" id="relay-origin"></span>
+          </div>
+          <dl class="relay-stats" id="relay-stats"></dl>
+          <div class="relay-hops" id="relay-hops"></div>
+        </div>
+      </section>
+      <section id="node-section" hidden>
+        <div class="panel-title">Selected node</div>
+        <div class="node-card" id="node-card"></div>
+      </section>
+      <section>
+        <div class="panel-title">Nodes by country</div>
+        <ol class="bars" id="country-list"></ol>
+      </section>
+      <section>
+        <div class="panel-title">Hosting providers</div>
+        <ol class="bars" id="provider-list"></ol>
+      </section>
+    </aside>
+
     <div class="hud hud-bl">
       <span class="status" id="status" data-state="connecting">CONNECTING</span>
       <span><strong id="nodes">—</strong> public nodes</span>
@@ -44,7 +71,7 @@
     <div class="hud hud-br">
       data: <a href="https://kasnodes.com/network/geography" target="_blank" rel="noreferrer">kasnodes.com</a> ·
       Kaspa PNN (wRPC)<br />
-      drag to orbit · scroll to zoom · inspired by
+      drag to orbit · scroll to zoom · hover a node · inspired by
       <a href="https://github.com/bilawalsidhu/gods-eye-view" target="_blank" rel="noreferrer">gods-eye-view</a>
     </div>
 
